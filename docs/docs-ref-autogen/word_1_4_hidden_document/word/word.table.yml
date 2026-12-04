@@ -517,7 +517,24 @@ properties:
     package: word!
     fullName: values
     summary: Specifies the text values in the table, as a 2D JavaScript array.
-    remarks: '[API set: WordApi 1.3](/javascript/api/requirement-sets/word/word-api-requirement-sets)'
+    remarks: |-
+      [API set: WordApi 1.3](/javascript/api/requirement-sets/word/word-api-requirement-sets)
+
+      #### Examples
+
+      ```TypeScript
+      // Link to full sample: https://raw.githubusercontent.com/OfficeDev/office-js-snippets/prod/samples/word/35-ranges/inspect-range-structure.yaml
+
+      // Reads the row counts and values of tables in the document body range.
+      await Word.run(async (context) => {
+          const bodyRange: Word.Range = context.document.body.getRange();
+          const tables: Word.TableCollection = bodyRange.tables;
+          tables.load("items/rowCount,items/values");
+          await context.sync();
+          console.log(`Tables found: ${tables.items.length}`);
+          tables.items.forEach((table: Word.Table) => console.log({ rowCount: table.rowCount, values: table.values }));
+      });
+      ```
 
     isPreview: false
     isDeprecated: false

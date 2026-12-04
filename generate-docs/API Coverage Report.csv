@@ -16573,14 +16573,14 @@ word,Word.Range,"storyType",Property,Good,false
 word,Word.Range,"style",Property,Excellent,true
 word,Word.Range,"styleBuiltIn",Property,Excellent,true
 word,Word.Range,"tableColumns",Property,Excellent,true
-word,Word.Range,"tables",Property,Great,false
+word,Word.Range,"tables",Property,Great,true
 word,Word.Range,"text",Property,Good,true
 word,Word.Range,"twoLinesInOne",Property,Excellent,true
 word,Word.Range,"underline",Property,Great,true
 word,Word.Range,"clear()",Method,Good,true
 word,Word.Range,"compareLocationWith(range)",Method,Fine,true
 word,Word.Range,"delete()",Method,Fine,true
-word,Word.Range,"detectLanguage()",Method,Fine,false
+word,Word.Range,"detectLanguage()",Method,Fine,true
 word,Word.Range,"expandTo(range)",Method,Excellent,true
 word,Word.Range,"expandToOrNullObject(range)",Method,Excellent,true
 word,Word.Range,"getBookmarks(includeHidden, includeAdjacent)",Method,Great,true
@@ -17859,7 +17859,7 @@ word,Word.Table,"styleLastColumn",Property,Great,false
 word,Word.Table,"styleTotalRow",Property,Great,false
 word,Word.Table,"tables",Property,Great,false
 word,Word.Table,"title",Property,Good,false
-word,Word.Table,"values",Property,Great,false
+word,Word.Table,"values",Property,Great,true
 word,Word.Table,"verticalAlignment",Property,Excellent,true
 word,Word.Table,"width",Property,Great,false
 word,Word.Table,"addColumns(insertLocation, columnCount, values)",Method,Excellent,true
