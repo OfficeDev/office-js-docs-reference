@@ -16033,7 +16033,7 @@ word,Word.Paragraph,"firstLineIndent",Property,Excellent,true
 word,Word.Paragraph,"font",Property,Excellent,true
 word,Word.Paragraph,"footnotes",Property,Great,false
 word,Word.Paragraph,"inlinePictures",Property,Excellent,false
-word,Word.Paragraph,"isLastParagraph",Property,Great,false
+word,Word.Paragraph,"isLastParagraph",Property,Great,true
 word,Word.Paragraph,"isListItem",Property,Great,false
 word,Word.Paragraph,"leftIndent",Property,Great,true
 word,Word.Paragraph,"lineSpacing",Property,Excellent,true
@@ -16043,14 +16043,14 @@ word,Word.Paragraph,"list",Property,Excellent,false
 word,Word.Paragraph,"listItem",Property,Excellent,true
 word,Word.Paragraph,"listItemOrNullObject",Property,Excellent,false
 word,Word.Paragraph,"listOrNullObject",Property,Excellent,false
-word,Word.Paragraph,"outlineLevel",Property,Great,false
-word,Word.Paragraph,"parentBody",Property,Good,false
-word,Word.Paragraph,"parentContentControl",Property,Excellent,false
-word,Word.Paragraph,"parentContentControlOrNullObject",Property,Excellent,false
-word,Word.Paragraph,"parentTable",Property,Excellent,false
-word,Word.Paragraph,"parentTableCell",Property,Excellent,false
-word,Word.Paragraph,"parentTableCellOrNullObject",Property,Excellent,false
-word,Word.Paragraph,"parentTableOrNullObject",Property,Excellent,false
+word,Word.Paragraph,"outlineLevel",Property,Great,true
+word,Word.Paragraph,"parentBody",Property,Good,true
+word,Word.Paragraph,"parentContentControl",Property,Excellent,true
+word,Word.Paragraph,"parentContentControlOrNullObject",Property,Excellent,true
+word,Word.Paragraph,"parentTable",Property,Excellent,true
+word,Word.Paragraph,"parentTableCell",Property,Excellent,true
+word,Word.Paragraph,"parentTableCellOrNullObject",Property,Excellent,true
+word,Word.Paragraph,"parentTableOrNullObject",Property,Excellent,true
 word,Word.Paragraph,"rightIndent",Property,Great,true
 word,Word.Paragraph,"shading",Property,Excellent,false
 word,Word.Paragraph,"shapes",Property,Excellent,false
@@ -16058,12 +16058,12 @@ word,Word.Paragraph,"spaceAfter",Property,Great,true
 word,Word.Paragraph,"spaceBefore",Property,Great,true
 word,Word.Paragraph,"style",Property,Excellent,true
 word,Word.Paragraph,"styleBuiltIn",Property,Excellent,true
-word,Word.Paragraph,"tableNestingLevel",Property,Excellent,false
+word,Word.Paragraph,"tableNestingLevel",Property,Excellent,true
 word,Word.Paragraph,"text",Property,Good,true
 word,Word.Paragraph,"uniqueLocalId",Property,Excellent,true
 word,Word.Paragraph,"attachToList(listId, level)",Method,Great,false
 word,Word.Paragraph,"clear()",Method,Good,true
-word,Word.Paragraph,"closeUp()",Method,Fine,false
+word,Word.Paragraph,"closeUp()",Method,Fine,true
 word,Word.Paragraph,"delete()",Method,Fine,true
 word,Word.Paragraph,"detachFromList()",Method,Good,false
 word,Word.Paragraph,"getAnnotations()",Method,Fine,false
@@ -16081,9 +16081,9 @@ word,Word.Paragraph,"getReviewedText(changeTrackingVersion)",Method,Fine,false
 word,Word.Paragraph,"getText(options)",Method,Excellent,true
 word,Word.Paragraph,"getTextRanges(endingMarks, trimSpacing)",Method,Fine,true
 word,Word.Paragraph,"getTrackedChanges()",Method,Fine,false
-word,Word.Paragraph,"indent()",Method,Fine,false
-word,Word.Paragraph,"indentCharacterWidth(count)",Method,Fine,false
-word,Word.Paragraph,"indentFirstLineCharacterWidth(count)",Method,Fine,false
+word,Word.Paragraph,"indent()",Method,Fine,true
+word,Word.Paragraph,"indentCharacterWidth(count)",Method,Fine,true
+word,Word.Paragraph,"indentFirstLineCharacterWidth(count)",Method,Fine,true
 word,Word.Paragraph,"insertAnnotations(annotations)",Method,Fine,true
 word,Word.Paragraph,"insertBreak(breakType, insertLocation)",Method,Fine,true
 word,Word.Paragraph,"insertCanvas(insertShapeOptions)",Method,Fine,false
@@ -16104,14 +16104,14 @@ word,Word.Paragraph,"load(options)",Method,Great,false
 word,Word.Paragraph,"load(propertyNames)",Method,Great,false
 word,Word.Paragraph,"load(propertyNamesAndPaths)",Method,Great,false
 word,Word.Paragraph,"next(count)",Method,Good,false
-word,Word.Paragraph,"openOrCloseUp()",Method,Fine,false
-word,Word.Paragraph,"openUp()",Method,Fine,false
-word,Word.Paragraph,"outdent()",Method,Fine,false
+word,Word.Paragraph,"openOrCloseUp()",Method,Fine,true
+word,Word.Paragraph,"openUp()",Method,Fine,true
+word,Word.Paragraph,"outdent()",Method,Fine,true
 word,Word.Paragraph,"outlineDemote()",Method,Fine,false
 word,Word.Paragraph,"outlineDemoteToBody()",Method,Fine,false
 word,Word.Paragraph,"outlinePromote()",Method,Fine,false
 word,Word.Paragraph,"previous(count)",Method,Good,false
-word,Word.Paragraph,"reset()",Method,Fine,false
+word,Word.Paragraph,"reset()",Method,Fine,true
 word,Word.Paragraph,"resetAdvanceTo()",Method,Good,false
 word,Word.Paragraph,"search(searchText, searchOptions)",Method,Good,false
 word,Word.Paragraph,"select(selectionMode)",Method,Fine,true
@@ -16120,13 +16120,13 @@ word,Word.Paragraph,"selectNumber()",Method,Fine,false
 word,Word.Paragraph,"separateList()",Method,Good,false
 word,Word.Paragraph,"set(properties, options)",Method,Good,true
 word,Word.Paragraph,"set(properties)",Method,Fine,false
-word,Word.Paragraph,"space1()",Method,Fine,false
-word,Word.Paragraph,"space1Pt5()",Method,Fine,false
-word,Word.Paragraph,"space2()",Method,Fine,false
+word,Word.Paragraph,"space1()",Method,Fine,true
+word,Word.Paragraph,"space1Pt5()",Method,Fine,true
+word,Word.Paragraph,"space2()",Method,Fine,true
 word,Word.Paragraph,"split(delimiters, trimDelimiters, trimSpacing)",Method,Fine,true
 word,Word.Paragraph,"startNewList()",Method,Good,true
-word,Word.Paragraph,"tabHangingIndent(count)",Method,Fine,false
-word,Word.Paragraph,"tabIndent(count)",Method,Fine,false
+word,Word.Paragraph,"tabHangingIndent(count)",Method,Fine,true
+word,Word.Paragraph,"tabIndent(count)",Method,Fine,true
 word,Word.Paragraph,"toJSON()",Method,Excellent,false
 word,Word.Paragraph,"track()",Method,Excellent,false
 word,Word.Paragraph,"untrack()",Method,Excellent,false

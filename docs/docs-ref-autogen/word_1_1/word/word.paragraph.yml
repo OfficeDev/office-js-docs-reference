@@ -293,7 +293,22 @@ properties:
     package: word!
     fullName: outlineLevel
     summary: Specifies the outline level for the paragraph.
-    remarks: '[API set: WordApi 1.1](/javascript/api/requirement-sets/word/word-api-requirement-sets)'
+    remarks: |-
+      [API set: WordApi 1.1](/javascript/api/requirement-sets/word/word-api-requirement-sets)
+
+      #### Examples
+
+      ```TypeScript
+      // Link to full sample: https://raw.githubusercontent.com/OfficeDev/office-js-snippets/prod/samples/word/25-paragraph/paragraph-properties.yaml
+
+      // Gives the first paragraph a top-level position in the document outline.
+      await Word.run(async (context) => {
+        const firstParagraph: Word.Paragraph = context.document.body.paragraphs.getFirst();
+        firstParagraph.outlineLevel = 1;
+        await context.sync();
+        console.log("Set the first paragraph's outline level to 1. Get paragraph formatting to verify it.");
+      });
+      ```
 
     isPreview: false
     isDeprecated: false
@@ -306,7 +321,23 @@ properties:
     package: word!
     fullName: parentContentControl
     summary: Gets the content control that contains the paragraph. Throws an `ItemNotFound` error if there isn't a parent content control.
-    remarks: '[API set: WordApi 1.1](/javascript/api/requirement-sets/word/word-api-requirement-sets)'
+    remarks: |-
+      [API set: WordApi 1.1](/javascript/api/requirement-sets/word/word-api-requirement-sets)
+
+      #### Examples
+
+      ```TypeScript
+      // Link to full sample: https://raw.githubusercontent.com/OfficeDev/office-js-snippets/prod/samples/word/25-paragraph/inspect-paragraph-containers.yaml
+
+      // Reads the content control containing a known controlled paragraph.
+      await Word.run(async (context) => {
+          const controlledParagraph: Word.Paragraph = context.document.contentControls.getByTag("ParagraphContainerSample").getFirst().paragraphs.getFirst();
+          const parentControl: Word.ContentControl = controlledParagraph.parentContentControl;
+          parentControl.load("title,tag");
+          await context.sync();
+          console.log("Parent content control:", { title: parentControl.title, tag: parentControl.tag });
+      });
+      ```
 
     isPreview: false
     isDeprecated: false
