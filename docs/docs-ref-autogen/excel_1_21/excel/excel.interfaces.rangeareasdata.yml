@@ -144,7 +144,7 @@ properties:
     uid: excel!Excel.Interfaces.RangeAreasData#style:member
     package: excel!
     fullName: style
-    summary: Represents the style for all ranges in this `RangeAreas` object. If the styles of the cells are inconsistent, `null` will be returned. For custom styles, the style name will be returned. For built-in styles, a string representing a value in the `BuiltInStyle` enum will be returned.
+    summary: Represents the style for all ranges in this `RangeAreas` object.  If the styles of the cells are inconsistent, `null` will be returned.  For custom styles, the style name will be returned. For built-in styles, a string representing a value in the `BuiltInStyle` enum will be returned.
     remarks: '\[Api set: ExcelApi 1.9\]'
 
     isPreview: false

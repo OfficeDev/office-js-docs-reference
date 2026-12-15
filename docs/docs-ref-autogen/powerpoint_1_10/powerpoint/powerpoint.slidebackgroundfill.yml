@@ -65,7 +65,7 @@ methods:
     uid: powerpoint!PowerPoint.SlideBackgroundFill#getGradientFillOrNullObject:member(1)
     package: powerpoint!
     fullName: getGradientFillOrNullObject()
-    summary: Gets the gradient fill properties. If the fill type is not `gradient`<!-- -->, an object with an `isNullObject` property set to `true` is returned. For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
+    summary: Gets the gradient fill properties. If the fill type is not `gradient`<!-- -->, an object with an `isNullObject` property set to `true` is returned.  For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
     remarks: |-
       [API set: PowerPointApi 1.10](/javascript/api/requirement-sets/powerpoint/powerpoint-api-requirement-sets)
 
@@ -109,7 +109,7 @@ methods:
     uid: powerpoint!PowerPoint.SlideBackgroundFill#getPatternFillOrNullObject:member(1)
     package: powerpoint!
     fullName: getPatternFillOrNullObject()
-    summary: Gets the pattern fill properties. If the fill type is not `pattern`<!-- -->, an object with an `isNullObject` property set to `true` is returned. For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
+    summary: Gets the pattern fill properties. If the fill type is not `pattern`<!-- -->, an object with an `isNullObject` property set to `true` is returned.  For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
     remarks: |-
       [API set: PowerPointApi 1.10](/javascript/api/requirement-sets/powerpoint/powerpoint-api-requirement-sets)
 
@@ -158,7 +158,7 @@ methods:
     uid: powerpoint!PowerPoint.SlideBackgroundFill#getPictureOrTextureFillOrNullObject:member(1)
     package: powerpoint!
     fullName: getPictureOrTextureFillOrNullObject()
-    summary: Gets the picture or texture fill properties. If the fill type is not `pictureOrTexture`<!-- -->, an object with an `isNullObject` property set to `true` is returned. For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
+    summary: Gets the picture or texture fill properties. If the fill type is not `pictureOrTexture`<!-- -->, an object with an `isNullObject` property set to `true` is returned.  For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
     remarks: |-
       [API set: PowerPointApi 1.10](/javascript/api/requirement-sets/powerpoint/powerpoint-api-requirement-sets)
 
@@ -203,7 +203,7 @@ methods:
     uid: powerpoint!PowerPoint.SlideBackgroundFill#getSolidFillOrNullObject:member(1)
     package: powerpoint!
     fullName: getSolidFillOrNullObject()
-    summary: Gets the solid fill properties. If the fill type is not `solid`<!-- -->, an object with an `isNullObject` property set to `true` is returned. For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
+    summary: Gets the solid fill properties. If the fill type is not `solid`<!-- -->, an object with an `isNullObject` property set to `true` is returned.  For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
     remarks: |-
       [API set: PowerPointApi 1.10](/javascript/api/requirement-sets/powerpoint/powerpoint-api-requirement-sets)
 

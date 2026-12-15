@@ -66,7 +66,7 @@ properties:
     uid: excel!Excel.Interfaces.QueryCollectionLoadOptions#name:member
     package: excel!
     fullName: name
-    summary: 'For EACH ITEM in the collection: Gets the name of the query. Query names cannot contain periods or quotation marks.'
+    summary: 'For EACH ITEM in the collection: Gets the name of the query.  Query names cannot contain periods or quotation marks.'
     remarks: '\[Api set: ExcelApi 1.14\]'
 
     isPreview: false
@@ -92,7 +92,7 @@ properties:
     uid: excel!Excel.Interfaces.QueryCollectionLoadOptions#rowsLoadedCount:member
     package: excel!
     fullName: rowsLoadedCount
-    summary: 'For EACH ITEM in the collection: Gets the number of rows that were loaded when the query was last refreshed. If last refresh has errors the value will be -1.'
+    summary: 'For EACH ITEM in the collection: Gets the number of rows that were loaded when the query was last refreshed.  If last refresh has errors the value will be -1.'
     remarks: '\[Api set: ExcelApi 1.14\]'
 
     isPreview: false

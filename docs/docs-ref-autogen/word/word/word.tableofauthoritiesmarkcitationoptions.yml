@@ -38,7 +38,7 @@ properties:
     uid: word!Word.TableOfAuthoritiesMarkCitationOptions#category:member
     package: word!
     fullName: category
-    summary: If provided, specifies the category number to be associated with the entry. Values 1 through 16 correspond to the items listed in the Category dropdown list of the Mark Citation dialog. The value `1` corresponds to the first category listed, `2` corresponds to the second category, and so on. To learn how to access this through the Word UI, see [Create a table of authorities](https://support.microsoft.com/office/ddd126ae-52bc-4299-9558-06dd0e4fe8c0)<!-- -->.
+    summary: If provided, specifies the category number to be associated with the entry.  Values 1 through 16 correspond to the items listed in the Category dropdown list of the Mark Citation dialog.  The value `1` corresponds to the first category listed, `2` corresponds to the second category, and so on.  To learn how to access this through the Word UI, see [Create a table of authorities](https://support.microsoft.com/office/ddd126ae-52bc-4299-9558-06dd0e4fe8c0)<!-- -->.
     remarks: '[API set: WordApiDesktop 1.4](/javascript/api/requirement-sets/word/word-api-requirement-sets)'
 
     isPreview: false

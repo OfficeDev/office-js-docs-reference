@@ -3,7 +3,7 @@ name: PowerPoint.ShapeGetImageOptions
 uid: powerpoint!PowerPoint.ShapeGetImageOptions:interface
 package: powerpoint!
 fullName: PowerPoint.ShapeGetImageOptions
-summary: Represents the available options when getting an image of a shape. The image is scaled to fit into the desired dimensions. If width and height aren't specified, the true size of the shape is used. If only one of either width or height is specified, the other will be calculated to preserve aspect ratio. The resulting dimensions will automatically be clamped to the maximum supported size if too large.
+summary: Represents the available options when getting an image of a shape.  The image is scaled to fit into the desired dimensions. If width and height aren't specified, the true size of the shape is used.  If only one of either width or height is specified, the other will be calculated to preserve aspect ratio.  The resulting dimensions will automatically be clamped to the maximum supported size if too large.
 remarks: |-
   [API set: PowerPointApi 1.10](/javascript/api/requirement-sets/powerpoint/powerpoint-api-requirement-sets)
 
@@ -64,7 +64,7 @@ properties:
     uid: powerpoint!PowerPoint.ShapeGetImageOptions#height:member
     package: powerpoint!
     fullName: height
-    summary: The desired height of the resulting image in pixels. This value will automatically be clamped to the maximum supported size if too large. Throws an `InvalidArgument` exception when set with a non-positive integer.
+    summary: The desired height of the resulting image in pixels. This value will automatically be clamped to the maximum supported size if too large.  Throws an `InvalidArgument` exception when set with a non-positive integer.
     remarks: '[API set: PowerPointApi 1.10](/javascript/api/requirement-sets/powerpoint/powerpoint-api-requirement-sets)'
 
     isPreview: false
@@ -77,7 +77,7 @@ properties:
     uid: powerpoint!PowerPoint.ShapeGetImageOptions#width:member
     package: powerpoint!
     fullName: width
-    summary: The desired width of the resulting image in pixels. This value will automatically be clamped to the maximum supported size if too large. Throws an `InvalidArgument` exception when set with a non-positive integer.
+    summary: The desired width of the resulting image in pixels. This value will automatically be clamped to the maximum supported size if too large.  Throws an `InvalidArgument` exception when set with a non-positive integer.
     remarks: '[API set: PowerPointApi 1.10](/javascript/api/requirement-sets/powerpoint/powerpoint-api-requirement-sets)'
 
     isPreview: false

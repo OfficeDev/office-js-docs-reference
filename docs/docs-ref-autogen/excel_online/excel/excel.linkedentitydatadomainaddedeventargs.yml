@@ -40,7 +40,7 @@ properties:
     uid: excel!Excel.LinkedEntityDataDomainAddedEventArgs#id:member
     package: excel!
     fullName: id
-    summary: Gets the ID of the linked entity data domain that was just added to the workbook. This ID is defined by Office Add-ins. This ID is not applicable to linked entity data domains defined by service data providers, such as Bing or Power BI.
+    summary: Gets the ID of the linked entity data domain that was just added to the workbook. This ID is defined by Office Add-ins.  This ID is not applicable to linked entity data domains defined by service data providers, such as Bing or Power BI.
     remarks: |-
       [API set: ExcelApi 1.19](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)
 

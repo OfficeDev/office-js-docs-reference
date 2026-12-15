@@ -58,7 +58,7 @@ fields:
     uid: excel!Excel.CellControlType.unknown:member
     package: excel!
     summary: |-
-      Type representing an unknown control. This represents a control that was added in a future version of Excel, and the current version of Excel doesn't know how to display this control.
+      Type representing an unknown control.  This represents a control that was added in a future version of Excel, and the current version of Excel doesn't know how to display this control.
 
       * [API set: ExcelApi 1.18](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)
     value: '"Unknown"'

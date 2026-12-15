@@ -19,7 +19,7 @@ properties:
     uid: word!Word.IndexAddOptions#headingSeparator:member
     package: word!
     fullName: headingSeparator
-    summary: If provided, specifies the text between alphabetical groups (entries that start with the same letter) in the index. See `HeadingSeparator` for available values. The default value is `blankLine`<!-- -->.
+    summary: If provided, specifies the text between alphabetical groups (entries that start with the same letter) in the index.  See `HeadingSeparator` for available values. The default value is `blankLine`<!-- -->.
     remarks: '[API set: WordApiDesktop 1.4](/javascript/api/requirement-sets/word/word-api-requirement-sets)'
 
     isPreview: false
@@ -32,7 +32,7 @@ properties:
     uid: word!Word.IndexAddOptions#indexLanguage:member
     package: word!
     fullName: indexLanguage
-    summary: If provided, specifies the sorting language to be used for the index being added. See `LanguageId` for available values. The default value is the installed language of the Word application.
+    summary: If provided, specifies the sorting language to be used for the index being added.  See `LanguageId` for available values. The default value is the installed language of the Word application.
     remarks: '[API set: WordApiDesktop 1.4](/javascript/api/requirement-sets/word/word-api-requirement-sets)'
 
     isPreview: false
@@ -45,7 +45,7 @@ properties:
     uid: word!Word.IndexAddOptions#numberOfColumns:member
     package: word!
     fullName: numberOfColumns
-    summary: If provided, specifies the number of columns for each page of the index. Specifying 0 (zero) sets the number of columns in the index to the same number as in the document. The default value is 1.
+    summary: If provided, specifies the number of columns for each page of the index.  Specifying 0 (zero) sets the number of columns in the index to the same number as in the document. The default value is 1.
     remarks: '[API set: WordApiDesktop 1.4](/javascript/api/requirement-sets/word/word-api-requirement-sets)'
 
     isPreview: false
@@ -97,7 +97,7 @@ properties:
     uid: word!Word.IndexAddOptions#type:member
     package: word!
     fullName: type
-    summary: 'If provided, specifies whether subentries are on the same line (run-in) as the main entry or on a separate line (indented) from the main entry. Can be either of the following `IndexType` values: `indent` or `runin`<!-- -->. The default value is `indent`<!-- -->.'
+    summary: 'If provided, specifies whether subentries are on the same line (run-in) as the main entry or on a separate line (indented) from the main entry.  Can be either of the following `IndexType` values: `indent` or `runin`<!-- -->. The default value is `indent`<!-- -->.'
     remarks: '[API set: WordApiDesktop 1.4](/javascript/api/requirement-sets/word/word-api-requirement-sets)'
 
     isPreview: false

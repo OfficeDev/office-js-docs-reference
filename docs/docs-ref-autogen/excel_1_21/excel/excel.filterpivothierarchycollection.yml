@@ -41,7 +41,7 @@ methods:
     uid: excel!Excel.FilterPivotHierarchyCollection#add:member(1)
     package: excel!
     fullName: add(pivotHierarchy)
-    summary: Adds the PivotHierarchy to the current axis. If the hierarchy is present elsewhere on the row, column, or filter axis, it will be removed from that location.
+    summary: Adds the PivotHierarchy to the current axis. If the hierarchy is present elsewhere on the row, column,  or filter axis, it will be removed from that location.
     remarks: '\[Api set: ExcelApi 1.8\]'
 
     isPreview: false
@@ -91,7 +91,7 @@ methods:
     uid: excel!Excel.FilterPivotHierarchyCollection#getItemOrNullObject:member(1)
     package: excel!
     fullName: getItemOrNullObject(name)
-    summary: Gets a FilterPivotHierarchy by name. If the FilterPivotHierarchy does not exist, then this method returns an object with its `isNullObject` property set to `true`<!-- -->. For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
+    summary: Gets a FilterPivotHierarchy by name.  If the FilterPivotHierarchy does not exist, then this method returns an object with its `isNullObject` property set to `true`<!-- -->.  For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
     remarks: '\[Api set: ExcelApi 1.8\]'
 
     isPreview: false

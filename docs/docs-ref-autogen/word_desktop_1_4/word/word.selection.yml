@@ -160,7 +160,7 @@ properties:
     uid: word!Word.Selection#hasNoProofing:member
     package: word!
     fullName: hasNoProofing
-    summary: Returns whether the spelling and grammar checker ignores the selected text. If the selected text contains a mix of proofed and un-proofed content, this API returns `null`<!-- -->.
+    summary: Returns whether the spelling and grammar checker ignores the selected text.  If the selected text contains a mix of proofed and un-proofed content, this API returns `null`<!-- -->.
     remarks: '[API set: WordApiDesktop 1.4](/javascript/api/requirement-sets/word/word-api-requirement-sets)'
 
     isPreview: false
@@ -1976,7 +1976,7 @@ methods:
     uid: word!Word.Selection#setRange:member(1)
     package: word!
     fullName: setRange(start, end)
-    summary: Sets the starting and ending character positions for the selection. Character position values start at the beginning of the story, with the first value being 0. All characters are counted, including nonprinting characters. Hidden characters are counted even if they're not displayed.
+    summary: Sets the starting and ending character positions for the selection.  Character position values start at the beginning of the story, with the first value being 0. All characters are counted, including nonprinting characters. Hidden characters are counted even if they're not displayed.
     remarks: '[API set: WordApiDesktop 1.4](/javascript/api/requirement-sets/word/word-api-requirement-sets)'
 
     isPreview: false
@@ -1997,7 +1997,7 @@ methods:
     uid: word!Word.Selection#shrink:member(1)
     package: word!
     fullName: shrink()
-    summary: 'Shrinks the selection to the next smaller unit of text. The unit progression for this method is as follows: entire document, section, paragraph, sentence, word, insertion point.'
+    summary: 'Shrinks the selection to the next smaller unit of text.  The unit progression for this method is as follows: entire document, section, paragraph, sentence, word, insertion point.'
     remarks: '[API set: WordApiDesktop 1.4](/javascript/api/requirement-sets/word/word-api-requirement-sets)'
 
     isPreview: false
@@ -2025,7 +2025,7 @@ methods:
     uid: word!Word.Selection#splitTable:member(1)
     package: word!
     fullName: splitTable()
-    summary: Inserts an empty paragraph above the first row in the selection. If the selection isn't in the first row of the table, the table is split into two tables. If the selection isn't in a table, an error occurs.
+    summary: Inserts an empty paragraph above the first row in the selection.  If the selection isn't in the first row of the table, the table is split into two tables. If the selection isn't in a table, an error occurs.
     remarks: '[API set: WordApiDesktop 1.4](/javascript/api/requirement-sets/word/word-api-requirement-sets)'
 
     isPreview: false

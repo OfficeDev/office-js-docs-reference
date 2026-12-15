@@ -60,7 +60,7 @@ methods:
     uid: powerpoint!PowerPoint.HyperlinkScopedCollection#getItemAt:member(1)
     package: powerpoint!
     fullName: getItemAt(index)
-    summary: Gets a hyperlink using its zero-based index in the collection. Throws an `InvalidArgument` exception when the index is out of range.
+    summary: Gets a hyperlink using its zero-based index in the collection.  Throws an `InvalidArgument` exception when the index is out of range.
     remarks: '[API set: PowerPointApi 1.10](/javascript/api/requirement-sets/powerpoint/powerpoint-api-requirement-sets)'
 
     isPreview: false

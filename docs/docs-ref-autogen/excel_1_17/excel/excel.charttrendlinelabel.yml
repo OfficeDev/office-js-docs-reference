@@ -84,7 +84,7 @@ properties:
     uid: excel!Excel.ChartTrendlineLabel#horizontalAlignment:member
     package: excel!
     fullName: horizontalAlignment
-    summary: Represents the horizontal alignment of the chart trendline label. See `Excel.ChartTextHorizontalAlignment` for details. This property is valid only when `TextOrientation` of a trendline label is -90, 90, or 180.
+    summary: Represents the horizontal alignment of the chart trendline label. See `Excel.ChartTextHorizontalAlignment` for details.  This property is valid only when `TextOrientation` of a trendline label is -90, 90, or 180.
     remarks: '[API set: ExcelApi 1.8](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -175,7 +175,7 @@ properties:
     uid: excel!Excel.ChartTrendlineLabel#verticalAlignment:member
     package: excel!
     fullName: verticalAlignment
-    summary: Represents the vertical alignment of the chart trendline label. See `Excel.ChartTextVerticalAlignment` for details. This property is valid only when `TextOrientation` of a trendline label is 0.
+    summary: Represents the vertical alignment of the chart trendline label. See `Excel.ChartTextVerticalAlignment` for details.  This property is valid only when `TextOrientation` of a trendline label is 0.
     remarks: '[API set: ExcelApi 1.8](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false

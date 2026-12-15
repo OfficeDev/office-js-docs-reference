@@ -72,6 +72,36 @@ properties:
       content: 'readonly items: Word.TrackedChange[];'
       return:
         type: <xref uid="word!Word.TrackedChange:class" />[]
+        description: |-
+
+
+          #### Examples
+
+          ```TypeScript
+          // Link to full sample: https://raw.githubusercontent.com/OfficeDev/office-js-snippets/prod/samples/word/50-document/manage-tracked-changes.yaml
+
+          // Counts tracked changes by type without changing the document.
+          await Word.run(async (context) => {
+              const body: Word.Body = context.document.body;
+              const trackedChanges: Word.TrackedChangeCollection = body.getTrackedChanges();
+              trackedChanges.load("items/type");
+              await context.sync();
+
+              console.log(`Total tracked changes: ${trackedChanges.items.length}`);
+              const changeTypes: Word.TrackedChangeType[] = [
+                  Word.TrackedChangeType.added,
+                  Word.TrackedChangeType.deleted,
+                  Word.TrackedChangeType.formatted,
+                  Word.TrackedChangeType.none,
+              ];
+              for (const changeType of changeTypes) {
+                  const count = trackedChanges.items.filter(
+                      (trackedChange: Word.TrackedChange) => trackedChange.type === changeType
+                  ).length;
+                  console.log(`${changeType} changes: ${count}`);
+              }
+          });
+          ```
 methods:
   - name: acceptAll()
     uid: word!Word.TrackedChangeCollection#acceptAll:member(1)
@@ -157,7 +187,7 @@ methods:
         const body: Word.Body = context.document.body;
         const trackedChanges: Word.TrackedChangeCollection = body.getTrackedChanges();
         const firstTrackedChange: Word.TrackedChange = trackedChanges.getFirstOrNullObject();
-        firstTrackedChange.load(["author", "isNullObject", "text", "type"]);
+        firstTrackedChange.load(["author", "date", "text", "type"]);
         await context.sync();
 
         if (firstTrackedChange.isNullObject) {
@@ -167,6 +197,7 @@ methods:
 
         console.log("First tracked change:", {
           author: firstTrackedChange.author,
+          date: firstTrackedChange.date,
           text: firstTrackedChange.text,
           type: firstTrackedChange.type,
         });

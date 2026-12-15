@@ -3,7 +3,7 @@ name: PowerPoint.Presentation
 uid: powerpoint!PowerPoint.Presentation:class
 package: powerpoint!
 fullName: PowerPoint.Presentation
-summary: The `Presentation` object is the top-level object with one or more slides that contain the contents of the presentation. To learn more about the PowerPoint object model, see [PowerPoint JavaScript object model](https://learn.microsoft.com/office/dev/add-ins/powerpoint/core-concepts)<!-- -->.
+summary: The `Presentation` object is the top-level object with one or more slides that contain the contents of the presentation.  To learn more about the PowerPoint object model,  see [PowerPoint JavaScript object model](https://learn.microsoft.com/office/dev/add-ins/powerpoint/core-concepts)<!-- -->.
 remarks: |-
   [API set: PowerPointApi 1.0](/javascript/api/requirement-sets/powerpoint/powerpoint-api-requirement-sets)
 
@@ -294,7 +294,7 @@ methods:
     uid: powerpoint!PowerPoint.Presentation#getActiveSlideOrNullObject:member(1)
     package: powerpoint!
     fullName: getActiveSlideOrNullObject()
-    summary: Returns the current active [PowerPoint.Slide](xref:powerpoint!PowerPoint.Slide:class) that is visible in the editing area. If there's no active slide, an object with an `isNullObject` property set to `true` is returned. For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
+    summary: Returns the current active [PowerPoint.Slide](xref:powerpoint!PowerPoint.Slide:class) that is visible in the editing area.  If there's no active slide, an object with an `isNullObject` property set to `true` is returned.  For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
     remarks: |-
       [API set: PowerPointApi BETA (PREVIEW ONLY)](/javascript/api/requirement-sets/powerpoint/powerpoint-api-requirement-sets)
 
@@ -332,7 +332,7 @@ methods:
     uid: powerpoint!PowerPoint.Presentation#getSelectedShapes:member(1)
     package: powerpoint!
     fullName: getSelectedShapes()
-    summary: Returns the selected shapes in the current slide of the presentation. If no shapes are selected, an empty collection is returned.
+    summary: Returns the selected shapes in the current slide of the presentation.  If no shapes are selected, an empty collection is returned.
     remarks: |-
       [API set: PowerPointApi 1.5](/javascript/api/requirement-sets/powerpoint/powerpoint-api-requirement-sets)
 
@@ -420,7 +420,7 @@ methods:
     uid: powerpoint!PowerPoint.Presentation#getSelectedSlides:member(1)
     package: powerpoint!
     fullName: getSelectedSlides()
-    summary: Returns the selected slides in the current view of the presentation. The first item in the collection is the active slide that is visible in the editing area. If no slides are selected, an empty collection is returned.
+    summary: Returns the selected slides in the current view of the presentation.  The first item in the collection is the active slide that is visible in the editing area.  If no slides are selected, an empty collection is returned.
     remarks: |-
       [API set: PowerPointApi 1.5](/javascript/api/requirement-sets/powerpoint/powerpoint-api-requirement-sets)
 
@@ -502,7 +502,7 @@ methods:
     uid: powerpoint!PowerPoint.Presentation#getSelectedTextRange:member(1)
     package: powerpoint!
     fullName: getSelectedTextRange()
-    summary: Returns the selected [PowerPoint.TextRange](xref:powerpoint!PowerPoint.TextRange:class) in the current view of the presentation. Throws an exception if no text is selected.
+    summary: Returns the selected [PowerPoint.TextRange](xref:powerpoint!PowerPoint.TextRange:class) in the current view of the presentation.  Throws an exception if no text is selected.
     remarks: |-
       [API set: PowerPointApi 1.5](/javascript/api/requirement-sets/powerpoint/powerpoint-api-requirement-sets)
 
@@ -572,7 +572,7 @@ methods:
     uid: powerpoint!PowerPoint.Presentation#getSelectedTextRangeOrNullObject:member(1)
     package: powerpoint!
     fullName: getSelectedTextRangeOrNullObject()
-    summary: Returns the selected [PowerPoint.TextRange](xref:powerpoint!PowerPoint.TextRange:class) in the current view of the presentation. If no text is selected, an object with an `isNullObject` property set to `true` is returned. For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
+    summary: Returns the selected [PowerPoint.TextRange](xref:powerpoint!PowerPoint.TextRange:class) in the current view of the presentation.  If no text is selected, an object with an `isNullObject` property set to `true` is returned.  For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
     remarks: '[API set: PowerPointApi 1.5](/javascript/api/requirement-sets/powerpoint/powerpoint-api-requirement-sets)'
 
     isPreview: false
@@ -761,7 +761,7 @@ events:
     uid: powerpoint!PowerPoint.Presentation#onSlideSelectionChanged:member
     package: powerpoint!
     fullName: onSlideSelectionChanged
-    summary: Occurs when the selection of slides in the presentation changes. This event is raised when the user selects a different slide or changes the selection of slides. This event is not raised when the selection of the contents (for example, shapes) in the slide changes.
+    summary: Occurs when the selection of slides in the presentation changes.  This event is raised when the user selects a different slide or changes the selection of slides.  This event is not raised when the selection of the contents (for example, shapes) in the slide changes.
     remarks: '[API set: PowerPointApi BETA (PREVIEW ONLY)](/javascript/api/requirement-sets/powerpoint/powerpoint-api-requirement-sets)'
 
     isPreview: true

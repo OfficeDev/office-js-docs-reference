@@ -563,7 +563,7 @@ methods:
     uid: onenote!OneNote.Application#navigateToPageWithClientUrl:member(1)
     package: onenote!
     fullName: navigateToPageWithClientUrl(url)
-    summary: Gets the specified page, and opens it in the application instance. Navigation may still not be carried out when no fails. Caller should validate the returned page if so desired.
+    summary: Gets the specified page, and opens it in the application instance.  Navigation may still not be carried out when no fails. Caller should validate the returned page if so desired.
     remarks: |-
       [API set: OneNoteApi 1.1](/javascript/api/requirement-sets/onenote/onenote-api-requirement-sets)
 

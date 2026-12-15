@@ -3,7 +3,7 @@ name: Excel.Range
 uid: excel!Excel.Range:class
 package: excel!
 fullName: Excel.Range
-summary: Range represents a set of one or more contiguous cells such as a cell, a row, a column, or a block of cells. To learn more about how ranges are used throughout the API, start with [Ranges in the Excel JavaScript API](https://learn.microsoft.com/office/dev/add-ins/excel/excel-add-ins-core-concepts#ranges)<!-- -->.
+summary: Range represents a set of one or more contiguous cells such as a cell, a row, a column, or a block of cells.  To learn more about how ranges are used throughout the API, start with [Ranges in the Excel JavaScript API](https://learn.microsoft.com/office/dev/add-ins/excel/excel-add-ins-core-concepts#ranges)<!-- -->.
 remarks: |-
   [API set: ExcelApi 1.1](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)
 
@@ -384,7 +384,7 @@ properties:
     uid: excel!Excel.Range#numberFormatLocal:member
     package: excel!
     fullName: numberFormatLocal
-    summary: Represents Excel's number format code for the given range, based on the language settings of the user. Excel does not perform any language or format coercion when getting or setting the `numberFormatLocal` property. Any returned text uses the locally-formatted strings based on the language specified in the system settings.
+    summary: Represents Excel's number format code for the given range, based on the language settings of the user.  Excel does not perform any language or format coercion when getting or setting the `numberFormatLocal` property.  Any returned text uses the locally-formatted strings based on the language specified in the system settings.
     remarks: '[API set: ExcelApi 1.7](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -481,7 +481,7 @@ properties:
     uid: excel!Excel.Range#style:member
     package: excel!
     fullName: style
-    summary: Represents the style of the current range. If the styles of the cells are inconsistent, `null` will be returned. For custom styles, the style name will be returned. For built-in styles, a string representing a value in the `BuiltInStyle` enum will be returned.
+    summary: Represents the style of the current range.  If the styles of the cells are inconsistent, `null` will be returned.  For custom styles, the style name will be returned. For built-in styles, a string representing a value in the `BuiltInStyle` enum will be returned.
     remarks: |-
       [API set: ExcelApi 1.7](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)
 
@@ -526,7 +526,7 @@ properties:
     uid: excel!Excel.Range#values:member
     package: excel!
     fullName: values
-    summary: Represents the raw values of the specified range. The data returned could be a string, number, or Boolean. Cells that contain an error will return the error string. If the returned value starts with a plus ("+"), minus ("-"), or equal sign ("="), Excel interprets this value as a formula. Locale-shaped strings (such as the date "19-8-2025" in nl-NL or fr-FR, format DD-MM-YYYY) are stored as text instead of as dates. To ensure dates are stored as dates, use a locale-aware API like `formulasLocal` or use a locale-neutral format like ISO (YYYY-MM-DD) or a numeric date serial.
+    summary: Represents the raw values of the specified range. The data returned could be a string, number, or Boolean. Cells that contain an error will return the error string.  If the returned value starts with a plus ("+"), minus ("-"), or equal sign ("="), Excel interprets this value as a formula.  Locale-shaped strings (such as the date "19-8-2025" in nl-NL or fr-FR, format DD-MM-YYYY) are stored as text instead of as dates. To ensure dates are stored as dates, use a locale-aware API like `formulasLocal` or use a locale-neutral format like ISO (YYYY-MM-DD) or a numeric date serial.
     remarks: |-
       [API set: ExcelApi 1.1](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)
 
@@ -973,7 +973,7 @@ methods:
     uid: excel!Excel.Range#getIntersectionOrNullObject:member(1)
     package: excel!
     fullName: getIntersectionOrNullObject(anotherRange)
-    summary: Gets the range object that represents the rectangular intersection of the given ranges. If no intersection is found, then this method returns an object with its `isNullObject` property set to `true`<!-- -->. For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
+    summary: Gets the range object that represents the rectangular intersection of the given ranges.  If no intersection is found, then this method returns an object with its `isNullObject` property set to `true`<!-- -->.  For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
     remarks: |-
       [API set: ExcelApi 1.4](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)
 
@@ -1361,7 +1361,7 @@ methods:
     uid: excel!Excel.Range#getUsedRangeOrNullObject:member(1)
     package: excel!
     fullName: getUsedRangeOrNullObject(valuesOnly)
-    summary: Returns the used range of the given range object. If there are no used cells within the range, then this method returns an object with its `isNullObject` property set to `true`<!-- -->. For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
+    summary: Returns the used range of the given range object.  If there are no used cells within the range, then this method returns an object with its `isNullObject` property set to `true`<!-- -->.  For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
     remarks: |-
       [API set: ExcelApi 1.4](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)
 

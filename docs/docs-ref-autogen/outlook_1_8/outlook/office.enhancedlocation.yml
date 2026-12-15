@@ -71,10 +71,10 @@ methods:
           description: The locations to be added to the current list of locations.
           type: <xref uid="outlook!Office.LocationIdentifier:interface" />[]
         - id: options
-          description: 'An object literal that contains one or more of the following properties:- `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.'
+          description: 'An object literal that contains one or more of the following properties:-  `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.'
           type: <xref uid="office!Office.AsyncContextOptions:interface" />
         - id: callback
-          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter, `asyncResult`<!-- -->, which is an `Office.AsyncResult` object. Check the `status` property of `asyncResult` to determine if the call succeeded.
+          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter,  `asyncResult`<!-- -->, which is an `Office.AsyncResult` object. Check the `status` property of `asyncResult` to determine if the call succeeded.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;void&gt;) =&gt; void'
       return:
         type: void
@@ -104,7 +104,7 @@ methods:
           description: The locations to be added to the current list of locations.
           type: <xref uid="outlook!Office.LocationIdentifier:interface" />[]
         - id: callback
-          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter, `asyncResult`<!-- -->, which is an `Office.AsyncResult` object. Check the `status` property of `asyncResult` to determine if the call succeeded.
+          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter,  `asyncResult`<!-- -->, which is an `Office.AsyncResult` object. Check the `status` property of `asyncResult` to determine if the call succeeded.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;void&gt;) =&gt; void'
       return:
         type: void
@@ -157,10 +157,10 @@ methods:
       content: 'getAsync(options: Office.AsyncContextOptions, callback?: (asyncResult: Office.AsyncResult<LocationDetails[]>) => void): void;'
       parameters:
         - id: options
-          description: 'An object literal that contains one or more of the following properties:- `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.'
+          description: 'An object literal that contains one or more of the following properties:-  `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.'
           type: <xref uid="office!Office.AsyncContextOptions:interface" />
         - id: callback
-          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter, `asyncResult`<!-- -->, which is an `Office.AsyncResult` object. An array of `Office.LocationDetails` objects representing the locations of the appointment is returned in the `asyncResult.value` property.
+          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter,  `asyncResult`<!-- -->, which is an `Office.AsyncResult` object. An array of `Office.LocationDetails` objects representing the locations of the  appointment is returned in the `asyncResult.value` property.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;<xref uid="outlook!Office.LocationDetails:interface" />[]&gt;) =&gt; void'
       return:
         type: void
@@ -189,7 +189,7 @@ methods:
       content: 'getAsync(callback?: (asyncResult: Office.AsyncResult<LocationDetails[]>) => void): void;'
       parameters:
         - id: callback
-          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter, `asyncResult`<!-- -->, which is an `Office.AsyncResult` object. An array of `Office.LocationDetails` objects representing the locations of the appointment is returned in the `asyncResult.value` property.
+          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter,  `asyncResult`<!-- -->, which is an `Office.AsyncResult` object. An array of `Office.LocationDetails` objects representing the locations of the  appointment is returned in the `asyncResult.value` property.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;<xref uid="outlook!Office.LocationDetails:interface" />[]&gt;) =&gt; void'
       return:
         type: void
@@ -242,10 +242,10 @@ methods:
           description: The locations to be removed from the current list of locations.
           type: <xref uid="outlook!Office.LocationIdentifier:interface" />[]
         - id: options
-          description: 'An object literal that contains one or more of the following properties:- `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.'
+          description: 'An object literal that contains one or more of the following properties:-  `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.'
           type: <xref uid="office!Office.AsyncContextOptions:interface" />
         - id: callback
-          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter, `asyncResult`<!-- -->, which is an `Office.AsyncResult` object. Check the `status` property of `asyncResult` to determine if the call succeeded.
+          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter,  `asyncResult`<!-- -->, which is an `Office.AsyncResult` object. Check the `status` property of `asyncResult` to determine if the call succeeded.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;void&gt;) =&gt; void'
       return:
         type: void
@@ -274,7 +274,7 @@ methods:
           description: The locations to be removed from the current list of locations.
           type: <xref uid="outlook!Office.LocationIdentifier:interface" />[]
         - id: callback
-          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter, `asyncResult`<!-- -->, which is an `Office.AsyncResult` object. Check the `status` property of `asyncResult` to determine if the call succeeded.
+          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter,  `asyncResult`<!-- -->, which is an `Office.AsyncResult` object. Check the `status` property of `asyncResult` to determine if the call succeeded.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;void&gt;) =&gt; void'
       return:
         type: void

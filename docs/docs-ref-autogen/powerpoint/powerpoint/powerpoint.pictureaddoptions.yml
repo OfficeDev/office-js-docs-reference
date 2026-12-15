@@ -47,7 +47,7 @@ properties:
     uid: powerpoint!PowerPoint.PictureAddOptions#height:member
     package: powerpoint!
     fullName: height
-    summary: Specifies the height, in points, of the picture. When not provided, the default value is 72 points (1 inch). Throws an `InvalidArgument` exception when set with a negative value.
+    summary: Specifies the height, in points, of the picture.  When not provided, the default value is 72 points (1 inch).  Throws an `InvalidArgument` exception when set with a negative value.
     remarks: '[API set: PowerPointApi BETA (PREVIEW ONLY)](/javascript/api/requirement-sets/powerpoint/powerpoint-api-requirement-sets)'
 
     isPreview: true
@@ -60,7 +60,7 @@ properties:
     uid: powerpoint!PowerPoint.PictureAddOptions#left:member
     package: powerpoint!
     fullName: left
-    summary: Specifies the distance, in points, from the left side of the picture to the left side of the slide. When not provided, the default value is 0.
+    summary: Specifies the distance, in points, from the left side of the picture to the left side of the slide.  When not provided, the default value is 0.
     remarks: '[API set: PowerPointApi BETA (PREVIEW ONLY)](/javascript/api/requirement-sets/powerpoint/powerpoint-api-requirement-sets)'
 
     isPreview: true
@@ -73,7 +73,7 @@ properties:
     uid: powerpoint!PowerPoint.PictureAddOptions#top:member
     package: powerpoint!
     fullName: top
-    summary: Specifies the distance, in points, from the top edge of the picture to the top edge of the slide. When not provided, the default value is 0.
+    summary: Specifies the distance, in points, from the top edge of the picture to the top edge of the slide.  When not provided, the default value is 0.
     remarks: '[API set: PowerPointApi BETA (PREVIEW ONLY)](/javascript/api/requirement-sets/powerpoint/powerpoint-api-requirement-sets)'
 
     isPreview: true
@@ -86,7 +86,7 @@ properties:
     uid: powerpoint!PowerPoint.PictureAddOptions#width:member
     package: powerpoint!
     fullName: width
-    summary: Specifies the width, in points, of the picture. When not provided, the default value is 72 points (1 inch). Throws an `InvalidArgument` exception when set with a negative value.
+    summary: Specifies the width, in points, of the picture.  When not provided, the default value is 72 points (1 inch).  Throws an `InvalidArgument` exception when set with a negative value.
     remarks: '[API set: PowerPointApi BETA (PREVIEW ONLY)](/javascript/api/requirement-sets/powerpoint/powerpoint-api-requirement-sets)'
 
     isPreview: true

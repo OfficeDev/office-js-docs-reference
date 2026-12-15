@@ -17,7 +17,7 @@ properties:
     uid: excel!Excel.Interfaces.DataBarConditionalFormatData#axisColor:member
     package: excel!
     fullName: axisColor
-    summary: HTML color code representing the color of the Axis line, in the form \#RRGGBB (e.g., "FFA500") or as a named HTML color (e.g., "orange"). Value is "" (an empty string) if no axis is present or set.
+    summary: HTML color code representing the color of the Axis line, in the form \#RRGGBB (e.g., "FFA500") or as a named HTML color (e.g., "orange").  Value is "" (an empty string) if no axis is present or set.
     remarks: '[API set: ExcelApi 1.6](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -56,7 +56,7 @@ properties:
     uid: excel!Excel.Interfaces.DataBarConditionalFormatData#lowerBoundRule:member
     package: excel!
     fullName: lowerBoundRule
-    summary: The rule for what constitutes the lower bound (and how to calculate it, if applicable) for a data bar. The `ConditionalDataBarRule` object must be set as a JSON object (use `x.lowerBoundRule = {...}` instead of `x.lowerBoundRule.formula = ...`<!-- -->).
+    summary: The rule for what constitutes the lower bound (and how to calculate it, if applicable) for a data bar.  The `ConditionalDataBarRule` object must be set as a JSON object (use `x.lowerBoundRule = {...}` instead of `x.lowerBoundRule.formula = ...`<!-- -->).
     remarks: '[API set: ExcelApi 1.6](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -108,7 +108,7 @@ properties:
     uid: excel!Excel.Interfaces.DataBarConditionalFormatData#upperBoundRule:member
     package: excel!
     fullName: upperBoundRule
-    summary: The rule for what constitutes the upper bound (and how to calculate it, if applicable) for a data bar. The `ConditionalDataBarRule` object must be set as a JSON object (use `x.upperBoundRule = {...}` instead of `x.upperBoundRule.formula = ...`<!-- -->).
+    summary: The rule for what constitutes the upper bound (and how to calculate it, if applicable) for a data bar.  The `ConditionalDataBarRule` object must be set as a JSON object (use `x.upperBoundRule = {...}` instead of `x.upperBoundRule.formula = ...`<!-- -->).
     remarks: '[API set: ExcelApi 1.6](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false

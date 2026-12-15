@@ -14,7 +14,7 @@ properties:
     uid: excel!Excel.Interfaces.WorkbookUpdateData#chartDataPointTrack:member
     package: excel!
     fullName: chartDataPointTrack
-    summary: True if all charts in the workbook are tracking the actual data points to which they are attached. False if the charts track the index of the data points.
+    summary: True if all charts in the workbook are tracking the actual data points to which they are attached.  False if the charts track the index of the data points.
     remarks: '\[Api set: ExcelApi 1.9\]'
 
     isPreview: false
@@ -27,7 +27,7 @@ properties:
     uid: excel!Excel.Interfaces.WorkbookUpdateData#isDirty:member
     package: excel!
     fullName: isDirty
-    summary: Specifies if changes have been made since the workbook was last saved. You can set this property to `true` if you want to close a modified workbook without either saving it or being prompted to save it.
+    summary: Specifies if changes have been made since the workbook was last saved.  You can set this property to `true` if you want to close a modified workbook without either saving it or being prompted to save it.
     remarks: '\[Api set: ExcelApi 1.9\]'
 
     isPreview: false
@@ -53,7 +53,7 @@ properties:
     uid: excel!Excel.Interfaces.WorkbookUpdateData#usePrecisionAsDisplayed:member
     package: excel!
     fullName: usePrecisionAsDisplayed
-    summary: True if calculations in this workbook will be done using only the precision of the numbers as they're displayed. Data will permanently lose accuracy when switching this property from `false` to `true`<!-- -->.
+    summary: True if calculations in this workbook will be done using only the precision of the numbers as they're displayed.  Data will permanently lose accuracy when switching this property from `false` to `true`<!-- -->.
     remarks: '\[Api set: ExcelApi 1.9\]'
 
     isPreview: false

@@ -6,7 +6,7 @@ fullName: Excel.Interfaces.TableRowLoadOptions
 summary: |-
   Represents a row in a table.
 
-  Note that unlike ranges or columns, which will adjust if new rows or columns are added before them, a `TableRow` object represents the physical location of the table row, but not the data. That is, if the data is sorted or if new rows are added, a table row will continue to point at the index for which it was created.
+  Note that unlike ranges or columns, which will adjust if new rows or columns are added before them,  a `TableRow` object represents the physical location of the table row, but not the data.  That is, if the data is sorted or if new rows are added, a table row will continue  to point at the index for which it was created.
 remarks: |-
   [API set: ExcelApi 1.1](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)
 
@@ -48,7 +48,7 @@ properties:
     uid: excel!Excel.Interfaces.TableRowLoadOptions#values:member
     package: excel!
     fullName: values
-    summary: Represents the raw values of the specified range. The data returned could be a string, number, or Boolean. Cells that contain an error will return the error string. If the returned value starts with a plus ("+"), minus ("-"), or equal sign ("="), Excel interprets this value as a formula.
+    summary: Represents the raw values of the specified range. The data returned could be a string, number, or Boolean. Cells that contain an error will return the error string.  If the returned value starts with a plus ("+"), minus ("-"), or equal sign ("="), Excel interprets this value as a formula.
     remarks: '[API set: ExcelApi 1.1](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false

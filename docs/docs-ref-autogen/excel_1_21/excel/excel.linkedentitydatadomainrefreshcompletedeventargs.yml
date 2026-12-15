@@ -33,7 +33,7 @@ properties:
     uid: excel!Excel.LinkedEntityDataDomainRefreshCompletedEventArgs#id:member
     package: excel!
     fullName: id
-    summary: Gets the ID of the linked entity data domain whose `LinkedEntityCellValue` objects were refreshed. This ID is defined by Office Add-ins. This ID is not applicable to linked entity data domains defined by service data providers, such as Bing or Power BI.
+    summary: Gets the ID of the linked entity data domain whose `LinkedEntityCellValue` objects were refreshed. This ID is defined by Office Add-ins.  This ID is not applicable to linked entity data domains defined by service data providers, such as Bing or Power BI.
     remarks: |-
       \[Api set: ExcelApi 1.19\]
 

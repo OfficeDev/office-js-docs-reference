@@ -13,7 +13,7 @@ fields:
     uid: excel!Excel.SaveBehavior.prompt:member
     package: excel!
     summary: |-
-      Prompts the "Save As" experience to the user if the workbook has not been saved, Ignored if the workbook was previously saved.
+      Prompts the "Save As" experience to the user if the workbook has not been saved,  Ignored if the workbook was previously saved.
 
       * \[Api set: ExcelApi 1.9\]
     value: '"Prompt"'
@@ -21,7 +21,7 @@ fields:
     uid: excel!Excel.SaveBehavior.save:member
     package: excel!
     summary: |-
-      Save the workbook without prompting the user. If file is not saved, it will save it with default name in the default location.
+      Save the workbook without prompting the user. If file is not saved,  it will save it with default name in the default location.
 
       * \[Api set: ExcelApi 1.9\]
     value: '"Save"'

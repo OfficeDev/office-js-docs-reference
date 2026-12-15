@@ -92,7 +92,7 @@ properties:
     uid: excel!Excel.Interfaces.RangeFontData#subscript:member
     package: excel!
     fullName: subscript
-    summary: Specifies the subscript status of font. Returns `true` if all the fonts of the range are subscript. Returns `false` if all the fonts of the range are superscript or normal (neither superscript, nor subscript). Returns `null` otherwise.
+    summary: Specifies the subscript status of font.  Returns `true` if all the fonts of the range are subscript.  Returns `false` if all the fonts of the range are superscript or normal (neither superscript, nor subscript).  Returns `null` otherwise.
     remarks: '\[Api set: ExcelApi 1.9\]'
 
     isPreview: false
@@ -105,7 +105,7 @@ properties:
     uid: excel!Excel.Interfaces.RangeFontData#superscript:member
     package: excel!
     fullName: superscript
-    summary: Specifies the superscript status of font. Returns `true` if all the fonts of the range are superscript. Returns `false` if all the fonts of the range are subscript or normal (neither superscript, nor subscript). Returns `null` otherwise.
+    summary: Specifies the superscript status of font.  Returns `true` if all the fonts of the range are superscript.  Returns `false` if all the fonts of the range are subscript or normal (neither superscript, nor subscript).  Returns `null` otherwise.
     remarks: '\[Api set: ExcelApi 1.9\]'
 
     isPreview: false
@@ -118,7 +118,7 @@ properties:
     uid: excel!Excel.Interfaces.RangeFontData#tintAndShade:member
     package: excel!
     fullName: tintAndShade
-    summary: Specifies a double that lightens or darkens a color for the range font. The value is between -1 (darkest) and 1 (brightest), with 0 for the original color. A `null` value indicates that the entire range doesn't have a uniform font `tintAndShade` setting.
+    summary: Specifies a double that lightens or darkens a color for the range font. The value is between -1 (darkest) and 1 (brightest), with 0 for the original color.  A `null` value indicates that the entire range doesn't have a uniform font `tintAndShade` setting.
     remarks: '\[Api set: ExcelApi 1.9\]'
 
     isPreview: false

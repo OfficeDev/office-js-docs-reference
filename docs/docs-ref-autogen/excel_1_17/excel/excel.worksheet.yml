@@ -3,7 +3,7 @@ name: Excel.Worksheet
 uid: excel!Excel.Worksheet:class
 package: excel!
 fullName: Excel.Worksheet
-summary: An Excel worksheet is a grid of cells. It can contain data, tables, charts, etc. To learn more about the worksheet object model, read [Work with worksheets using the Excel JavaScript API](https://learn.microsoft.com/office/dev/add-ins/excel/excel-add-ins-worksheets)<!-- -->.
+summary: An Excel worksheet is a grid of cells. It can contain data, tables, charts, etc.  To learn more about the worksheet object model, read [Work with worksheets using the Excel JavaScript API](https://learn.microsoft.com/office/dev/add-ins/excel/excel-add-ins-worksheets)<!-- -->.
 remarks: |-
   [API set: ExcelApi 1.1](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)
 
@@ -184,7 +184,7 @@ properties:
     uid: excel!Excel.Worksheet#enableCalculation:member
     package: excel!
     fullName: enableCalculation
-    summary: Determines if Excel should recalculate the worksheet when necessary. True if Excel recalculates the worksheet when necessary. False if Excel doesn't recalculate the sheet.
+    summary: Determines if Excel should recalculate the worksheet when necessary.  True if Excel recalculates the worksheet when necessary. False if Excel doesn't recalculate the sheet.
     remarks: '[API set: ExcelApi 1.9](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -552,7 +552,7 @@ properties:
     uid: excel!Excel.Worksheet#standardWidth:member
     package: excel!
     fullName: standardWidth
-    summary: Specifies the standard (default) width of all the columns in the worksheet. One unit of column width is equal to the width of one character in the Normal style. For proportional fonts, the width of the character 0 (zero) is used.
+    summary: Specifies the standard (default) width of all the columns in the worksheet.  One unit of column width is equal to the width of one character in the Normal style. For proportional fonts, the width of the character 0 (zero) is used.
     remarks: '[API set: ExcelApi 1.7](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -565,7 +565,7 @@ properties:
     uid: excel!Excel.Worksheet#tabColor:member
     package: excel!
     fullName: tabColor
-    summary: The tab color of the worksheet. When retrieving the tab color, if the worksheet is invisible, the value will be `null`<!-- -->. If the worksheet is visible but the tab color is set to auto, an empty string will be returned. Otherwise, the property will be set to a color, in the form \#RRGGBB (e.g., "FFA500"). When setting the color, use an empty-string to set an "auto" color, or a real color otherwise.
+    summary: The tab color of the worksheet.  When retrieving the tab color, if the worksheet is invisible, the value will be `null`<!-- -->. If the worksheet is visible but the tab color is set to auto, an empty string will be returned. Otherwise, the property will be set to a color, in the form \#RRGGBB (e.g., "FFA500").  When setting the color, use an empty-string to set an "auto" color, or a real color otherwise.
     remarks: |-
       [API set: ExcelApi 1.7](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)
 
@@ -884,7 +884,7 @@ methods:
           type: <xref uid="excel!Excel.WorksheetSearchCriteria:interface" />
       return:
         type: <xref uid="excel!Excel.RangeAreas:class" />
-        description: A `RangeAreas` object, comprising one or more rectangular ranges, that matches the search criteria. If there are no matches, then this method returns an object with its `isNullObject` property set to `true`<!-- -->. For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
+        description: A `RangeAreas` object, comprising one or more rectangular ranges, that matches the search criteria.  If there are no matches, then this method returns an object with its `isNullObject` property set to `true`<!-- -->.  For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
   - name: getCell(row, column)
     uid: excel!Excel.Worksheet#getCell:member(1)
     package: excel!
@@ -976,7 +976,7 @@ methods:
     uid: excel!Excel.Worksheet#getNextOrNullObject:member(1)
     package: excel!
     fullName: getNextOrNullObject(visibleOnly)
-    summary: Gets the worksheet that follows this one. If there are no worksheets following this one, then this method returns an object with its `isNullObject` property set to `true`<!-- -->. For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
+    summary: Gets the worksheet that follows this one.  If there are no worksheets following this one, then this method returns an object with its `isNullObject` property set to `true`<!-- -->.  For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
     remarks: '[API set: ExcelApi 1.5](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -1040,7 +1040,7 @@ methods:
     uid: excel!Excel.Worksheet#getPreviousOrNullObject:member(1)
     package: excel!
     fullName: getPreviousOrNullObject(visibleOnly)
-    summary: Gets the worksheet that precedes this one. If there are no previous worksheets, then this method returns an object with its `isNullObject` property set to `true`<!-- -->. For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
+    summary: Gets the worksheet that precedes this one.  If there are no previous worksheets, then this method returns an object with its `isNullObject` property set to `true`<!-- -->.  For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
     remarks: '[API set: ExcelApi 1.5](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -1187,7 +1187,7 @@ methods:
     uid: excel!Excel.Worksheet#getUsedRangeOrNullObject:member(1)
     package: excel!
     fullName: getUsedRangeOrNullObject(valuesOnly)
-    summary: The used range is the smallest range that encompasses any cells that have a value or formatting assigned to them. If the entire worksheet is blank, then this method returns an object with its `isNullObject` property set to `true`<!-- -->. For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
+    summary: The used range is the smallest range that encompasses any cells that have a value or formatting assigned to them.  If the entire worksheet is blank, then this method returns an object with its `isNullObject` property set to `true`<!-- -->.  For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
     remarks: |-
       [API set: ExcelApi 1.4](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)
 
@@ -1406,7 +1406,7 @@ methods:
     uid: excel!Excel.Worksheet#showOutlineLevels:member(1)
     package: excel!
     fullName: showOutlineLevels(rowLevels, columnLevels)
-    summary: Shows row or column groups by their outline levels. Outlines groups and summarizes a list of data in the worksheet. The `rowLevels` and `columnLevels` parameters specify how many levels of the outline will be displayed. The acceptable argument range is between 0 and 8. A value of 0 does not change the current display. A value greater than the current number of levels displays all the levels.
+    summary: Shows row or column groups by their outline levels.  Outlines groups and summarizes a list of data in the worksheet.  The `rowLevels` and `columnLevels` parameters specify how many levels of the outline will be displayed.  The acceptable argument range is between 0 and 8.  A value of 0 does not change the current display. A value greater than the current number of levels displays all the levels.
     remarks: |-
       [API set: ExcelApi 1.10](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)
 

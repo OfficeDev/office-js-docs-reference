@@ -136,10 +136,10 @@ methods:
           description: The string to be added to the end of the body. The string is limited to 5,000 characters.
           type: string
         - id: options
-          description: 'An object literal that contains one or more of the following properties:- `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function. `coercionType`<!-- -->: The desired format for the data to be appended. The string in the `data` parameter will be converted to this format.'
+          description: 'An object literal that contains one or more of the following properties:-  `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.  `coercionType`<!-- -->: The desired format for the data to be appended. The string in the `data` parameter will be converted to this format.'
           type: <xref uid="office!Office.AsyncContextOptions:interface" /> & <xref uid="outlook!Office.CoercionTypeOptions:interface" />
         - id: callback
-          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter of type `Office.AsyncResult`<!-- -->. Any errors encountered will be provided in the `asyncResult.error` property.
+          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter  of type `Office.AsyncResult`<!-- -->. Any errors encountered will be provided in the `asyncResult.error` property.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;void&gt;) =&gt; void'
       return:
         type: void
@@ -190,7 +190,7 @@ methods:
           description: The string to be added to the end of the body. The string is limited to 5,000 characters.
           type: string
         - id: callback
-          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter of type `Office.AsyncResult`<!-- -->. Any errors encountered will be provided in the `asyncResult.error` property.
+          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter  of type `Office.AsyncResult`<!-- -->. Any errors encountered will be provided in the `asyncResult.error` property.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;void&gt;) =&gt; void'
       return:
         type: void
@@ -232,10 +232,10 @@ methods:
           description: The format for the returned body.
           type: <xref uid="office!Office.CoercionType:enum" /> | string
         - id: options
-          description: 'An object literal that contains one or more of the following properties. `asyncContext`<!-- -->: Any data you want to access in the callback function. `bodyMode`<!-- -->: In Outlook on the web, on mobile devices, and in the new Outlook on Windows, specifies whether only the body of the current message or the entire body of a message conversation is returned. If a value isn''t specified, `bodyMode` defaults to `Office.MailboxEnums.BodyMode.FullBody`<!-- -->, which returns the entire body of a message conversation. The `bodyMode` property only applies to replies on the Message Compose surface. It''s ignored in Outlook on Windows (classic) and on Mac.'
+          description: 'An object literal that contains one or more of the following properties.  `asyncContext`<!-- -->: Any data you want to access in the callback function.  `bodyMode`<!-- -->: In Outlook on the web, on mobile devices, and in the new Outlook on Windows, specifies whether only the body of the current message or the entire body of a message conversation is returned.  If a value isn''t specified, `bodyMode` defaults to `Office.MailboxEnums.BodyMode.FullBody`<!-- -->, which returns the entire body of a message conversation. The `bodyMode` property only  applies to replies on the Message Compose surface. It''s ignored in Outlook on Windows (classic) and on Mac.'
           type: '<xref uid="office!Office.AsyncContextOptions:interface" /> & { bodyMode?: <xref uid="outlook!Office.MailboxEnums.BodyMode:enum" /> }'
         - id: callback
-          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter of type Office.AsyncResult. The body is provided in the requested format in the `asyncResult.value` property.
+          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter  of type Office.AsyncResult. The body is provided in the requested format in the `asyncResult.value` property.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;string&gt;) =&gt; void'
       return:
         type: void
@@ -310,7 +310,7 @@ methods:
           description: The format for the returned body.
           type: <xref uid="office!Office.CoercionType:enum" /> | string
         - id: callback
-          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter of type Office.AsyncResult. The body is provided in the requested format in the `asyncResult.value` property.
+          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter  of type Office.AsyncResult. The body is provided in the requested format in the `asyncResult.value` property.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;string&gt;) =&gt; void'
       return:
         type: void
@@ -351,10 +351,10 @@ methods:
       content: 'getTypeAsync(options: Office.AsyncContextOptions, callback?: (asyncResult: Office.AsyncResult<Office.CoercionType>) => void): void;'
       parameters:
         - id: options
-          description: 'An object literal that contains one or more of the following properties:- `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.'
+          description: 'An object literal that contains one or more of the following properties:-  `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.'
           type: <xref uid="office!Office.AsyncContextOptions:interface" />
         - id: callback
-          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter of type `Office.AsyncResult`<!-- -->. The content type is returned as one of the `CoercionType` values in the `asyncResult.value` property.
+          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter  of type `Office.AsyncResult`<!-- -->.  The content type is returned as one of the `CoercionType` values in the `asyncResult.value` property.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;<xref uid="office!Office.CoercionType:enum" />&gt;) =&gt; void'
       return:
         type: void
@@ -379,7 +379,7 @@ methods:
       content: 'getTypeAsync(callback?: (asyncResult: Office.AsyncResult<Office.CoercionType>) => void): void;'
       parameters:
         - id: callback
-          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter of type `Office.AsyncResult`<!-- -->. The content type is returned as one of the `CoercionType` values in the `asyncResult.value` property.
+          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter  of type `Office.AsyncResult`<!-- -->.  The content type is returned as one of the `CoercionType` values in the `asyncResult.value` property.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;<xref uid="office!Office.CoercionType:enum" />&gt;) =&gt; void'
       return:
         type: void
@@ -457,10 +457,10 @@ methods:
           description: The string to be inserted at the beginning of the body. The string is limited to 1,000,000 characters.
           type: string
         - id: options
-          description: 'An object literal that contains one or more of the following properties:- `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function. `coercionType`<!-- -->: The desired format for the body. The string in the `data` parameter will be converted to this format.'
+          description: 'An object literal that contains one or more of the following properties:-  `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.  `coercionType`<!-- -->: The desired format for the body. The string in the `data` parameter will be converted to this format.'
           type: <xref uid="office!Office.AsyncContextOptions:interface" /> & <xref uid="outlook!Office.CoercionTypeOptions:interface" />
         - id: callback
-          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter of type `Office.AsyncResult`<!-- -->. Any errors encountered will be provided in the `asyncResult.error` property.
+          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter  of type `Office.AsyncResult`<!-- -->. Any errors encountered will be provided in the `asyncResult.error` property.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;void&gt;) =&gt; void'
       return:
         type: void
@@ -508,7 +508,7 @@ methods:
           description: The string to be inserted at the beginning of the body. The string is limited to 1,000,000 characters.
           type: string
         - id: callback
-          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter of type `Office.AsyncResult`<!-- -->. Any errors encountered will be provided in the `asyncResult.error` property.
+          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter  of type `Office.AsyncResult`<!-- -->. Any errors encountered will be provided in the `asyncResult.error` property.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;void&gt;) =&gt; void'
       return:
         type: void
@@ -599,10 +599,10 @@ methods:
           description: The string that replaces the existing body. The string is limited to 1,000,000 characters.
           type: string
         - id: options
-          description: 'An object literal that contains one or more of the following properties. `asyncContext`<!-- -->: Any data you want to access in the callback function. `coercionType`<!-- -->: The desired format for the body. The string in the `data` parameter is converted to this format. `bodyMode`<!-- -->: In Outlook on the web and new Outlook on Windows, specifies whether only the body of the current message or the entire body of a message conversation is set. If a value isn''t specified, `bodyMode` defaults to `Office.MailboxEnums.BodyMode.FullBody`<!-- -->, which replaces the entire body, including previous messages in the conversation thread. The `bodyMode` property only applies to replies on the Message Compose surface. It''s ignored in Outlook on Windows (classic), on Mac, and on mobile devices.'
+          description: 'An object literal that contains one or more of the following properties.  `asyncContext`<!-- -->: Any data you want to access in the callback function.  `coercionType`<!-- -->: The desired format for the body. The string in the `data` parameter is converted to this format.  `bodyMode`<!-- -->: In Outlook on the web and new Outlook on Windows, specifies whether only the body of the current message or the entire body of a message conversation is set.  If a value isn''t specified, `bodyMode` defaults to `Office.MailboxEnums.BodyMode.FullBody`<!-- -->, which replaces the entire body, including previous messages in the conversation thread.  The `bodyMode` property only applies to replies on the Message Compose surface. It''s ignored in Outlook on Windows (classic), on Mac, and on mobile devices.'
           type: '<xref uid="office!Office.AsyncContextOptions:interface" /> & <xref uid="outlook!Office.CoercionTypeOptions:interface" /> & { bodyMode?: <xref uid="outlook!Office.MailboxEnums.BodyMode:enum" /> }'
         - id: callback
-          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter of type Office.AsyncResult. Any errors encountered will be provided in the `asyncResult.error` property.
+          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter  of type Office.AsyncResult. Any errors encountered will be provided in the `asyncResult.error` property.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;void&gt;) =&gt; void'
       return:
         type: void
@@ -658,7 +658,7 @@ methods:
           description: The string that will replace the existing body. The string is limited to 1,000,000 characters.
           type: string
         - id: callback
-          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter of type Office.AsyncResult. Any errors encountered will be provided in the `asyncResult.error` property.
+          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter  of type Office.AsyncResult. Any errors encountered will be provided in the `asyncResult.error` property.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;void&gt;) =&gt; void'
       return:
         type: void
@@ -735,10 +735,10 @@ methods:
           description: The string that will replace the existing body. The string is limited to 1,000,000 characters.
           type: string
         - id: options
-          description: 'An object literal that contains one or more of the following properties:- `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function. `coercionType`<!-- -->: The desired format for the body. The string in the `data` parameter will be converted to this format.'
+          description: 'An object literal that contains one or more of the following properties:-  `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.  `coercionType`<!-- -->: The desired format for the body. The string in the `data` parameter will be converted to this format.'
           type: <xref uid="office!Office.AsyncContextOptions:interface" /> & <xref uid="outlook!Office.CoercionTypeOptions:interface" />
         - id: callback
-          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter of type `Office.AsyncResult`<!-- -->. Any errors encountered will be provided in the `asyncResult.error` property.
+          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter  of type `Office.AsyncResult`<!-- -->. Any errors encountered will be provided in the `asyncResult.error` property.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;void&gt;) =&gt; void'
       return:
         type: void
@@ -785,7 +785,7 @@ methods:
           description: The string that will replace the existing body. The string is limited to 1,000,000 characters.
           type: string
         - id: callback
-          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter of type `Office.AsyncResult`<!-- -->. Any errors encountered will be provided in the `asyncResult.error` property.
+          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter  of type `Office.AsyncResult`<!-- -->. Any errors encountered will be provided in the `asyncResult.error` property.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;void&gt;) =&gt; void'
       return:
         type: void
@@ -873,10 +873,10 @@ methods:
           description: The string that represents the signature to be set in the body of the mail. This string is limited to 30,000 characters.
           type: string
         - id: options
-          description: 'An object literal that contains one or more of the following properties:- `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function. `coercionType`<!-- -->: The format the signature should be set to. If Text, the method sets the signature to plain text, removing any HTML tags present. If Html, the method sets the signature to HTML.'
+          description: 'An object literal that contains one or more of the following properties:-  `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.  `coercionType`<!-- -->: The format the signature should be set to. If Text, the method sets the signature to plain text,  removing any HTML tags present. If Html, the method sets the signature to HTML.'
           type: <xref uid="office!Office.AsyncContextOptions:interface" /> & <xref uid="outlook!Office.CoercionTypeOptions:interface" />
         - id: callback
-          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter of type `Office.AsyncResult`<!-- -->.
+          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter  of type `Office.AsyncResult`<!-- -->.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;void&gt;) =&gt; void'
       return:
         type: void
@@ -922,7 +922,7 @@ methods:
           description: The string that represents the signature to be set in the body of the mail. This string is limited to 30,000 characters.
           type: string
         - id: callback
-          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter of type `Office.AsyncResult`<!-- -->.
+          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter  of type `Office.AsyncResult`<!-- -->.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;void&gt;) =&gt; void'
       return:
         type: void

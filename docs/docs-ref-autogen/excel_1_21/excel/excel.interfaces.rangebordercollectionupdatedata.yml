@@ -27,7 +27,7 @@ properties:
     uid: excel!Excel.Interfaces.RangeBorderCollectionUpdateData#tintAndShade:member
     package: excel!
     fullName: tintAndShade
-    summary: Specifies a double that lightens or darkens a color for range borders. The value is between -1 (darkest) and 1 (brightest), with 0 for the original color. A `null` value indicates that the entire border collection doesn't have a uniform `tintAndShade` setting.
+    summary: Specifies a double that lightens or darkens a color for range borders. The value is between -1 (darkest) and 1 (brightest), with 0 for the original color.  A `null` value indicates that the entire border collection doesn't have a uniform `tintAndShade` setting.
     remarks: '\[Api set: ExcelApi 1.9\]'
 
     isPreview: false

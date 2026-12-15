@@ -3,7 +3,7 @@ name: Excel.Shape
 uid: excel!Excel.Shape:class
 package: excel!
 fullName: Excel.Shape
-summary: Represents a generic shape object in the worksheet. A shape could be a geometric shape, a line, a group of shapes, etc. To learn more about the shape object model, read [Work with shapes using the Excel JavaScript API](https://learn.microsoft.com/office/dev/add-ins/excel/excel-add-ins-shapes)<!-- -->.
+summary: Represents a generic shape object in the worksheet. A shape could be a geometric shape, a line, a group of shapes, etc.  To learn more about the shape object model, read [Work with shapes using the Excel JavaScript API](https://learn.microsoft.com/office/dev/add-ins/excel/excel-add-ins-shapes)<!-- -->.
 remarks: |-
   [API set: ExcelApi 1.9](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)
 
@@ -77,7 +77,7 @@ properties:
     uid: excel!Excel.Shape#displayName:member
     package: excel!
     fullName: displayName
-    summary: Gets the display name of the shape. A newly created shape has a generated name that is localized and may not match its `name`<!-- -->. In this scenario, you can use this API to get the name that is displayed in the UI.
+    summary: Gets the display name of the shape.  A newly created shape has a generated name that is localized and may not match its `name`<!-- -->.  In this scenario, you can use this API to get the name that is displayed in the UI.
     remarks: '[API set: ExcelApi 1.15](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -176,7 +176,7 @@ properties:
     uid: excel!Excel.Shape#height:member
     package: excel!
     fullName: height
-    summary: Specifies the height, in points, of the shape. Throws an `InvalidArgument` exception when set with a negative value or zero as an input.
+    summary: Specifies the height, in points, of the shape.  Throws an `InvalidArgument` exception when set with a negative value or zero as an input.
     remarks: |-
       [API set: ExcelApi 1.9](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)
 
@@ -233,7 +233,7 @@ properties:
     uid: excel!Excel.Shape#left:member
     package: excel!
     fullName: left
-    summary: The distance, in points, from the left side of the shape to the left side of the worksheet. Throws an `InvalidArgument` exception when set with a negative value as an input.
+    summary: The distance, in points, from the left side of the shape to the left side of the worksheet.  Throws an `InvalidArgument` exception when set with a negative value as an input.
     remarks: '[API set: ExcelApi 1.9](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -460,7 +460,7 @@ properties:
     uid: excel!Excel.Shape#top:member
     package: excel!
     fullName: top
-    summary: The distance, in points, from the top edge of the shape to the top edge of the worksheet. Throws an `InvalidArgument` exception when set with a negative value as an input.
+    summary: The distance, in points, from the top edge of the shape to the top edge of the worksheet.  Throws an `InvalidArgument` exception when set with a negative value as an input.
     remarks: '[API set: ExcelApi 1.9](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -499,7 +499,7 @@ properties:
     uid: excel!Excel.Shape#width:member
     package: excel!
     fullName: width
-    summary: Specifies the width, in points, of the shape. Throws an `InvalidArgument` exception when set with a negative value or zero as an input.
+    summary: Specifies the width, in points, of the shape.  Throws an `InvalidArgument` exception when set with a negative value or zero as an input.
     remarks: '[API set: ExcelApi 1.9](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -526,7 +526,7 @@ methods:
     uid: excel!Excel.Shape#copyTo:member(1)
     package: excel!
     fullName: copyTo(destinationSheet)
-    summary: Copies and pastes a `Shape` object. The pasted shape is copied to the same pixel location as this shape.
+    summary: Copies and pastes a `Shape` object.  The pasted shape is copied to the same pixel location as this shape.
     remarks: '[API set: ExcelApi 1.10](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -665,7 +665,7 @@ methods:
     uid: excel!Excel.Shape#incrementRotation:member(1)
     package: excel!
     fullName: incrementRotation(increment)
-    summary: Rotates the shape clockwise around the z-axis by the specified number of degrees. Use the `rotation` property to set the absolute rotation of the shape.
+    summary: Rotates the shape clockwise around the z-axis by the specified number of degrees.  Use the `rotation` property to set the absolute rotation of the shape.
     remarks: |-
       [API set: ExcelApi 1.9](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)
 

@@ -251,7 +251,7 @@ properties:
     uid: excel!Excel.Interfaces.ChartData#showDataLabelsOverMaximum:member
     package: excel!
     fullName: showDataLabelsOverMaximum
-    summary: Specifies whether to show the data labels when the value is greater than the maximum value on the value axis. If the value axis becomes smaller than the size of the data points, you can use this property to set whether to show the data labels. This property applies to 2-D charts only.
+    summary: Specifies whether to show the data labels when the value is greater than the maximum value on the value axis.  If the value axis becomes smaller than the size of the data points, you can use this property to set whether to show the data labels.  This property applies to 2-D charts only.
     remarks: '[API set: ExcelApi 1.8](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false

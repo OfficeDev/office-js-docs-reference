@@ -3,7 +3,7 @@ name: Excel.Interfaces.RangeAreasLoadOptions
 uid: excel!Excel.Interfaces.RangeAreasLoadOptions:interface
 package: excel!
 fullName: Excel.Interfaces.RangeAreasLoadOptions
-summary: '`RangeAreas` represents a collection of one or more rectangular ranges in the same worksheet. To learn how to use discontiguous ranges, read [Work with multiple ranges simultaneously in Excel add-ins](https://learn.microsoft.com/office/dev/add-ins/excel/excel-add-ins-multiple-ranges)<!-- -->.'
+summary: '`RangeAreas` represents a collection of one or more rectangular ranges in the same worksheet.  To learn how to use discontiguous ranges, read [Work with multiple ranges simultaneously in Excel add-ins](https://learn.microsoft.com/office/dev/add-ins/excel/excel-add-ins-multiple-ranges)<!-- -->.'
 remarks: '\[Api set: ExcelApi 1.9\]'
 
 isPreview: false
@@ -131,7 +131,7 @@ properties:
     uid: excel!Excel.Interfaces.RangeAreasLoadOptions#style:member
     package: excel!
     fullName: style
-    summary: Represents the style for all ranges in this `RangeAreas` object. If the styles of the cells are inconsistent, `null` will be returned. For custom styles, the style name will be returned. For built-in styles, a string representing a value in the `BuiltInStyle` enum will be returned.
+    summary: Represents the style for all ranges in this `RangeAreas` object.  If the styles of the cells are inconsistent, `null` will be returned.  For custom styles, the style name will be returned. For built-in styles, a string representing a value in the `BuiltInStyle` enum will be returned.
     remarks: '\[Api set: ExcelApi 1.9\]'
 
     isPreview: false

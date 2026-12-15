@@ -3,7 +3,7 @@ name: Excel.Range
 uid: excel!Excel.Range:class
 package: excel!
 fullName: Excel.Range
-summary: Range represents a set of one or more contiguous cells such as a cell, a row, a column, or a block of cells. To learn more about how ranges are used throughout the API, start with [Ranges in the Excel JavaScript API](https://learn.microsoft.com/office/dev/add-ins/excel/excel-add-ins-core-concepts#ranges)<!-- -->.
+summary: Range represents a set of one or more contiguous cells such as a cell, a row, a column, or a block of cells.  To learn more about how ranges are used throughout the API, start with [Ranges in the Excel JavaScript API](https://learn.microsoft.com/office/dev/add-ins/excel/excel-add-ins-core-concepts#ranges)<!-- -->.
 remarks: |-
   [API set: ExcelApi 1.1](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)
 
@@ -311,7 +311,7 @@ properties:
     uid: excel!Excel.Range#hasSpill:member
     package: excel!
     fullName: hasSpill
-    summary: Represents if all cells have a spill border. Returns `true` if all cells have a spill border, or `false` if all cells do not have a spill border. Returns `null` if there are cells both with and without spill borders within the range.
+    summary: Represents if all cells have a spill border.  Returns `true` if all cells have a spill border, or `false` if all cells do not have a spill border.  Returns `null` if there are cells both with and without spill borders within the range.
     remarks: '[API set: ExcelApi 1.12](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -495,7 +495,7 @@ properties:
     uid: excel!Excel.Range#numberFormatLocal:member
     package: excel!
     fullName: numberFormatLocal
-    summary: Represents Excel's number format code for the given range, based on the language settings of the user. Excel does not perform any language or format coercion when getting or setting the `numberFormatLocal` property. Any returned text uses the locally-formatted strings based on the language specified in the system settings.
+    summary: Represents Excel's number format code for the given range, based on the language settings of the user.  Excel does not perform any language or format coercion when getting or setting the `numberFormatLocal` property.  Any returned text uses the locally-formatted strings based on the language specified in the system settings.
     remarks: '[API set: ExcelApi 1.7](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -547,7 +547,7 @@ properties:
     uid: excel!Excel.Range#savedAsArray:member
     package: excel!
     fullName: savedAsArray
-    summary: Represents if all the cells would be saved as an array formula. Returns `true` if all cells would be saved as an array formula, or `false` if all cells would not be saved as an array formula. Returns `null` if some cells would be saved as an array formula and some would not be.
+    summary: Represents if all the cells would be saved as an array formula.  Returns `true` if all cells would be saved as an array formula, or `false` if all cells would not be saved as an array formula.  Returns `null` if some cells would be saved as an array formula and some would not be.
     remarks: '[API set: ExcelApi 1.12](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -605,7 +605,7 @@ properties:
     uid: excel!Excel.Range#style:member
     package: excel!
     fullName: style
-    summary: Represents the style of the current range. If the styles of the cells are inconsistent, `null` will be returned. For custom styles, the style name will be returned. For built-in styles, a string representing a value in the `BuiltInStyle` enum will be returned.
+    summary: Represents the style of the current range.  If the styles of the cells are inconsistent, `null` will be returned.  For custom styles, the style name will be returned. For built-in styles, a string representing a value in the `BuiltInStyle` enum will be returned.
     remarks: |-
       [API set: ExcelApi 1.7](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)
 
@@ -663,7 +663,7 @@ properties:
     uid: excel!Excel.Range#values:member
     package: excel!
     fullName: values
-    summary: Represents the raw values of the specified range. The data returned could be a string, number, or Boolean. Cells that contain an error will return the error string. If the returned value starts with a plus ("+"), minus ("-"), or equal sign ("="), Excel interprets this value as a formula. Locale-shaped strings (such as the date "19-8-2025" in nl-NL or fr-FR, format DD-MM-YYYY) are stored as text instead of as dates. To ensure dates are stored as dates, use a locale-aware API like `formulasLocal` or use a locale-neutral format like ISO (YYYY-MM-DD) or a numeric date serial.
+    summary: Represents the raw values of the specified range. The data returned could be a string, number, or Boolean. Cells that contain an error will return the error string.  If the returned value starts with a plus ("+"), minus ("-"), or equal sign ("="), Excel interprets this value as a formula.  Locale-shaped strings (such as the date "19-8-2025" in nl-NL or fr-FR, format DD-MM-YYYY) are stored as text instead of as dates. To ensure dates are stored as dates, use a locale-aware API like `formulasLocal` or use a locale-neutral format like ISO (YYYY-MM-DD) or a numeric date serial.
     remarks: |-
       [API set: ExcelApi 1.1](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)
 
@@ -733,7 +733,7 @@ methods:
     package: excel!
     fullName: autoFill(destinationRange, autoFillType)
     summary: |-
-      Fills a range from the current range to the destination range using the specified AutoFill logic. The destination range can be `null` or can extend the source range either horizontally or vertically. Discontiguous ranges are not supported.
+      Fills a range from the current range to the destination range using the specified AutoFill logic.  The destination range can be `null` or can extend the source range either horizontally or vertically.  Discontiguous ranges are not supported.
 
       For more information, see [Use AutoFill and Flash Fill](https://support.microsoft.com/office/2e79a709-c814-4b27-8bc2-c4dc84d49464)<!-- -->.
     remarks: |-
@@ -774,7 +774,7 @@ methods:
     package: excel!
     fullName: autoFill(destinationRange, autoFillType)
     summary: |-
-      Fills a range from the current range to the destination range using the specified AutoFill logic. The destination range can be `null` or can extend the source range either horizontally or vertically. Discontiguous ranges are not supported.
+      Fills a range from the current range to the destination range using the specified AutoFill logic.  The destination range can be `null` or can extend the source range either horizontally or vertically.  Discontiguous ranges are not supported.
 
       For more information, see [Use AutoFill and Flash Fill](https://support.microsoft.com/office/2e79a709-c814-4b27-8bc2-c4dc84d49464)<!-- -->.
     remarks: '[API set: ExcelApi 1.9, ExcelApi Preview for null `destinationRange`<!-- -->](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
@@ -898,7 +898,7 @@ methods:
     uid: excel!Excel.Range#copyFrom:member(1)
     package: excel!
     fullName: copyFrom(sourceRange, copyType, skipBlanks, transpose)
-    summary: 'Copies cell data or formatting from the source range or `RangeAreas` to the current range. The destination range can be a different size than the source range or `RangeAreas`<!-- -->. The destination is expanded automatically if it''s smaller than the source. Note: Like the copy functionality in the Excel UI, if the destination range is an exact multiple greater than the source range in either rows or columns, then the source content is replicated multiple times. For example, a 2x2 range copy into a 2x6 range will result in 3 copies of the original 2x2 range.'
+    summary: 'Copies cell data or formatting from the source range or `RangeAreas` to the current range. The destination range can be a different size than the source range or `RangeAreas`<!-- -->. The destination is expanded automatically if it''s smaller than the source.  Note: Like the copy functionality in the Excel UI, if the destination range is an exact multiple greater than the source range in either rows or columns, then the source content is replicated multiple times. For example, a 2x2 range copy into a 2x6 range will result in 3 copies of the original 2x2 range.'
     remarks: |-
       [API set: ExcelApi 1.9](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)
 
@@ -943,7 +943,7 @@ methods:
     uid: excel!Excel.Range#copyFrom:member(2)
     package: excel!
     fullName: copyFrom(sourceRange, copyType, skipBlanks, transpose)
-    summary: 'Copies cell data or formatting from the source range or `RangeAreas` to the current range. The destination range can be a different size than the source range or `RangeAreas`<!-- -->. The destination is expanded automatically if it''s smaller than the source. Note: Like the copy functionality in the Excel UI, if the destination range is an exact multiple greater than the source range in either rows or columns, then the source content is replicated multiple times. For example, a 2x2 range copy into a 2x6 range will result in 3 copies of the original 2x2 range.'
+    summary: 'Copies cell data or formatting from the source range or `RangeAreas` to the current range. The destination range can be a different size than the source range or `RangeAreas`<!-- -->. The destination is expanded automatically if it''s smaller than the source.  Note: Like the copy functionality in the Excel UI, if the destination range is an exact multiple greater than the source range in either rows or columns, then the source content is replicated multiple times. For example, a 2x2 range copy into a 2x6 range will result in 3 copies of the original 2x2 range.'
     remarks: '[API set: ExcelApi 1.9](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -1020,7 +1020,7 @@ methods:
     uid: excel!Excel.Range#find:member(1)
     package: excel!
     fullName: find(text, criteria)
-    summary: Finds the given string based on the criteria specified. If the current range is larger than a single cell, then the search will be limited to that range, else the search will cover the entire sheet starting after that cell.
+    summary: Finds the given string based on the criteria specified.  If the current range is larger than a single cell, then the search will be limited to that range, else the search will cover the entire sheet starting after that cell.
     remarks: |-
       [API set: ExcelApi 1.9](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)
 
@@ -1068,7 +1068,7 @@ methods:
     uid: excel!Excel.Range#findOrNullObject:member(1)
     package: excel!
     fullName: findOrNullObject(text, criteria)
-    summary: Finds the given string based on the criteria specified. If the current range is larger than a single cell, then the search will be limited to that range, else the search will cover the entire sheet starting after that cell. If there are no matches, then this method returns an object with its `isNullObject` property set to `true`<!-- -->. For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
+    summary: Finds the given string based on the criteria specified.  If the current range is larger than a single cell, then the search will be limited to that range, else the search will cover the entire sheet starting after that cell.  If there are no matches, then this method returns an object with its `isNullObject` property set to `true`<!-- -->.  For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
     remarks: |-
       [API set: ExcelApi 1.9](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)
 
@@ -1360,7 +1360,7 @@ methods:
     uid: excel!Excel.Range#getDependents:member(1)
     package: excel!
     fullName: getDependents()
-    summary: Returns a `WorkbookRangeAreas` object that represents the range containing all the dependent cells of a specified range in the same worksheet or across multiple worksheets. Throws an `ItemNotFound` error if no dependents are found.
+    summary: Returns a `WorkbookRangeAreas` object that represents the range containing all the dependent cells of a specified range in the same worksheet or across multiple worksheets.  Throws an `ItemNotFound` error if no dependents are found.
     remarks: |-
       [API set: ExcelApi 1.15](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)
 
@@ -1401,7 +1401,7 @@ methods:
     uid: excel!Excel.Range#getDirectDependents:member(1)
     package: excel!
     fullName: getDirectDependents()
-    summary: Returns a `WorkbookRangeAreas` object that represents the range containing all the direct dependent cells of a specified range in the same worksheet or across multiple worksheets. Throws an `ItemNotFound` error if no dependents are found.
+    summary: Returns a `WorkbookRangeAreas` object that represents the range containing all the direct dependent cells of a specified range in the same worksheet or across multiple worksheets.  Throws an `ItemNotFound` error if no dependents are found.
     remarks: |-
       [API set: ExcelApi 1.13](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)
 
@@ -1442,7 +1442,7 @@ methods:
     uid: excel!Excel.Range#getDirectPrecedents:member(1)
     package: excel!
     fullName: getDirectPrecedents()
-    summary: Returns a `WorkbookRangeAreas` object that represents the range containing all the direct precedent cells of a specified range in the same worksheet or across multiple worksheets. Throws an `ItemNotFound` error if no precedents are found.
+    summary: Returns a `WorkbookRangeAreas` object that represents the range containing all the direct precedent cells of a specified range in the same worksheet or across multiple worksheets.  Throws an `ItemNotFound` error if no precedents are found.
     remarks: |-
       [API set: ExcelApi 1.12](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)
 
@@ -1667,7 +1667,7 @@ methods:
     uid: excel!Excel.Range#getIntersectionOrNullObject:member(1)
     package: excel!
     fullName: getIntersectionOrNullObject(anotherRange)
-    summary: Gets the range object that represents the rectangular intersection of the given ranges. If no intersection is found, then this method returns an object with its `isNullObject` property set to `true`<!-- -->. For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
+    summary: Gets the range object that represents the rectangular intersection of the given ranges.  If no intersection is found, then this method returns an object with its `isNullObject` property set to `true`<!-- -->.  For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
     remarks: |-
       [API set: ExcelApi 1.4](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)
 
@@ -1834,7 +1834,7 @@ methods:
     uid: excel!Excel.Range#getMergedAreasOrNullObject:member(1)
     package: excel!
     fullName: getMergedAreasOrNullObject()
-    summary: Returns a `RangeAreas` object that represents the merged areas in this range. Note that if the merged areas count in this range is more than 512, then this method will fail to return the result. If the `RangeAreas` object doesn't exist, then this method returns an object with its `isNullObject` property set to `true`<!-- -->. For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
+    summary: Returns a `RangeAreas` object that represents the merged areas in this range. Note that if the merged areas count in this range is more than 512, then this method will fail to return the result.  If the `RangeAreas` object doesn't exist, then this method returns an object with its `isNullObject` property set to `true`<!-- -->.  For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
     remarks: |-
       [API set: ExcelApi 1.13](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)
 
@@ -1962,7 +1962,7 @@ methods:
     uid: excel!Excel.Range#getPrecedents:member(1)
     package: excel!
     fullName: getPrecedents()
-    summary: Returns a `WorkbookRangeAreas` object that represents the range containing all the precedent cells of a specified range in the same worksheet or across multiple worksheets. Throws an `ItemNotFound` error if no precedents are found.
+    summary: Returns a `WorkbookRangeAreas` object that represents the range containing all the precedent cells of a specified range in the same worksheet or across multiple worksheets.  Throws an `ItemNotFound` error if no precedents are found.
     remarks: |-
       [API set: ExcelApi 1.14](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)
 
@@ -2181,7 +2181,7 @@ methods:
     uid: excel!Excel.Range#getSpecialCells:member(1)
     package: excel!
     fullName: getSpecialCells(cellType, cellValueType)
-    summary: Gets the `RangeAreas` object, comprising one or more rectangular ranges, that represents all the cells that match the specified type and value. If no special cells are found, an `ItemNotFound` error will be thrown.
+    summary: Gets the `RangeAreas` object, comprising one or more rectangular ranges, that represents all the cells that match the specified type and value.  If no special cells are found, an `ItemNotFound` error will be thrown.
     remarks: |-
       [API set: ExcelApi 1.9](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)
 
@@ -2221,7 +2221,7 @@ methods:
     uid: excel!Excel.Range#getSpecialCells:member(2)
     package: excel!
     fullName: getSpecialCells(cellType, cellValueType)
-    summary: Gets the `RangeAreas` object, comprising one or more rectangular ranges, that represents all the cells that match the specified type and value. If no special cells are found, an `ItemNotFound` error will be thrown.
+    summary: Gets the `RangeAreas` object, comprising one or more rectangular ranges, that represents all the cells that match the specified type and value.  If no special cells are found, an `ItemNotFound` error will be thrown.
     remarks: '[API set: ExcelApi 1.9](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -2242,7 +2242,7 @@ methods:
     uid: excel!Excel.Range#getSpecialCellsOrNullObject:member(1)
     package: excel!
     fullName: getSpecialCellsOrNullObject(cellType, cellValueType)
-    summary: Gets the `RangeAreas` object, comprising one or more ranges, that represents all the cells that match the specified type and value. If no special cells are found, then this method returns an object with its `isNullObject` property set to `true`<!-- -->. For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
+    summary: Gets the `RangeAreas` object, comprising one or more ranges, that represents all the cells that match the specified type and value.  If no special cells are found, then this method returns an object with its `isNullObject` property set to `true`<!-- -->.  For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
     remarks: '[API set: ExcelApi 1.9](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -2263,7 +2263,7 @@ methods:
     uid: excel!Excel.Range#getSpecialCellsOrNullObject:member(2)
     package: excel!
     fullName: getSpecialCellsOrNullObject(cellType, cellValueType)
-    summary: Gets the `RangeAreas` object, comprising one or more ranges, that represents all the cells that match the specified type and value. If no special cells are found, then this method returns an object with its `isNullObject` property set to `true`<!-- -->. For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
+    summary: Gets the `RangeAreas` object, comprising one or more ranges, that represents all the cells that match the specified type and value.  If no special cells are found, then this method returns an object with its `isNullObject` property set to `true`<!-- -->.  For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
     remarks: '[API set: ExcelApi 1.9](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -2323,7 +2323,7 @@ methods:
     uid: excel!Excel.Range#getSpillingToRangeOrNullObject:member(1)
     package: excel!
     fullName: getSpillingToRangeOrNullObject()
-    summary: Gets the range object containing the spill range when called on an anchor cell. If the range isn't an anchor cell or the spill range can't be found, then this method returns an object with its `isNullObject` property set to `true`<!-- -->. For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
+    summary: Gets the range object containing the spill range when called on an anchor cell.  If the range isn't an anchor cell or the spill range can't be found, then this method returns an object with its `isNullObject` property set to `true`<!-- -->.  For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
     remarks: '[API set: ExcelApi 1.12](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -2351,7 +2351,7 @@ methods:
     uid: excel!Excel.Range#getSpillParentOrNullObject:member(1)
     package: excel!
     fullName: getSpillParentOrNullObject()
-    summary: Gets the range object containing the anchor cell for the cell getting spilled into. If it's not a spilled cell, or more than one cell is given, then this method returns an object with its `isNullObject` property set to `true`<!-- -->. For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
+    summary: Gets the range object containing the anchor cell for the cell getting spilled into.  If it's not a spilled cell, or more than one cell is given, then this method returns an object with its `isNullObject` property set to `true`<!-- -->.  For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
     remarks: '[API set: ExcelApi 1.12](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -2477,7 +2477,7 @@ methods:
     uid: excel!Excel.Range#getUsedRangeOrNullObject:member(1)
     package: excel!
     fullName: getUsedRangeOrNullObject(valuesOnly)
-    summary: Returns the used range of the given range object. If there are no used cells within the range, then this method returns an object with its `isNullObject` property set to `true`<!-- -->. For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
+    summary: Returns the used range of the given range object.  If there are no used cells within the range, then this method returns an object with its `isNullObject` property set to `true`<!-- -->.  For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
     remarks: |-
       [API set: ExcelApi 1.4](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)
 
@@ -2828,7 +2828,7 @@ methods:
     uid: excel!Excel.Range#moveTo:member(1)
     package: excel!
     fullName: moveTo(destinationRange)
-    summary: 'Moves cell values, formatting, and formulas from current range to the destination range, replacing the old information in those cells. The destination range will be expanded automatically if it is smaller than the current range. Any cells in the destination range that are outside of the original range''s area are not changed. Note: When a range is moved to a new address using this API, the new range object should be retrieved using the new address.'
+    summary: 'Moves cell values, formatting, and formulas from current range to the destination range, replacing the old information in those cells.  The destination range will be expanded automatically if it is smaller than the current range. Any cells in the destination range that are outside of the original range''s area are not changed.  Note: When a range is moved to a new address using this API, the new range object should be retrieved using the new address.'
     remarks: |-
       [API set: ExcelApi 1.11](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)
 

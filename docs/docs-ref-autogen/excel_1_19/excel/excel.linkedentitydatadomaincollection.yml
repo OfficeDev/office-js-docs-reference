@@ -3,7 +3,7 @@ name: Excel.LinkedEntityDataDomainCollection
 uid: excel!Excel.LinkedEntityDataDomainCollection:class
 package: excel!
 fullName: Excel.LinkedEntityDataDomainCollection
-summary: Represents a collection of `LinkedEntityDataDomain` objects. The collection can contain linked entity data domains such as stocks, geography, or currencies defined by service data providers, such as Bing or Power BI, or linked entity data domains defined by Office Add-ins.
+summary: Represents a collection of `LinkedEntityDataDomain` objects.  The collection can contain linked entity data domains such as stocks, geography, or currencies defined by service data providers, such as Bing or Power BI, or linked entity data domains defined by Office Add-ins.
 remarks: |-
   [API set: ExcelApi 1.19](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)
 
@@ -73,7 +73,7 @@ methods:
     uid: excel!Excel.LinkedEntityDataDomainCollection#add:member(1)
     package: excel!
     fullName: add(options)
-    summary: Adds a linked entity data domain object defined by the Office Add-in to the collection. Once the linked entity data domain is added, it can be used to create `LinkedEntityCellValue` objects.
+    summary: Adds a linked entity data domain object defined by the Office Add-in to the collection.  Once the linked entity data domain is added, it can be used to create `LinkedEntityCellValue` objects.
     remarks: |-
       [API set: ExcelApi 1.19](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)
 
@@ -231,7 +231,7 @@ methods:
     uid: excel!Excel.LinkedEntityDataDomainCollection#getItemByNameOrNullObject:member(1)
     package: excel!
     fullName: getItemByNameOrNullObject(name)
-    summary: Gets a linked entity data domain by its `name`<!-- -->. If the linked entity data domain does not exist, then this method returns an object with its `isNullObject` property set to `true`<!-- -->. For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
+    summary: Gets a linked entity data domain by its `name`<!-- -->.  If the linked entity data domain does not exist, then this method returns an object with its `isNullObject` property set to `true`<!-- -->.  For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
     remarks: '[API set: ExcelApi 1.19](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -249,7 +249,7 @@ methods:
     uid: excel!Excel.LinkedEntityDataDomainCollection#getItemOrNullObject:member(1)
     package: excel!
     fullName: getItemOrNullObject(id)
-    summary: Gets a linked entity data domain by its `id`<!-- -->. If the linked entity data domain does not exist, then this method returns an object with its `isNullObject` property set to `true`<!-- -->. For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
+    summary: Gets a linked entity data domain by its `id`<!-- -->.  If the linked entity data domain does not exist, then this method returns an object with its `isNullObject` property set to `true`<!-- -->.  For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
     remarks: '[API set: ExcelApi 1.19](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -321,7 +321,7 @@ methods:
     uid: excel!Excel.LinkedEntityDataDomainCollection#refreshAll:member(1)
     package: excel!
     fullName: refreshAll()
-    summary: Refreshes all `LinkedEntityCellValue` objects of all linked entity data domains in this collection. The refresh request can fail if the data providers are busy or temporarily inaccessible.
+    summary: Refreshes all `LinkedEntityCellValue` objects of all linked entity data domains in this collection.  The refresh request can fail if the data providers are busy or temporarily inaccessible.
     remarks: |-
       [API set: ExcelApi 1.19](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)
 

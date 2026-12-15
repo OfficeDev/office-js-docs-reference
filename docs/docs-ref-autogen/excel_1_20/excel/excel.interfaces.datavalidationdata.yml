@@ -82,7 +82,7 @@ properties:
     uid: excel!Excel.Interfaces.DataValidationData#valid:member
     package: excel!
     fullName: valid
-    summary: Represents if all cell values are valid according to the data validation rules. Returns `true` if all cell values are valid, or `false` if all cell values are invalid. Returns `null` if there are both valid and invalid cell values within the range.
+    summary: Represents if all cell values are valid according to the data validation rules.  Returns `true` if all cell values are valid, or `false` if all cell values are invalid.  Returns `null` if there are both valid and invalid cell values within the range.
     remarks: '[API set: ExcelApi 1.8](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false

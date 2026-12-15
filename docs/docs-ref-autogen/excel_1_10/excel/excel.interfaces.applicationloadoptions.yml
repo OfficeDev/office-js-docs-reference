@@ -71,7 +71,7 @@ properties:
     uid: excel!Excel.Interfaces.ApplicationLoadOptions#iterativeCalculation:member
     package: excel!
     fullName: iterativeCalculation
-    summary: Returns the iterative calculation settings. In Excel on Windows and Mac, the settings will apply to the Excel Application. In Excel on the web and other platforms, the settings will apply to the active workbook.
+    summary: Returns the iterative calculation settings.  In Excel on Windows and Mac, the settings will apply to the Excel Application.  In Excel on the web and other platforms, the settings will apply to the active workbook.
     remarks: '[API set: ExcelApi 1.9](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false

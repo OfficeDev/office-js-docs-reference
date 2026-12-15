@@ -3,7 +3,7 @@ name: Excel.PivotValueFilter
 uid: excel!Excel.PivotValueFilter:interface
 package: excel!
 fullName: Excel.PivotValueFilter
-summary: Configurable template for a value filter to apply to a PivotField. The `condition` defines what criteria need to be set in order for the filter to operate.
+summary: Configurable template for a value filter to apply to a PivotField.  The `condition` defines what criteria need to be set in order for the filter to operate.
 remarks: |-
   [API set: ExcelApi 1.12](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)
 
@@ -47,7 +47,7 @@ properties:
     uid: excel!Excel.PivotValueFilter#comparator:member
     package: excel!
     fullName: comparator
-    summary: The comparator is the static value to which other values are compared. The type of comparison is defined by the condition. For example, if comparator is "50" and condition is "greaterThan", all item values that are not greater than 50 will be removed by the filter.
+    summary: The comparator is the static value to which other values are compared. The type of comparison is defined by the condition.  For example, if comparator is "50" and condition is "greaterThan", all item values that are not greater than 50 will be removed by the filter.
     remarks: '[API set: ExcelApi 1.12](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false

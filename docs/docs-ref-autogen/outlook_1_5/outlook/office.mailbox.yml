@@ -260,7 +260,7 @@ methods:
 
       **Important**: The following events are supported on the `Mailbox` object.
 
-      <table> <tr><th>Event</th><th>Description</th><th>Minimum requirement set</th></tr> <tr><td><code>DragAndDropEvent</code></td><td>A message or file attachment in the Outlook client window is dragged then dropped into the task pane of an add-in. This event is only supported in Outlook on the web and the new Outlook on Windows.</td><td><a href="https://learn.microsoft.com/javascript/api/requirement-sets/outlook/outlook-requirement-set-1-5">1.5</a></td></tr> <tr><td><code>ItemChanged</code></td><td>A different Outlook item is selected for viewing while the task pane is pinned.</td><td><a href="https://learn.microsoft.com/javascript/api/requirement-sets/outlook/outlook-requirement-set-1-5">1.5</a></td></tr> <tr><td><code>OfficeThemeChanged</code></td><td>The OfficeTheme is changed in Outlook.</td><td><a href="https://learn.microsoft.com/javascript/api/requirement-sets/outlook/outlook-requirement-set-1-14">1.14</a></td></tr> <tr><td><code>SelectedItemsChanged</code></td><td>One or more messages are selected or deselected.</td><td><a href="https://learn.microsoft.com/javascript/api/requirement-sets/outlook/outlook-requirement-set-1-13">1.13</a></td></tr> </table>
+      <table>  <tr><th>Event</th><th>Description</th><th>Minimum requirement set</th></tr>  <tr><td><code>DragAndDropEvent</code></td><td>A message or file attachment in the Outlook client window is dragged then dropped into the task pane of an add-in.  This event is only supported in Outlook on the web and the new Outlook on Windows.</td><td><a href="https://learn.microsoft.com/javascript/api/requirement-sets/outlook/outlook-requirement-set-1-5">1.5</a></td></tr>  <tr><td><code>ItemChanged</code></td><td>A different Outlook item is selected for viewing while the task pane is pinned.</td><td><a href="https://learn.microsoft.com/javascript/api/requirement-sets/outlook/outlook-requirement-set-1-5">1.5</a></td></tr>  <tr><td><code>OfficeThemeChanged</code></td><td>The OfficeTheme is changed in Outlook.</td><td><a href="https://learn.microsoft.com/javascript/api/requirement-sets/outlook/outlook-requirement-set-1-14">1.14</a></td></tr>  <tr><td><code>SelectedItemsChanged</code></td><td>One or more messages are selected or deselected.</td><td><a href="https://learn.microsoft.com/javascript/api/requirement-sets/outlook/outlook-requirement-set-1-13">1.13</a></td></tr> </table>
 
       #### Examples
 
@@ -298,13 +298,13 @@ methods:
           description: The event that should invoke the handler.
           type: <xref uid="office!Office.EventType:enum" /> | string
         - id: handler
-          description: The function to handle the event. The function must accept a single parameter, which is an object literal. The `type` property on the parameter will match the `eventType` parameter passed to `addHandlerAsync`<!-- -->.
+          description: The function to handle the event. The function must accept a single parameter, which is an object literal.  The `type` property on the parameter will match the `eventType` parameter passed to `addHandlerAsync`<!-- -->.
           type: any
         - id: options
           description: Provides an option for preserving context data of any type, unchanged, for use in a callback.
           type: <xref uid="office!Office.AsyncContextOptions:interface" />
         - id: callback
-          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter of type `Office.AsyncResult`<!-- -->.
+          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter of  type `Office.AsyncResult`<!-- -->.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;void&gt;) =&gt; void'
       return:
         type: void
@@ -323,7 +323,7 @@ methods:
 
       **Important**: The following events are supported on the `Mailbox` object.
 
-      <table> <tr><th>Event</th><th>Description</th><th>Minimum requirement set</th></tr> <tr><td><code>DragAndDropEvent</code></td><td>A message or file attachment in the Outlook client window is dragged then dropped into the task pane of an add-in. This event is only supported in Outlook on the web and the new Outlook on Windows.</td><td><a href="https://learn.microsoft.com/javascript/api/requirement-sets/outlook/outlook-requirement-set-1-5">1.5</a></td></tr> <tr><td><code>ItemChanged</code></td><td>A different Outlook item is selected for viewing while the task pane is pinned.</td><td><a href="https://learn.microsoft.com/javascript/api/requirement-sets/outlook/outlook-requirement-set-1-5">1.5</a></td></tr> <tr><td><code>OfficeThemeChanged</code></td><td>The OfficeTheme is changed in Outlook.</td><td><a href="https://learn.microsoft.com/javascript/api/requirement-sets/outlook/outlook-requirement-set-1-14">1.14</a></td></tr> <tr><td><code>SelectedItemsChanged</code></td><td>One or more messages are selected or deselected.</td><td><a href="https://learn.microsoft.com/javascript/api/requirement-sets/outlook/outlook-requirement-set-1-13">1.13</a></td></tr> </table>
+      <table>  <tr><th>Event</th><th>Description</th><th>Minimum requirement set</th></tr>  <tr><td><code>DragAndDropEvent</code></td><td>A message or file attachment in the Outlook client window is dragged then dropped into the task pane of an add-in.  This event is only supported in Outlook on the web and the new Outlook on Windows.</td><td><a href="https://learn.microsoft.com/javascript/api/requirement-sets/outlook/outlook-requirement-set-1-5">1.5</a></td></tr>  <tr><td><code>ItemChanged</code></td><td>A different Outlook item is selected for viewing while the task pane is pinned.</td><td><a href="https://learn.microsoft.com/javascript/api/requirement-sets/outlook/outlook-requirement-set-1-5">1.5</a></td></tr>  <tr><td><code>OfficeThemeChanged</code></td><td>The OfficeTheme is changed in Outlook.</td><td><a href="https://learn.microsoft.com/javascript/api/requirement-sets/outlook/outlook-requirement-set-1-14">1.14</a></td></tr>  <tr><td><code>SelectedItemsChanged</code></td><td>One or more messages are selected or deselected.</td><td><a href="https://learn.microsoft.com/javascript/api/requirement-sets/outlook/outlook-requirement-set-1-13">1.13</a></td></tr> </table>
 
     isPreview: false
     isDeprecated: false
@@ -334,10 +334,10 @@ methods:
           description: The event that should invoke the handler.
           type: <xref uid="office!Office.EventType:enum" /> | string
         - id: handler
-          description: The function to handle the event. The function must accept a single parameter, which is an object literal. The `type` property on the parameter will match the `eventType` parameter passed to `addHandlerAsync`<!-- -->.
+          description: The function to handle the event. The function must accept a single parameter, which is an object literal.  The `type` property on the parameter will match the `eventType` parameter passed to `addHandlerAsync`<!-- -->.
           type: any
         - id: callback
-          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter of type `Office.AsyncResult`<!-- -->.
+          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter of  type `Office.AsyncResult`<!-- -->.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;void&gt;) =&gt; void'
       return:
         type: void
@@ -387,7 +387,7 @@ methods:
       content: 'convertToEwsId(id: string, restVersion: MailboxEnums.RestVersion | string): string;'
       parameters:
         - id: id
-          description: The ID to be converted into EWS format. This string can be an item ID formatted for the Outlook REST APIs or a conversation ID retrieved from `Office.context.mailbox.item.conversationId`<!-- -->.
+          description: The ID to be converted into EWS format. This string can be an item ID formatted for the Outlook REST APIs or a conversation ID retrieved from  `Office.context.mailbox.item.conversationId`<!-- -->.
           type: string
         - id: restVersion
           description: A value indicating the version of the Outlook REST API used to retrieve the item ID.
@@ -474,7 +474,7 @@ methods:
       content: 'convertToRestId(id: string, restVersion: MailboxEnums.RestVersion | string): string;'
       parameters:
         - id: id
-          description: The ID to be converted into REST format. This string can be an item ID formatted for EWS that's usually retrieved from `Office.context.mailbox.item.itemId`<!-- -->, a conversation ID retrieved from `Office.context.mailbox.item.conversationId`<!-- -->, or a series ID retrieved from `Office.context.mailbox.item.seriesId`<!-- -->.
+          description: The ID to be converted into REST format. This string can be an item ID formatted for EWS that's usually retrieved from  `Office.context.mailbox.item.itemId`<!-- -->, a conversation ID retrieved from `Office.context.mailbox.item.conversationId`<!-- -->, or a  series ID retrieved from `Office.context.mailbox.item.seriesId`<!-- -->.
           type: string
         - id: restVersion
           description: A value indicating the version of the Outlook REST API used with the converted ID.
@@ -748,10 +748,10 @@ methods:
       content: 'getCallbackTokenAsync(options: Office.AsyncContextOptions & { isRest?: boolean }, callback: (asyncResult: Office.AsyncResult<string>) => void): void;'
       parameters:
         - id: options
-          description: 'An object literal that contains one or more of the following properties:- `isRest`<!-- -->: Determines if the token provided will be used for the Outlook REST APIs or Exchange Web Services. Default value is `false`<!-- -->. `asyncContext`<!-- -->: Any state data that is passed to the asynchronous method.'
+          description: 'An object literal that contains one or more of the following properties:-  `isRest`<!-- -->: Determines if the token provided will be used for the Outlook REST APIs or Exchange Web Services. Default value is `false`<!-- -->.  `asyncContext`<!-- -->: Any state data that is passed to the asynchronous method.'
           type: '<xref uid="office!Office.AsyncContextOptions:interface" /> & { isRest?: boolean }'
         - id: callback
-          description: When the method completes, the function passed in the callback parameter is called with a single parameter of type `Office.AsyncResult`<!-- -->. The token is returned as a string in the `asyncResult.value` property. If there was an error, the `asyncResult.error` and `asyncResult.diagnostics` properties may provide additional information.
+          description: When the method completes, the function passed in the callback parameter is called with a single parameter of  type `Office.AsyncResult`<!-- -->. The token is returned as a string in the `asyncResult.value` property.  If there was an error, the `asyncResult.error` and `asyncResult.diagnostics` properties may provide additional information.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;string&gt;) =&gt; void'
       return:
         type: void
@@ -822,7 +822,7 @@ methods:
       content: 'getCallbackTokenAsync(callback: (asyncResult: Office.AsyncResult<string>) => void, userContext?: any): void;'
       parameters:
         - id: callback
-          description: When the method completes, the function passed in the callback parameter is called with a single parameter of type `Office.AsyncResult`<!-- -->. The token is returned as a string in the `asyncResult.value` property. If there was an error, the `asyncResult.error` and `asyncResult.diagnostics` properties may provide additional information.
+          description: When the method completes, the function passed in the callback parameter is called with a single parameter of  type `Office.AsyncResult`<!-- -->. The token is returned as a string in the `asyncResult.value` property.  If there was an error, the `asyncResult.error` and `asyncResult.diagnostics` properties may provide additional information.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;string&gt;) =&gt; void'
         - id: userContext
           description: Optional. Any state data that is passed to the asynchronous method.
@@ -999,7 +999,7 @@ methods:
       content: 'getUserIdentityTokenAsync(callback: (asyncResult: Office.AsyncResult<string>) => void, userContext?: any): void;'
       parameters:
         - id: callback
-          description: When the method completes, the function passed in the callback parameter is called with a single parameter of type `Office.AsyncResult`<!-- -->. The token is returned as a string in the `asyncResult.value` property. If there was an error, the `asyncResult.error` and `asyncResult.diagnostics` properties may provide additional information.
+          description: When the method completes, the function passed in the callback parameter is called with a single parameter of  type `Office.AsyncResult`<!-- -->.  The token is returned as a string in the `asyncResult.value` property.  If there was an error, the `asyncResult.error` and `asyncResult.diagnostics` properties may provide additional information.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;string&gt;) =&gt; void'
         - id: userContext
           description: Optional. Any state data that is passed to the asynchronous method.
@@ -1105,7 +1105,7 @@ methods:
           description: The EWS request.
           type: any
         - id: callback
-          description: When the method completes, the function passed in the `callback` parameter is called with a single parameter, `asyncResult`<!-- -->, which is an `Office.AsyncResult` object. The XML response of the EWS request is provided as a string in the `asyncResult.value` property. In Outlook on the web, on Windows ([new](https://support.microsoft.com/office/656bb8d9-5a60-49b2-a98b-ba7822bc7627) and classic (starting in Version 2303, Build 16225.10000)), and on Mac (starting in Version 16.73 (23042601)), if the response exceeds 5 MB in size, an error message is returned in the `asyncResult.error` property. In earlier versions of Outlook on Windows (classic) and on Mac, an error message is returned if the response exceeds 1 MB in size.
+          description: When the method completes, the function passed in the `callback` parameter is called with a single parameter,  `asyncResult`<!-- -->, which is an `Office.AsyncResult` object. The XML response of the EWS request is provided as a string  in the `asyncResult.value` property. In Outlook on the web, on Windows  ([new](https://support.microsoft.com/office/656bb8d9-5a60-49b2-a98b-ba7822bc7627) and classic (starting in Version 2303, Build 16225.10000)),  and on Mac (starting in Version 16.73 (23042601)), if the response exceeds 5 MB in size, an error message is returned in the `asyncResult.error` property.  In earlier versions of Outlook on Windows (classic) and on Mac, an error message is returned if the response exceeds 1 MB in size.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;string&gt;) =&gt; void'
         - id: userContext
           description: Optional. Any state data that is passed to the asynchronous method.
@@ -1127,7 +1127,7 @@ methods:
 
       **Important**: The following events are supported on the `Mailbox` object.
 
-      <table> <tr><th>Event</th><th>Description</th><th>Minimum requirement set</th></tr> <tr><td><code>DragAndDropEvent</code></td><td>A message or file attachment in the Outlook client window is dragged then dropped into the task pane of an add-in. This event is only supported in Outlook on the web and the new Outlook on Windows.</td><td><a href="https://learn.microsoft.com/javascript/api/requirement-sets/outlook/outlook-requirement-set-1-5">1.5</a></td></tr> <tr><td><code>ItemChanged</code></td><td>A different Outlook item is selected for viewing while the task pane is pinned.</td><td><a href="https://learn.microsoft.com/javascript/api/requirement-sets/outlook/outlook-requirement-set-1-5">1.5</a></td></tr> <tr><td><code>OfficeThemeChanged</code></td><td>The OfficeTheme is changed in Outlook.</td><td><a href="https://learn.microsoft.com/javascript/api/requirement-sets/outlook/outlook-requirement-set-1-14">1.14</a></td></tr> <tr><td><code>SelectedItemsChanged</code></td><td>One or more messages are selected or deselected.</td><td><a href="https://learn.microsoft.com/javascript/api/requirement-sets/outlook/outlook-requirement-set-1-13">1.13</a></td></tr> </table>
+      <table>  <tr><th>Event</th><th>Description</th><th>Minimum requirement set</th></tr>  <tr><td><code>DragAndDropEvent</code></td><td>A message or file attachment in the Outlook client window is dragged then dropped into the task pane of an add-in.  This event is only supported in Outlook on the web and the new Outlook on Windows.</td><td><a href="https://learn.microsoft.com/javascript/api/requirement-sets/outlook/outlook-requirement-set-1-5">1.5</a></td></tr>  <tr><td><code>ItemChanged</code></td><td>A different Outlook item is selected for viewing while the task pane is pinned.</td><td><a href="https://learn.microsoft.com/javascript/api/requirement-sets/outlook/outlook-requirement-set-1-5">1.5</a></td></tr>  <tr><td><code>OfficeThemeChanged</code></td><td>The OfficeTheme is changed in Outlook.</td><td><a href="https://learn.microsoft.com/javascript/api/requirement-sets/outlook/outlook-requirement-set-1-14">1.14</a></td></tr>  <tr><td><code>SelectedItemsChanged</code></td><td>One or more messages are selected or deselected.</td><td><a href="https://learn.microsoft.com/javascript/api/requirement-sets/outlook/outlook-requirement-set-1-13">1.13</a></td></tr> </table>
 
     isPreview: false
     isDeprecated: false
@@ -1141,7 +1141,7 @@ methods:
           description: Provides an option for preserving context data of any type, unchanged, for use in a callback.
           type: <xref uid="office!Office.AsyncContextOptions:interface" />
         - id: callback
-          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter of type `Office.AsyncResult`<!-- -->.
+          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter of  type `Office.AsyncResult`<!-- -->.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;void&gt;) =&gt; void'
       return:
         type: void
@@ -1160,7 +1160,7 @@ methods:
 
       **Important**: The following events are supported on the `Mailbox` object.
 
-      <table> <tr><th>Event</th><th>Description</th><th>Minimum requirement set</th></tr> <tr><td><code>DragAndDropEvent</code></td><td>A message or file attachment in the Outlook client window is dragged then dropped into the task pane of an add-in. This event is only supported in Outlook on the web and the new Outlook on Windows.</td><td><a href="https://learn.microsoft.com/javascript/api/requirement-sets/outlook/outlook-requirement-set-1-5">1.5</a></td></tr> <tr><td><code>ItemChanged</code></td><td>A different Outlook item is selected for viewing while the task pane is pinned.</td><td><a href="https://learn.microsoft.com/javascript/api/requirement-sets/outlook/outlook-requirement-set-1-5">1.5</a></td></tr> <tr><td><code>OfficeThemeChanged</code></td><td>The OfficeTheme is changed in Outlook.</td><td><a href="https://learn.microsoft.com/javascript/api/requirement-sets/outlook/outlook-requirement-set-1-14">1.14</a></td></tr> <tr><td><code>SelectedItemsChanged</code></td><td>One or more messages are selected or deselected.</td><td><a href="https://learn.microsoft.com/javascript/api/requirement-sets/outlook/outlook-requirement-set-1-13">1.13</a></td></tr> </table>
+      <table>  <tr><th>Event</th><th>Description</th><th>Minimum requirement set</th></tr>  <tr><td><code>DragAndDropEvent</code></td><td>A message or file attachment in the Outlook client window is dragged then dropped into the task pane of an add-in.  This event is only supported in Outlook on the web and the new Outlook on Windows.</td><td><a href="https://learn.microsoft.com/javascript/api/requirement-sets/outlook/outlook-requirement-set-1-5">1.5</a></td></tr>  <tr><td><code>ItemChanged</code></td><td>A different Outlook item is selected for viewing while the task pane is pinned.</td><td><a href="https://learn.microsoft.com/javascript/api/requirement-sets/outlook/outlook-requirement-set-1-5">1.5</a></td></tr>  <tr><td><code>OfficeThemeChanged</code></td><td>The OfficeTheme is changed in Outlook.</td><td><a href="https://learn.microsoft.com/javascript/api/requirement-sets/outlook/outlook-requirement-set-1-14">1.14</a></td></tr>  <tr><td><code>SelectedItemsChanged</code></td><td>One or more messages are selected or deselected.</td><td><a href="https://learn.microsoft.com/javascript/api/requirement-sets/outlook/outlook-requirement-set-1-13">1.13</a></td></tr> </table>
 
       #### Examples
 
@@ -1184,7 +1184,7 @@ methods:
           description: The event that should revoke the handler.
           type: <xref uid="office!Office.EventType:enum" /> | string
         - id: callback
-          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter of type `Office.AsyncResult`<!-- -->.
+          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter of  type `Office.AsyncResult`<!-- -->.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;void&gt;) =&gt; void'
       return:
         type: void

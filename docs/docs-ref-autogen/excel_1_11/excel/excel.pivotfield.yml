@@ -220,7 +220,7 @@ methods:
     uid: excel!Excel.PivotField#sortByValues:member(1)
     package: excel!
     fullName: sortByValues(sortBy, valuesHierarchy, pivotItemScope)
-    summary: Sorts the PivotField by specified values in a given scope. The scope defines which specific values will be used to sort when there are multiple values from the same DataPivotHierarchy.
+    summary: Sorts the PivotField by specified values in a given scope. The scope defines which specific values will be used to sort when  there are multiple values from the same DataPivotHierarchy.
     remarks: '[API set: ExcelApi 1.9](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -244,7 +244,7 @@ methods:
     uid: excel!Excel.PivotField#sortByValues:member(2)
     package: excel!
     fullName: sortByValues(sortBy, valuesHierarchy, pivotItemScope)
-    summary: Sorts the PivotField by specified values in a given scope. The scope defines which specific values will be used to sort when there are multiple values from the same DataPivotHierarchy.
+    summary: Sorts the PivotField by specified values in a given scope. The scope defines which specific values will be used to sort when  there are multiple values from the same DataPivotHierarchy.
     remarks: '[API set: ExcelApi 1.9](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false

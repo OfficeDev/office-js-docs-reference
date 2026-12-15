@@ -136,7 +136,7 @@ properties:
     uid: excel!Excel.Interfaces.RangeAreasCollectionLoadOptions#style:member
     package: excel!
     fullName: style
-    summary: 'For EACH ITEM in the collection: Represents the style for all ranges in this `RangeAreas` object. If the styles of the cells are inconsistent, `null` will be returned. For custom styles, the style name will be returned. For built-in styles, a string representing a value in the `BuiltInStyle` enum will be returned.'
+    summary: 'For EACH ITEM in the collection: Represents the style for all ranges in this `RangeAreas` object.  If the styles of the cells are inconsistent, `null` will be returned.  For custom styles, the style name will be returned. For built-in styles, a string representing a value in the `BuiltInStyle` enum will be returned.'
     remarks: '[API set: ExcelApi 1.9](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false

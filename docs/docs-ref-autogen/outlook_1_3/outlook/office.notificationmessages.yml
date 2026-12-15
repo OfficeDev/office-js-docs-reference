@@ -132,16 +132,16 @@ methods:
       content: 'addAsync(key: string, JSONmessage: NotificationMessageDetails, options: Office.AsyncContextOptions, callback?: (asyncResult: Office.AsyncResult<void>) => void): void;'
       parameters:
         - id: key
-          description: A developer-specified key used to reference this notification message. Developers can use it to modify this message later. It can't be longer than 32 characters.
+          description: A developer-specified key used to reference this notification message.  Developers can use it to modify this message later. It can't be longer than 32 characters.
           type: string
         - id: JSONmessage
-          description: A JSON object that contains the notification message to be added to the item. It contains a `NotificationMessageDetails` object.
+          description: A JSON object that contains the notification message to be added to the item.  It contains a `NotificationMessageDetails` object.
           type: <xref uid="outlook!Office.NotificationMessageDetails:interface" />
         - id: options
-          description: 'An object literal that contains one or more of the following properties:- `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.'
+          description: 'An object literal that contains one or more of the following properties:-  `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.'
           type: <xref uid="office!Office.AsyncContextOptions:interface" />
         - id: callback
-          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter of type `Office.AsyncResult`<!-- -->.
+          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter  of type `Office.AsyncResult`<!-- -->.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;void&gt;) =&gt; void'
       return:
         type: void
@@ -178,13 +178,13 @@ methods:
       content: 'addAsync(key: string, JSONmessage: NotificationMessageDetails, callback?: (asyncResult: Office.AsyncResult<void>) => void): void;'
       parameters:
         - id: key
-          description: A developer-specified key used to reference this notification message. Developers can use it to modify this message later. It can't be longer than 32 characters.
+          description: A developer-specified key used to reference this notification message.  Developers can use it to modify this message later. It can't be longer than 32 characters.
           type: string
         - id: JSONmessage
-          description: A JSON object that contains the notification message to be added to the item. It contains a `NotificationMessageDetails` object.
+          description: A JSON object that contains the notification message to be added to the item.  It contains a `NotificationMessageDetails` object.
           type: <xref uid="outlook!Office.NotificationMessageDetails:interface" />
         - id: callback
-          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter of type `Office.AsyncResult`<!-- -->.
+          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter  of type `Office.AsyncResult`<!-- -->.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;void&gt;) =&gt; void'
       return:
         type: void
@@ -222,10 +222,10 @@ methods:
       content: 'getAllAsync(options: Office.AsyncContextOptions, callback?: (asyncResult: Office.AsyncResult<NotificationMessageDetails[]>) => void): void;'
       parameters:
         - id: options
-          description: 'An object literal that contains one or more of the following properties:- `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.'
+          description: 'An object literal that contains one or more of the following properties:-  `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.'
           type: <xref uid="office!Office.AsyncContextOptions:interface" />
         - id: callback
-          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter of type `Office.AsyncResult`<!-- -->. The `value` property of the result is an array of `NotificationMessageDetails` objects.
+          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter  of type `Office.AsyncResult`<!-- -->. The `value` property of the result is an array of `NotificationMessageDetails` objects.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;<xref uid="outlook!Office.NotificationMessageDetails:interface" />[]&gt;) =&gt; void'
       return:
         type: void
@@ -248,7 +248,7 @@ methods:
       content: 'getAllAsync(callback?: (asyncResult: Office.AsyncResult<NotificationMessageDetails[]>) => void): void;'
       parameters:
         - id: callback
-          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter of type `Office.AsyncResult`<!-- -->. The `value` property of the result is an array of `NotificationMessageDetails` objects.
+          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter  of type `Office.AsyncResult`<!-- -->. The `value` property of the result is an array of `NotificationMessageDetails` objects.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;<xref uid="outlook!Office.NotificationMessageDetails:interface" />[]&gt;) =&gt; void'
       return:
         type: void
@@ -292,10 +292,10 @@ methods:
           description: The key for the notification message to remove.
           type: string
         - id: options
-          description: 'An object literal that contains one or more of the following properties:- `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.'
+          description: 'An object literal that contains one or more of the following properties:-  `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.'
           type: <xref uid="office!Office.AsyncContextOptions:interface" />
         - id: callback
-          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter of type `Office.AsyncResult`<!-- -->.
+          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter  of type `Office.AsyncResult`<!-- -->.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;void&gt;) =&gt; void'
       return:
         type: void
@@ -323,7 +323,7 @@ methods:
           description: The key for the notification message to remove.
           type: string
         - id: callback
-          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter of type `Office.AsyncResult`<!-- -->.
+          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter  of type `Office.AsyncResult`<!-- -->.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;void&gt;) =&gt; void'
       return:
         type: void
@@ -378,13 +378,13 @@ methods:
           description: The key for the notification message to replace. It can't be longer than 32 characters.
           type: string
         - id: JSONmessage
-          description: A JSON object that contains the new notification message to replace the existing message. It contains a `NotificationMessageDetails` object.
+          description: A JSON object that contains the new notification message to replace the existing message.  It contains a `NotificationMessageDetails` object.
           type: <xref uid="outlook!Office.NotificationMessageDetails:interface" />
         - id: options
-          description: 'An object literal that contains one or more of the following properties:- `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.'
+          description: 'An object literal that contains one or more of the following properties:-  `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.'
           type: <xref uid="office!Office.AsyncContextOptions:interface" />
         - id: callback
-          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter of type `Office.AsyncResult`<!-- -->.
+          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter  of type `Office.AsyncResult`<!-- -->.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;void&gt;) =&gt; void'
       return:
         type: void
@@ -415,10 +415,10 @@ methods:
           description: The key for the notification message to replace. It can't be longer than 32 characters.
           type: string
         - id: JSONmessage
-          description: A JSON object that contains the new notification message to replace the existing message. It contains a `NotificationMessageDetails` object.
+          description: A JSON object that contains the new notification message to replace the existing message.  It contains a `NotificationMessageDetails` object.
           type: <xref uid="outlook!Office.NotificationMessageDetails:interface" />
         - id: callback
-          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter of type `Office.AsyncResult`<!-- -->.
+          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter  of type `Office.AsyncResult`<!-- -->.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;void&gt;) =&gt; void'
       return:
         type: void

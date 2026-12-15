@@ -121,7 +121,7 @@ properties:
     uid: excel!Excel.Interfaces.RangeUpdateData#numberFormatLocal:member
     package: excel!
     fullName: numberFormatLocal
-    summary: Represents Excel's number format code for the given range, based on the language settings of the user. Excel does not perform any language or format coercion when getting or setting the `numberFormatLocal` property. Any returned text uses the locally-formatted strings based on the language specified in the system settings.
+    summary: Represents Excel's number format code for the given range, based on the language settings of the user.  Excel does not perform any language or format coercion when getting or setting the `numberFormatLocal` property.  Any returned text uses the locally-formatted strings based on the language specified in the system settings.
     remarks: '[API set: ExcelApi 1.7](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -147,7 +147,7 @@ properties:
     uid: excel!Excel.Interfaces.RangeUpdateData#style:member
     package: excel!
     fullName: style
-    summary: Represents the style of the current range. If the styles of the cells are inconsistent, `null` will be returned. For custom styles, the style name will be returned. For built-in styles, a string representing a value in the `BuiltInStyle` enum will be returned.
+    summary: Represents the style of the current range.  If the styles of the cells are inconsistent, `null` will be returned.  For custom styles, the style name will be returned. For built-in styles, a string representing a value in the `BuiltInStyle` enum will be returned.
     remarks: '[API set: ExcelApi 1.7](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -160,7 +160,7 @@ properties:
     uid: excel!Excel.Interfaces.RangeUpdateData#values:member
     package: excel!
     fullName: values
-    summary: Represents the raw values of the specified range. The data returned could be a string, number, or Boolean. Cells that contain an error will return the error string. If the returned value starts with a plus ("+"), minus ("-"), or equal sign ("="), Excel interprets this value as a formula. Locale-shaped strings (such as the date "19-8-2025" in nl-NL or fr-FR, format DD-MM-YYYY) are stored as text instead of as dates. To ensure dates are stored as dates, use a locale-aware API like `formulasLocal` or use a locale-neutral format like ISO (YYYY-MM-DD) or a numeric date serial.
+    summary: Represents the raw values of the specified range. The data returned could be a string, number, or Boolean. Cells that contain an error will return the error string.  If the returned value starts with a plus ("+"), minus ("-"), or equal sign ("="), Excel interprets this value as a formula.  Locale-shaped strings (such as the date "19-8-2025" in nl-NL or fr-FR, format DD-MM-YYYY) are stored as text instead of as dates. To ensure dates are stored as dates, use a locale-aware API like `formulasLocal` or use a locale-neutral format like ISO (YYYY-MM-DD) or a numeric date serial.
     remarks: '[API set: ExcelApi 1.1](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -173,7 +173,7 @@ properties:
     uid: excel!Excel.Interfaces.RangeUpdateData#valuesAsJson:member
     package: excel!
     fullName: valuesAsJson
-    summary: A JSON representation of the values in the cells in this range. Unlike `Range.values`<!-- -->, `Range.valuesAsJson` supports all data types which can be in a cell. Examples include formatted number values and web images, in addition to the standard Boolean, number, and string values. Data returned from this API always aligns with the en-US locale. To retrieve data in the user's display locale, use `Range.valuesAsJsonLocal`<!-- -->.
+    summary: A JSON representation of the values in the cells in this range.  Unlike `Range.values`<!-- -->, `Range.valuesAsJson` supports all data types which can be in a cell. Examples include formatted number values and web images, in addition to the standard Boolean, number, and string values.  Data returned from this API always aligns with the en-US locale. To retrieve data in the user's display locale, use `Range.valuesAsJsonLocal`<!-- -->.
     remarks: '[API set: ExcelApi 1.16](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -186,7 +186,7 @@ properties:
     uid: excel!Excel.Interfaces.RangeUpdateData#valuesAsJsonLocal:member
     package: excel!
     fullName: valuesAsJsonLocal
-    summary: A JSON representation of the values in the cells in this range. Unlike `Range.values`<!-- -->, `Range.valuesAsJsonLocal` supports all data types which can be in a cell. Examples include formatted number values and web images, in addition to the standard Boolean, number, and string values. Data returned from this API always aligns with the user's display locale. To retrieve data independent of locale, use `Range.valuesAsJson`<!-- -->.
+    summary: A JSON representation of the values in the cells in this range.  Unlike `Range.values`<!-- -->, `Range.valuesAsJsonLocal` supports all data types which can be in a cell. Examples include formatted number values and web images, in addition to the standard Boolean, number, and string values.  Data returned from this API always aligns with the user's display locale. To retrieve data independent of locale, use `Range.valuesAsJson`<!-- -->.
     remarks: '[API set: ExcelApi 1.16](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false

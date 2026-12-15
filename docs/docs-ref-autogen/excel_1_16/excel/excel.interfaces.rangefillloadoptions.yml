@@ -45,7 +45,7 @@ properties:
     uid: excel!Excel.Interfaces.RangeFillLoadOptions#pattern:member
     package: excel!
     fullName: pattern
-    summary: The pattern of a range. See `Excel.FillPattern` for details. LinearGradient and RectangularGradient are not supported. A `null` value indicates that the entire range doesn't have a uniform pattern setting.
+    summary: The pattern of a range. See `Excel.FillPattern` for details. LinearGradient and RectangularGradient are not supported.  A `null` value indicates that the entire range doesn't have a uniform pattern setting.
     remarks: '[API set: ExcelApi 1.9](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -71,7 +71,7 @@ properties:
     uid: excel!Excel.Interfaces.RangeFillLoadOptions#patternTintAndShade:member
     package: excel!
     fullName: patternTintAndShade
-    summary: Specifies a double that lightens or darkens a pattern color for the range fill. The value is between -1 (darkest) and 1 (brightest), with 0 for the original color. A `null` value indicates that the range doesn't have uniform `patternTintAndShade` settings.
+    summary: Specifies a double that lightens or darkens a pattern color for the range fill. The value is between -1 (darkest) and 1 (brightest), with 0 for the original color.  A `null` value indicates that the range doesn't have uniform `patternTintAndShade` settings.
     remarks: '[API set: ExcelApi 1.9](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -84,7 +84,7 @@ properties:
     uid: excel!Excel.Interfaces.RangeFillLoadOptions#tintAndShade:member
     package: excel!
     fullName: tintAndShade
-    summary: Specifies a double that lightens or darkens a color for the range fill. The value is between -1 (darkest) and 1 (brightest), with 0 for the original color. A `null` value indicates that the range doesn't have uniform `tintAndShade` settings.
+    summary: Specifies a double that lightens or darkens a color for the range fill. The value is between -1 (darkest) and 1 (brightest), with 0 for the original color.  A `null` value indicates that the range doesn't have uniform `tintAndShade` settings.
     remarks: '[API set: ExcelApi 1.9](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false

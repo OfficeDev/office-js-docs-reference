@@ -32,7 +32,7 @@ properties:
     uid: powerpoint!PowerPoint.Interfaces.TableCellLoadOptions#columnCount:member
     package: powerpoint!
     fullName: columnCount
-    summary: Gets the number of table columns this cell spans across. Will be greater than or equal to 1.
+    summary: Gets the number of table columns this cell spans across.  Will be greater than or equal to 1.
     remarks: '[API set: PowerPointApi 1.8](/javascript/api/requirement-sets/powerpoint/powerpoint-api-requirement-sets)'
 
     isPreview: false
@@ -58,7 +58,7 @@ properties:
     uid: powerpoint!PowerPoint.Interfaces.TableCellLoadOptions#rowCount:member
     package: powerpoint!
     fullName: rowCount
-    summary: Gets the number of table rows this cell spans across. Will be greater than or equal to 1.
+    summary: Gets the number of table rows this cell spans across.  Will be greater than or equal to 1.
     remarks: '[API set: PowerPointApi 1.8](/javascript/api/requirement-sets/powerpoint/powerpoint-api-requirement-sets)'
 
     isPreview: false

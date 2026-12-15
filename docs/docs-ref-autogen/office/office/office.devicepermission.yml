@@ -89,7 +89,7 @@ methods:
       content: 'requestPermissions(permissions: Office.DevicePermissionType[]): Promise<boolean>;'
       parameters:
         - id: permissions
-          description: An array of device capabilities to which an add-in is requesting access. In web versions of Excel, PowerPoint, and Word, add-ins can only request access to a user's camera and microphone. Access to a user's geolocation is blocked.
+          description: An array of device capabilities to which an add-in is requesting access.  In web versions of Excel, PowerPoint, and Word, add-ins can only request access to a user's camera and microphone.  Access to a user's geolocation is blocked.
           type: <xref uid="office!Office.DevicePermissionType:enum" />[]
       return:
         type: Promise&lt;boolean&gt;
@@ -125,13 +125,13 @@ methods:
       content: 'requestPermissionsAsync(permissions: Office.DevicePermissionType[], options: Office.AsyncContextOptions, callback: (asyncResult: Office.AsyncResult<boolean>) => void): void;'
       parameters:
         - id: permissions
-          description: An array of device capabilities to which an add-in is requesting access. In Outlook on the web and [new Outlook on Windows](https://support.microsoft.com/office/656bb8d9-5a60-49b2-a98b-ba7822bc7627)<!-- -->, an add-in can request access to a user's camera, geolocation, and microphone.
+          description: An array of device capabilities to which an add-in is requesting access.  In Outlook on the web and [new Outlook on Windows](https://support.microsoft.com/office/656bb8d9-5a60-49b2-a98b-ba7822bc7627)<!-- -->, an add-in can request access to a  user's camera, geolocation, and microphone.
           type: <xref uid="office!Office.DevicePermissionType:enum" />[]
         - id: options
           description: An object literal that contains the `asyncContext` property. Assign any object you wish to access in the callback function to the `asyncContext` property.
           type: <xref uid="office!Office.AsyncContextOptions:interface" />
         - id: callback
-          description: When the method completes, the function passed in the `callback` parameter is called with a single parameter, `asyncResult`<!-- -->, which is an `Office.AsyncResult` object. If the user grants permission to access the requested device capabilities, `true` is returned in the `asyncResult.value` property. You must then reload the add-in before you can run code that uses the device capabilities. For example, you can call `window.location.reload()` to reload your add-in. If the user had previously granted permission to access the requested device capabilities, `false` is returned in the `asyncResult.value` property. You don't need to reload your add-in to run code that uses the device capability, as the permission is already set. If a user denies access to the requested device capabilities, `Office.AsyncResultStatus.Failed` is returned in the `asyncResult.status` property.
+          description: When the method completes, the function passed in the `callback` parameter is called with a single parameter, `asyncResult`<!-- -->, which is an `Office.AsyncResult` object.  If the user grants permission to access the requested device capabilities, `true` is returned in the `asyncResult.value` property. You must then reload the add-in before you can  run code that uses the device capabilities. For example, you can call `window.location.reload()` to reload your add-in.  If the user had previously granted permission to access the requested device capabilities, `false` is returned in the `asyncResult.value` property. You don't need to  reload your add-in to run code that uses the device capability, as the permission is already set.  If a user denies access to the requested device capabilities, `Office.AsyncResultStatus.Failed` is returned in the `asyncResult.status` property.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;boolean&gt;) =&gt; void'
       return:
         type: void
@@ -200,10 +200,10 @@ methods:
       content: 'requestPermissionsAsync(permissions: Office.DevicePermissionType[], callback: (asyncResult: Office.AsyncResult<boolean>) => void): void;'
       parameters:
         - id: permissions
-          description: An array of device capabilities to which an add-in is requesting access. In Outlook on the web and [new Outlook on Windows](https://support.microsoft.com/office/656bb8d9-5a60-49b2-a98b-ba7822bc7627)<!-- -->, an add-in can request access to a user's camera, geolocation, and microphone.
+          description: An array of device capabilities to which an add-in is requesting access.  In Outlook on the web and [new Outlook on Windows](https://support.microsoft.com/office/656bb8d9-5a60-49b2-a98b-ba7822bc7627)<!-- -->, an add-in can request access to a  user's camera, geolocation, and microphone.
           type: <xref uid="office!Office.DevicePermissionType:enum" />[]
         - id: callback
-          description: When the method completes, the function passed in the `callback` parameter is called with a single parameter, `asyncResult`<!-- -->, which is an `Office.AsyncResult` object. If the user grants permission to access the requested device capabilities, `true` is returned in the `asyncResult.value` property. You must then reload the add-in before you can run code that uses the device capabilities. For example, you can call `window.location.reload()` to reload your add-in. If the user had previously granted permission to access the requested device capabilities, `false` is returned in the `asyncResult.value` property. You don't need to reload your add-in to run code that uses the device capability, as the permission is already set. If a user denies access to the requested device capabilities, `Office.AsyncResultStatus.Failed` is returned in the `asyncResult.status` property.
+          description: When the method completes, the function passed in the `callback` parameter is called with a single parameter, `asyncResult`<!-- -->, which is an `Office.AsyncResult` object.  If the user grants permission to access the requested device capabilities, `true` is returned in the `asyncResult.value` property. You must then reload the add-in before you can  run code that uses the device capabilities. For example, you can call `window.location.reload()` to reload your add-in.  If the user had previously granted permission to access the requested device capabilities, `false` is returned in the `asyncResult.value` property. You don't need to  reload your add-in to run code that uses the device capability, as the permission is already set.  If a user denies access to the requested device capabilities, `Office.AsyncResultStatus.Failed` is returned in the `asyncResult.status` property.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;boolean&gt;) =&gt; void'
       return:
         type: void

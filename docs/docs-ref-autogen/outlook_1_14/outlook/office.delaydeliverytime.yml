@@ -37,10 +37,10 @@ methods:
       content: 'getAsync(options: Office.AsyncContextOptions, callback?: (asyncResult: Office.AsyncResult<Date | 0>) => void): void;'
       parameters:
         - id: options
-          description: 'An object literal that contains one or more of the following properties:- `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.'
+          description: 'An object literal that contains one or more of the following properties:-  `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.'
           type: <xref uid="office!Office.AsyncContextOptions:interface" />
         - id: callback
-          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter, `asyncResult`<!-- -->, which is an `Office.AsyncResult` object. The delivery date and time of a message is returned in the `asyncResult.value` property. If a delivery date hasn't been set on a message yet, `0` is returned instead.
+          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter,  `asyncResult`<!-- -->, which is an `Office.AsyncResult` object. The delivery date and time of a message is returned in the  `asyncResult.value` property. If a delivery date hasn't been set on a message yet, `0` is returned instead.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;Date | 0&gt;) =&gt; void'
       return:
         type: void
@@ -85,7 +85,7 @@ methods:
       content: 'getAsync(callback?: (asyncResult: Office.AsyncResult<Date | 0>) => void): void;'
       parameters:
         - id: callback
-          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter, `asyncResult`<!-- -->, which is an `Office.AsyncResult` object. The delivery date and time of a message is returned in the `asyncResult.value` property. If a delivery date hasn't been set on a message yet, `0` is returned instead.
+          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter,  `asyncResult`<!-- -->, which is an `Office.AsyncResult` object. The delivery date and time of a message is returned in the  `asyncResult.value` property. If a delivery date hasn't been set on a message yet, `0` is returned instead.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;Date | 0&gt;) =&gt; void'
       return:
         type: void
@@ -121,10 +121,10 @@ methods:
           description: The future date and time when the message should be sent.
           type: Date
         - id: options
-          description: 'An object literal that contains one or more of the following properties:- `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.'
+          description: 'An object literal that contains one or more of the following properties:-  `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.'
           type: <xref uid="office!Office.AsyncContextOptions:interface" />
         - id: callback
-          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter, `asyncResult`<!-- -->, which is an `Office.AsyncResult` object. Any errors encountered will be provided in the `asyncResult.error` property.
+          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter,  `asyncResult`<!-- -->, which is an `Office.AsyncResult` object. Any errors encountered will be provided in the `asyncResult.error` property.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;void&gt;) =&gt; void'
       return:
         type: void
@@ -185,7 +185,7 @@ methods:
           description: The future date and time when the message should be sent.
           type: Date
         - id: callback
-          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter, `asyncResult`<!-- -->, which is an `Office.AsyncResult` object. Any errors encountered will be provided in the `asyncResult.error` property.
+          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter,  `asyncResult`<!-- -->, which is an `Office.AsyncResult` object. Any errors encountered will be provided in the `asyncResult.error` property.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;void&gt;) =&gt; void'
       return:
         type: void
