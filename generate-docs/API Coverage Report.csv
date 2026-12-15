@@ -18636,7 +18636,7 @@ word,Word.TrackedChange,"text",Property,Good,false
 word,Word.TrackedChange,"type",Property,Good,false
 word,Word.TrackedChange,"accept()",Method,Poor,true
 word,Word.TrackedChange,"getNext()",Method,Excellent,true
-word,Word.TrackedChange,"getNextOrNullObject()",Method,Excellent,false
+word,Word.TrackedChange,"getNextOrNullObject()",Method,Excellent,true
 word,Word.TrackedChange,"getRange(rangeLocation)",Method,Fine,true
 word,Word.TrackedChange,"load(options)",Method,Great,false
 word,Word.TrackedChange,"load(propertyNames)",Method,Great,false
@@ -18647,7 +18647,7 @@ word,Word.TrackedChange,"track()",Method,Excellent,false
 word,Word.TrackedChange,"untrack()",Method,Excellent,false
 word,Word.TrackedChangeCollection,N/A,Class,Fine,true
 word,Word.TrackedChangeCollection,"context",Property,Excellent,false
-word,Word.TrackedChangeCollection,"items",Property,Great,false
+word,Word.TrackedChangeCollection,"items",Property,Great,true
 word,Word.TrackedChangeCollection,"acceptAll()",Method,Fine,true
 word,Word.TrackedChangeCollection,"getFirst()",Method,Excellent,true
 word,Word.TrackedChangeCollection,"getFirstOrNullObject()",Method,Excellent,true

@@ -165,7 +165,7 @@ methods:
     uid: powerpoint!PowerPoint.BindingCollection#addFromSelection:member(1)
     package: powerpoint!
     fullName: addFromSelection(bindingType, id)
-    summary: Adds a new binding based on the current selection. If the selection has multiple areas, the `InvalidReference` error will be returned.
+    summary: Adds a new binding based on the current selection.  If the selection has multiple areas, the `InvalidReference` error will be returned.
     remarks: '[API set: PowerPointApi 1.8](/javascript/api/requirement-sets/powerpoint/powerpoint-api-requirement-sets)'
 
     isPreview: false
@@ -186,7 +186,7 @@ methods:
     uid: powerpoint!PowerPoint.BindingCollection#addFromSelection:member(2)
     package: powerpoint!
     fullName: addFromSelection(bindingType, id)
-    summary: Adds a new binding based on the current selection. If the selection has multiple areas, the `InvalidReference` error will be returned.
+    summary: Adds a new binding based on the current selection.  If the selection has multiple areas, the `InvalidReference` error will be returned.
     remarks: '[API set: PowerPointApi 1.8](/javascript/api/requirement-sets/powerpoint/powerpoint-api-requirement-sets)'
 
     isPreview: false
@@ -273,7 +273,7 @@ methods:
     uid: powerpoint!PowerPoint.BindingCollection#getItemOrNullObject:member(1)
     package: powerpoint!
     fullName: getItemOrNullObject(id)
-    summary: Gets a binding object by ID. If the binding object doesn't exist, then this method returns an object with its `isNullObject` property set to `true`<!-- -->. For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
+    summary: Gets a binding object by ID. If the binding object doesn't exist, then this method returns an object with its `isNullObject` property set to `true`<!-- -->.  For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
     remarks: '[API set: PowerPointApi 1.8](/javascript/api/requirement-sets/powerpoint/powerpoint-api-requirement-sets)'
 
     isPreview: false

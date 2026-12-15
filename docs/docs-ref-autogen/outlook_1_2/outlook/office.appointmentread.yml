@@ -596,7 +596,7 @@ methods:
       content: 'displayReplyAllForm(formData: string | ReplyFormData): void;'
       parameters:
         - id: formData
-          description: A string that contains text and HTML and that represents the body of the reply form. The string is limited to 32 KB OR a [ReplyFormData](xref:outlook!Office.ReplyFormData:interface) object that contains body or attachment data and a callback function.
+          description: A string that contains text and HTML and that represents the body of the reply form. The string is limited to 32 KB  OR a [ReplyFormData](xref:outlook!Office.ReplyFormData:interface) object that contains body or attachment data and a callback function.
           type: string | <xref uid="outlook!Office.ReplyFormData:interface" />
       return:
         type: void
@@ -674,7 +674,7 @@ methods:
       content: 'displayReplyForm(formData: string | ReplyFormData): void;'
       parameters:
         - id: formData
-          description: A string that contains text and HTML and that represents the body of the reply form. The string is limited to 32 KB OR a [ReplyFormData](xref:outlook!Office.ReplyFormData:interface) object that contains body or attachment data and a callback function.
+          description: A string that contains text and HTML and that represents the body of the reply form. The string is limited to 32 KB  OR a [ReplyFormData](xref:outlook!Office.ReplyFormData:interface) object that contains body or attachment data and a callback function.
           type: string | <xref uid="outlook!Office.ReplyFormData:interface" />
       return:
         type: void
@@ -877,10 +877,10 @@ methods:
       content: 'loadCustomPropertiesAsync(callback: (asyncResult: Office.AsyncResult<CustomProperties>) => void, userContext?: any): void;'
       parameters:
         - id: callback
-          description: When the method completes, the function passed in the `callback` parameter is called with a single parameter of type `Office.AsyncResult`<!-- -->.
+          description: When the method completes, the function passed in the `callback` parameter is called with a single parameter of  type `Office.AsyncResult`<!-- -->.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;<xref uid="outlook!Office.CustomProperties:interface" />&gt;) =&gt; void'
         - id: userContext
-          description: Optional. Developers can provide any object they wish to access in the callback function. This object can be accessed by the `asyncResult.asyncContext` property in the callback function.
+          description: Optional. Developers can provide any object they wish to access in the callback function.  This object can be accessed by the `asyncResult.asyncContext` property in the callback function.
           type: any
       return:
         type: void

@@ -33,7 +33,7 @@ methods:
     uid: excel!Excel.SensitivityLabel#getCurrentOrNullObject:member(1)
     package: excel!
     fullName: getCurrentOrNullObject()
-    summary: Gets the current label information that exists on the workbook for the user. If there's no sensitivity label on the current workbook, an object with an `isNullObject` property set to `true` is returned. For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
+    summary: Gets the current label information that exists on the workbook for the user.  If there's no sensitivity label on the current workbook, an object with an `isNullObject` property set to `true` is returned.  For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
     remarks: |-
       [API set: ExcelApi BETA (PREVIEW ONLY)](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)
 

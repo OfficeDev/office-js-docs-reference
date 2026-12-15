@@ -515,10 +515,10 @@ methods:
           description: The name of the attachment that is shown while the attachment is uploading. The maximum length is 255 characters.
           type: string
         - id: options
-          description: 'An object literal that contains one or more of the following properties:- `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function. `isInline`<!-- -->: If true, indicates that the attachment will be shown inline as an image in the message body and won''t be displayed in the attachment list.'
+          description: 'An object literal that contains one or more of the following properties:-  `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.  `isInline`<!-- -->: If true, indicates that the attachment will be shown inline as an image in the message body and won''t be displayed in the attachment list.'
           type: '<xref uid="office!Office.AsyncContextOptions:interface" /> & { isInline: boolean }'
         - id: callback
-          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter of type `Office.AsyncResult`<!-- -->. On success, the attachment identifier will be provided in the `asyncResult.value` property. If uploading the attachment fails, the `asyncResult` object will contain an `Error` object that provides a description of the error.
+          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter  of type `Office.AsyncResult`<!-- -->.  On success, the attachment identifier will be provided in the `asyncResult.value` property.  If uploading the attachment fails, the `asyncResult` object will contain  an `Error` object that provides a description of the error.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;string&gt;) =&gt; void'
       return:
         type: void
@@ -570,7 +570,7 @@ methods:
           description: The name of the attachment that is shown while the attachment is uploading. The maximum length is 255 characters.
           type: string
         - id: callback
-          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter of type `Office.AsyncResult`<!-- -->. On success, the attachment identifier will be provided in the `asyncResult.value` property. If uploading the attachment fails, the `asyncResult` object will contain an `Error` object that provides a description of the error.
+          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter  of type `Office.AsyncResult`<!-- -->.  On success, the attachment identifier will be provided in the `asyncResult.value` property.  If uploading the attachment fails, the `asyncResult` object will contain  an `Error` object that provides a description of the error.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;string&gt;) =&gt; void'
       return:
         type: void
@@ -635,10 +635,10 @@ methods:
           description: The name of the attachment that is shown while the attachment is uploading. The maximum length is 255 characters.
           type: string
         - id: options
-          description: 'An object literal that contains one or more of the following properties:- `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.'
+          description: 'An object literal that contains one or more of the following properties:-  `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.'
           type: <xref uid="office!Office.AsyncContextOptions:interface" />
         - id: callback
-          description: Optional. When the method completes, the function passed in the callback parameter is called with a single parameter of type `Office.AsyncResult`<!-- -->. On success, the attachment identifier will be provided in the `asyncResult.value` property. If adding the attachment fails, the `asyncResult` object will contain an `Error` object that provides a description of the error.
+          description: Optional. When the method completes, the function passed in the callback parameter is called with a single parameter of  type `Office.AsyncResult`<!-- -->.  On success, the attachment identifier will be provided in the `asyncResult.value` property.  If adding the attachment fails, the `asyncResult` object will contain  an `Error` object that provides a description of the error.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;string&gt;) =&gt; void'
       return:
         type: void
@@ -678,7 +678,7 @@ methods:
           description: The name of the attachment that is shown while the attachment is uploading. The maximum length is 255 characters.
           type: string
         - id: callback
-          description: Optional. When the method completes, the function passed in the callback parameter is called with a single parameter of type `Office.AsyncResult`<!-- -->. On success, the attachment identifier will be provided in the `asyncResult.value` property. If adding the attachment fails, the `asyncResult` object will contain an `Error` object that provides a description of the error.
+          description: Optional. When the method completes, the function passed in the callback parameter is called with a single parameter of  type `Office.AsyncResult`<!-- -->.  On success, the attachment identifier will be provided in the `asyncResult.value` property.  If adding the attachment fails, the `asyncResult` object will contain  an `Error` object that provides a description of the error.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;string&gt;) =&gt; void'
       return:
         type: void
@@ -724,10 +724,10 @@ methods:
       content: 'loadCustomPropertiesAsync(callback: (asyncResult: Office.AsyncResult<CustomProperties>) => void, userContext?: any): void;'
       parameters:
         - id: callback
-          description: When the method completes, the function passed in the `callback` parameter is called with a single parameter of type `Office.AsyncResult`<!-- -->.
+          description: When the method completes, the function passed in the `callback` parameter is called with a single parameter of  type `Office.AsyncResult`<!-- -->.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;<xref uid="outlook!Office.CustomProperties:interface" />&gt;) =&gt; void'
         - id: userContext
-          description: Optional. Developers can provide any object they wish to access in the callback function. This object can be accessed by the `asyncResult.asyncContext` property in the callback function.
+          description: Optional. Developers can provide any object they wish to access in the callback function.  This object can be accessed by the `asyncResult.asyncContext` property in the callback function.
           type: any
       return:
         type: void
@@ -776,13 +776,13 @@ methods:
       content: 'removeAttachmentAsync(attachmentId: string, options: Office.AsyncContextOptions, callback?: (asyncResult: Office.AsyncResult<void>) => void): void;'
       parameters:
         - id: attachmentId
-          description: The identifier of the attachment to remove. The maximum string length of the `attachmentId` is 200 characters in Outlook on the web and on Windows (new and classic).
+          description: The identifier of the attachment to remove. The maximum string length of the `attachmentId`  is 200 characters in Outlook on the web and on Windows (new and classic).
           type: string
         - id: options
-          description: 'An object literal that contains one or more of the following properties:- `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.'
+          description: 'An object literal that contains one or more of the following properties:-  `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.'
           type: <xref uid="office!Office.AsyncContextOptions:interface" />
         - id: callback
-          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter of type `Office.AsyncResult`<!-- -->. If removing the attachment fails, the `asyncResult.error` property will contain an error code with the reason for the failure.
+          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter of  type `Office.AsyncResult`<!-- -->.  If removing the attachment fails, the `asyncResult.error` property will contain an error code with the reason for the failure.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;void&gt;) =&gt; void'
       return:
         type: void
@@ -814,10 +814,10 @@ methods:
       content: 'removeAttachmentAsync(attachmentId: string, callback?: (asyncResult: Office.AsyncResult<void>) => void): void;'
       parameters:
         - id: attachmentId
-          description: The identifier of the attachment to remove. The maximum string length of the `attachmentId` is 200 characters in Outlook on the web and on Windows (new and classic).
+          description: The identifier of the attachment to remove. The maximum string length of the `attachmentId`  is 200 characters in Outlook on the web and on Windows (new and classic).
           type: string
         - id: callback
-          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter of type `Office.AsyncResult`<!-- -->. If removing the attachment fails, the `asyncResult.error` property will contain an error code with the reason for the failure.
+          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter of  type `Office.AsyncResult`<!-- -->.  If removing the attachment fails, the `asyncResult.error` property will contain an error code with the reason for the failure.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;void&gt;) =&gt; void'
       return:
         type: void

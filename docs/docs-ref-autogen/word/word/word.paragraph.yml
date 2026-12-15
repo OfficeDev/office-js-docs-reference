@@ -1541,7 +1541,7 @@ methods:
     uid: word!Word.Paragraph#getText:member(1)
     package: word!
     fullName: getText(options)
-    summary: Returns the text of the paragraph. This excludes equations, graphics (e.g., images, videos, drawings), and special characters that mark various content (e.g., for content controls, fields, comments, footnotes, endnotes). By default, hidden text and text marked as deleted are excluded.
+    summary: Returns the text of the paragraph. This excludes equations, graphics (e.g., images, videos, drawings), and special characters that mark various content (e.g., for content controls, fields, comments, footnotes, endnotes).  By default, hidden text and text marked as deleted are excluded.
     remarks: |-
       [API set: WordApi 1.7](/javascript/api/requirement-sets/word/word-api-requirement-sets)
 

@@ -3,7 +3,7 @@ name: Excel.Interfaces.ShapeLoadOptions
 uid: excel!Excel.Interfaces.ShapeLoadOptions:interface
 package: excel!
 fullName: Excel.Interfaces.ShapeLoadOptions
-summary: Represents a generic shape object in the worksheet. A shape could be a geometric shape, a line, a group of shapes, etc. To learn more about the shape object model, read [Work with shapes using the Excel JavaScript API](https://learn.microsoft.com/office/dev/add-ins/excel/excel-add-ins-shapes)<!-- -->.
+summary: Represents a generic shape object in the worksheet. A shape could be a geometric shape, a line, a group of shapes, etc.  To learn more about the shape object model, read [Work with shapes using the Excel JavaScript API](https://learn.microsoft.com/office/dev/add-ins/excel/excel-add-ins-shapes)<!-- -->.
 remarks: |-
   [API set: ExcelApi 1.9](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)
 
@@ -123,7 +123,7 @@ properties:
     uid: excel!Excel.Interfaces.ShapeLoadOptions#height:member
     package: excel!
     fullName: height
-    summary: Specifies the height, in points, of the shape. Throws an `InvalidArgument` exception when set with a negative value or zero as an input.
+    summary: Specifies the height, in points, of the shape.  Throws an `InvalidArgument` exception when set with a negative value or zero as an input.
     remarks: '[API set: ExcelApi 1.9](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -162,7 +162,7 @@ properties:
     uid: excel!Excel.Interfaces.ShapeLoadOptions#left:member
     package: excel!
     fullName: left
-    summary: The distance, in points, from the left side of the shape to the left side of the worksheet. Throws an `InvalidArgument` exception when set with a negative value as an input.
+    summary: The distance, in points, from the left side of the shape to the left side of the worksheet.  Throws an `InvalidArgument` exception when set with a negative value as an input.
     remarks: '[API set: ExcelApi 1.9](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -279,7 +279,7 @@ properties:
     uid: excel!Excel.Interfaces.ShapeLoadOptions#top:member
     package: excel!
     fullName: top
-    summary: The distance, in points, from the top edge of the shape to the top edge of the worksheet. Throws an `InvalidArgument` exception when set with a negative value as an input.
+    summary: The distance, in points, from the top edge of the shape to the top edge of the worksheet.  Throws an `InvalidArgument` exception when set with a negative value as an input.
     remarks: '[API set: ExcelApi 1.9](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -318,7 +318,7 @@ properties:
     uid: excel!Excel.Interfaces.ShapeLoadOptions#width:member
     package: excel!
     fullName: width
-    summary: Specifies the width, in points, of the shape. Throws an `InvalidArgument` exception when set with a negative value or zero as an input.
+    summary: Specifies the width, in points, of the shape.  Throws an `InvalidArgument` exception when set with a negative value or zero as an input.
     remarks: '[API set: ExcelApi 1.9](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false

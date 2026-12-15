@@ -3,7 +3,7 @@ name: Excel.DateFilterCondition
 uid: excel!Excel.DateFilterCondition:enum
 package: excel!
 fullName: Excel.DateFilterCondition
-summary: Enum representing all accepted conditions by which a date filter can be applied. Used to configure the type of PivotFilter that is applied to the field.
+summary: Enum representing all accepted conditions by which a date filter can be applied.  Used to configure the type of PivotFilter that is applied to the field.
 remarks: '\[Api set: ExcelApi 1.12\]'
 
 isPreview: false
@@ -15,7 +15,7 @@ fields:
     summary: |-
       Date is after comparator date.
 
-      Required Criteria: {`comparator`<!-- -->}<!-- -->. Optional Criteria: {`wholeDays`<!-- -->}<!-- -->.
+      Required Criteria: {`comparator`<!-- -->}<!-- -->.  Optional Criteria: {`wholeDays`<!-- -->}<!-- -->.
 
       * \[Api set: ExcelApi 1.12\]
     value: '"After"'
@@ -25,7 +25,7 @@ fields:
     summary: |-
       Date is after or equal to comparator date.
 
-      Required Criteria: {`comparator`<!-- -->}<!-- -->. Optional Criteria: {`wholeDays`<!-- -->}<!-- -->.
+      Required Criteria: {`comparator`<!-- -->}<!-- -->.  Optional Criteria: {`wholeDays`<!-- -->}<!-- -->.
 
       * \[Api set: ExcelApi 1.12\]
     value: '"AfterOrEqualTo"'
@@ -163,7 +163,7 @@ fields:
     summary: |-
       Date is before comparator date.
 
-      Required Criteria: {`comparator`<!-- -->}<!-- -->. Optional Criteria: {`wholeDays`<!-- -->}<!-- -->.
+      Required Criteria: {`comparator`<!-- -->}<!-- -->.  Optional Criteria: {`wholeDays`<!-- -->}<!-- -->.
 
       * \[Api set: ExcelApi 1.12\]
     value: '"Before"'
@@ -173,7 +173,7 @@ fields:
     summary: |-
       Date is before or equal to comparator date.
 
-      Required Criteria: {`comparator`<!-- -->}<!-- -->. Optional Criteria: {`wholeDays`<!-- -->}<!-- -->.
+      Required Criteria: {`comparator`<!-- -->}<!-- -->.  Optional Criteria: {`wholeDays`<!-- -->}<!-- -->.
 
       * \[Api set: ExcelApi 1.12\]
     value: '"BeforeOrEqualTo"'
@@ -183,7 +183,7 @@ fields:
     summary: |-
       Between `lowerBound` and `upperBound` dates.
 
-      Required Criteria: {`lowerBound`<!-- -->, `upperBound`<!-- -->}<!-- -->. Optional Criteria: {`wholeDays`<!-- -->, `exclusive`<!-- -->}<!-- -->.
+      Required Criteria: {`lowerBound`<!-- -->, `upperBound`<!-- -->}<!-- -->.  Optional Criteria: {`wholeDays`<!-- -->, `exclusive`<!-- -->}<!-- -->.
 
       * \[Api set: ExcelApi 1.12\]
     value: '"Between"'
@@ -193,7 +193,7 @@ fields:
     summary: |-
       Equals comparator criterion.
 
-      Required Criteria: {`comparator`<!-- -->}<!-- -->. Optional Criteria: {`wholeDays`<!-- -->, `exclusive`<!-- -->}<!-- -->.
+      Required Criteria: {`comparator`<!-- -->}<!-- -->.  Optional Criteria: {`wholeDays`<!-- -->, `exclusive`<!-- -->}<!-- -->.
 
       * \[Api set: ExcelApi 1.12\]
     value: '"Equals"'

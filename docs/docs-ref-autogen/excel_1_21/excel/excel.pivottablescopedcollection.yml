@@ -69,7 +69,7 @@ methods:
     uid: excel!Excel.PivotTableScopedCollection#getFirstOrNullObject:member(1)
     package: excel!
     fullName: getFirstOrNullObject()
-    summary: Gets the first PivotTable in the collection. The PivotTables in the collection are sorted top-to-bottom and left-to-right, such that the top-left table is the first PivotTable in the collection. If the collection is empty, then this method returns an object with its `isNullObject` property set to `true`<!-- -->. For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
+    summary: Gets the first PivotTable in the collection.  The PivotTables in the collection are sorted top-to-bottom and left-to-right, such that the top-left table is the first PivotTable in the collection.  If the collection is empty, then this method returns an object with its `isNullObject` property set to `true`<!-- -->.  For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
     remarks: '\[Api set: ExcelApi 1.15\]'
 
     isPreview: false
@@ -101,7 +101,7 @@ methods:
     uid: excel!Excel.PivotTableScopedCollection#getItemOrNullObject:member(1)
     package: excel!
     fullName: getItemOrNullObject(name)
-    summary: Gets a PivotTable by name. If the PivotTable does not exist, then this method returns an object with its `isNullObject` property set to `true`<!-- -->. For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
+    summary: Gets a PivotTable by name.  If the PivotTable does not exist, then this method returns an object with its `isNullObject` property set to `true`<!-- -->.  For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
     remarks: '\[Api set: ExcelApi 1.12\]'
 
     isPreview: false

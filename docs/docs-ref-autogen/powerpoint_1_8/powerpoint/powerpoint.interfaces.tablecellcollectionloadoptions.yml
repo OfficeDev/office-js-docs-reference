@@ -32,7 +32,7 @@ properties:
     uid: powerpoint!PowerPoint.Interfaces.TableCellCollectionLoadOptions#columnCount:member
     package: powerpoint!
     fullName: columnCount
-    summary: 'For EACH ITEM in the collection: Gets the number of table columns this cell spans across. Will be greater than or equal to 1.'
+    summary: 'For EACH ITEM in the collection: Gets the number of table columns this cell spans across.  Will be greater than or equal to 1.'
     remarks: '[API set: PowerPointApi 1.8](/javascript/api/requirement-sets/powerpoint/powerpoint-api-requirement-sets)'
 
     isPreview: false
@@ -58,7 +58,7 @@ properties:
     uid: powerpoint!PowerPoint.Interfaces.TableCellCollectionLoadOptions#rowCount:member
     package: powerpoint!
     fullName: rowCount
-    summary: 'For EACH ITEM in the collection: Gets the number of table rows this cell spans across. Will be greater than or equal to 1.'
+    summary: 'For EACH ITEM in the collection: Gets the number of table rows this cell spans across.  Will be greater than or equal to 1.'
     remarks: '[API set: PowerPointApi 1.8](/javascript/api/requirement-sets/powerpoint/powerpoint-api-requirement-sets)'
 
     isPreview: false

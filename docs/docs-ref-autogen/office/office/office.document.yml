@@ -206,7 +206,7 @@ methods:
       content: 'addHandlerAsync(eventType: Office.EventType, handler: any, options?: Office.AsyncContextOptions, callback?: (result: AsyncResult<void>) => void): void;'
       parameters:
         - id: eventType
-          description: For a Document object event, the eventType parameter can be specified as `Office.EventType.Document.SelectionChanged` or `Office.EventType.Document.ActiveViewChanged`<!-- -->, or the corresponding text value of this enumeration.
+          description: For a Document object event, the eventType parameter can be specified as `Office.EventType.Document.SelectionChanged` or  `Office.EventType.Document.ActiveViewChanged`<!-- -->, or the corresponding text value of this enumeration.
           type: <xref uid="office!Office.EventType:enum" />
         - id: handler
           description: The event handler function to add, whose only parameter is of type [Office.DocumentSelectionChangedEventArgs](xref:office!Office.DocumentSelectionChangedEventArgs:interface)<!-- -->. Required.
@@ -458,7 +458,7 @@ methods:
       content: 'addHandlerAsync(eventType: Office.EventType, handler: any, callback?: (result: AsyncResult<void>) => void): void;'
       parameters:
         - id: eventType
-          description: For a Document object event, the eventType parameter can be specified as `Office.EventType.Document.SelectionChanged` or `Office.EventType.Document.ActiveViewChanged`<!-- -->, or the corresponding text value of this enumeration.
+          description: For a Document object event, the eventType parameter can be specified as `Office.EventType.Document.SelectionChanged` or  `Office.EventType.Document.ActiveViewChanged`<!-- -->, or the corresponding text value of this enumeration.
           type: <xref uid="office!Office.EventType:enum" />
         - id: handler
           description: The event handler function to add, whose only parameter is of type [Office.DocumentSelectionChangedEventArgs](xref:office!Office.DocumentSelectionChangedEventArgs:interface)<!-- -->. Required.
@@ -488,7 +488,7 @@ methods:
           description: Provides an option for preserving context data of any type, unchanged, for use in a callback.
           type: <xref uid="office!Office.AsyncContextOptions:interface" />
         - id: callback
-          description: 'Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->. The `value` property of the result is the state of the presentation''s current view. The value returned can be either "edit" or "read". "edit" corresponds to any of the views in which you can edit slides: Normal, Slide Sorter, or Outline View. "read" corresponds to either Slide Show or Reading View.'
+          description: 'Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->.  The `value` property of the result is the state of the presentation''s current view.  The value returned can be either "edit" or "read". "edit" corresponds to any of the views in which you can edit slides:  Normal, Slide Sorter, or Outline View. "read" corresponds to either Slide Show or Reading View.'
           type: '(result: <xref uid="office!Office.AsyncResult:interface" />&lt;"edit" | "read"&gt;) =&gt; void'
       return:
         type: void
@@ -524,7 +524,7 @@ methods:
       content: 'getActiveViewAsync(callback?: (result: AsyncResult<"edit" | "read">) => void): void;'
       parameters:
         - id: callback
-          description: 'Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->. The `value` property of the result is the state of the presentation''s current view. The value returned can be either "edit" or "read". "edit" corresponds to any of the views in which you can edit slides: Normal, Slide Sorter, or Outline View. "read" corresponds to either Slide Show or Reading View.'
+          description: 'Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->.  The `value` property of the result is the state of the presentation''s current view.  The value returned can be either "edit" or "read". "edit" corresponds to any of the views in which you can edit slides:  Normal, Slide Sorter, or Outline View. "read" corresponds to either Slide Show or Reading View.'
           type: '(result: <xref uid="office!Office.AsyncResult:interface" />&lt;"edit" | "read"&gt;) =&gt; void'
       return:
         type: void
@@ -547,7 +547,7 @@ methods:
 
       The `fileType` parameter can be specified by using the [Office.FileType](xref:office!Office.FileType:enum) enumeration or text values. But the possible values vary with the application.
 
-      *Supported FileTypes, by platform* <table> <tr><th> </th><th> Office on the web </th><th> Office on Windows </th><th> Office on Mac </th><th> Office on iPad </th></tr> <tr><td><strong> Excel </strong></td><td><code>Pdf</code> </td><td><code>Compressed</code>, <code>Pdf</code>, <code>Text</code></td><td><code>Compressed</code>, <code>Pdf</code>, <code>Text</code></td><td> Not supported </td></tr> <tr><td><strong> PowerPoint </strong></td><td><code>Compressed</code> </td><td><code>Compressed</code>, <code>Pdf</code> </td><td><code>Compressed</code>, <code>Pdf</code> </td><td><code>Compressed</code>, <code>Pdf</code></td></tr> <tr><td><strong> Word </strong></td><td><code>Compressed</code> </td><td><code>Compressed</code>, <code>Pdf</code>, <code>Text</code></td><td><code>Compressed</code>, <code>Pdf</code>, <code>Text</code></td><td><code>Compressed</code>, <code>Pdf</code></td></tr> </table>
+      *Supported FileTypes, by platform*  <table>  <tr><th> </th><th> Office on the web </th><th> Office on Windows </th><th> Office on Mac </th><th> Office on iPad </th></tr>  <tr><td><strong> Excel </strong></td><td><code>Pdf</code> </td><td><code>Compressed</code>, <code>Pdf</code>, <code>Text</code></td><td><code>Compressed</code>, <code>Pdf</code>, <code>Text</code></td><td> Not supported </td></tr>  <tr><td><strong> PowerPoint </strong></td><td><code>Compressed</code> </td><td><code>Compressed</code>, <code>Pdf</code> </td><td><code>Compressed</code>, <code>Pdf</code> </td><td><code>Compressed</code>, <code>Pdf</code></td></tr>  <tr><td><strong> Word </strong></td><td><code>Compressed</code> </td><td><code>Compressed</code>, <code>Pdf</code>, <code>Text</code></td><td><code>Compressed</code>, <code>Pdf</code>, <code>Text</code></td><td><code>Compressed</code>, <code>Pdf</code></td></tr>  </table>
 
       #### Examples
 
@@ -648,7 +648,7 @@ methods:
           description: Provides options for setting the size of slices that the document will be divided into.
           type: <xref uid="office!Office.GetFileOptions:interface" />
         - id: callback
-          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->. The `value` property of the result is the File object.
+          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->.  The `value` property of the result is the File object.
           type: '(result: <xref uid="office!Office.AsyncResult:interface" />&lt;<xref uid="office!Office.File:interface" />&gt;) =&gt; void'
       return:
         type: void
@@ -671,7 +671,7 @@ methods:
 
       The `fileType` parameter can be specified by using the [Office.FileType](xref:office!Office.FileType:enum) enumeration or text values. But the possible values vary with the application.
 
-      *Supported FileTypes, by platform* <table> <tr><th> </th><th> Office on the web </th><th> Office on Windows </th><th> Office on Mac </th><th> Office on iPad </th></tr> <tr><td><strong> Excel </strong></td><td><code>Pdf</code> </td><td><code>Compressed</code>, <code>Pdf</code>, <code>Text</code></td><td><code>Compressed</code>, <code>Pdf</code>, <code>Text</code></td><td> Not supported </td></tr> <tr><td><strong> PowerPoint </strong></td><td><code>Compressed</code> </td><td><code>Compressed</code>, <code>Pdf</code> </td><td><code>Compressed</code>, <code>Pdf</code> </td><td><code>Compressed</code>, <code>Pdf</code></td></tr> <tr><td><strong> Word </strong></td><td><code>Compressed</code> </td><td><code>Compressed</code>, <code>Pdf</code>, <code>Text</code></td><td><code>Compressed</code>, <code>Pdf</code>, <code>Text</code></td><td><code>Compressed</code>, <code>Pdf</code></td></tr> </table>
+      *Supported FileTypes, by platform*  <table>  <tr><th> </th><th> Office on the web </th><th> Office on Windows </th><th> Office on Mac </th><th> Office on iPad </th></tr>  <tr><td><strong> Excel </strong></td><td><code>Pdf</code> </td><td><code>Compressed</code>, <code>Pdf</code>, <code>Text</code></td><td><code>Compressed</code>, <code>Pdf</code>, <code>Text</code></td><td> Not supported </td></tr>  <tr><td><strong> PowerPoint </strong></td><td><code>Compressed</code> </td><td><code>Compressed</code>, <code>Pdf</code> </td><td><code>Compressed</code>, <code>Pdf</code> </td><td><code>Compressed</code>, <code>Pdf</code></td></tr>  <tr><td><strong> Word </strong></td><td><code>Compressed</code> </td><td><code>Compressed</code>, <code>Pdf</code>, <code>Text</code></td><td><code>Compressed</code>, <code>Pdf</code>, <code>Text</code></td><td><code>Compressed</code>, <code>Pdf</code></td></tr>  </table>
 
     isPreview: false
     isDeprecated: false
@@ -682,7 +682,7 @@ methods:
           description: The format in which the file will be returned
           type: <xref uid="office!Office.FileType:enum" />
         - id: callback
-          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->. The `value` property of the result is the File object.
+          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->.  The `value` property of the result is the File object.
           type: '(result: <xref uid="office!Office.AsyncResult:interface" />&lt;<xref uid="office!Office.File:interface" />&gt;) =&gt; void'
       return:
         type: void
@@ -706,7 +706,7 @@ methods:
           description: Provides an option for preserving context data of any type, unchanged, for use in a callback.
           type: <xref uid="office!Office.AsyncContextOptions:interface" />
         - id: callback
-          description: A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->. The `value` property of the result is the file's properties (with the URL found at `asyncResult.value.url`<!-- -->).
+          description: A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->.  The `value` property of the result is the file's properties (with the URL found at `asyncResult.value.url`<!-- -->).
           type: '(result: <xref uid="office!Office.AsyncResult:interface" />&lt;<xref uid="office!Office.FileProperties:interface" />&gt;) =&gt; void'
       return:
         type: void
@@ -748,7 +748,7 @@ methods:
       content: 'getFilePropertiesAsync(callback?: (result: AsyncResult<Office.FileProperties>) => void): void;'
       parameters:
         - id: callback
-          description: A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->. The `value` property of the result is the file's properties (with the URL found at `asyncResult.value.url`<!-- -->).
+          description: A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->.  The `value` property of the result is the file's properties (with the URL found at `asyncResult.value.url`<!-- -->).
           type: '(result: <xref uid="office!Office.AsyncResult:interface" />&lt;<xref uid="office!Office.FileProperties:interface" />&gt;) =&gt; void'
       return:
         type: void
@@ -772,7 +772,7 @@ methods:
           description: Provides an option for preserving context data of any type, unchanged, for use in a callback.
           type: <xref uid="office!Office.AsyncContextOptions:interface" />
         - id: callback
-          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->. The `value` property of the result is the highest index number in the current project's resource collection.
+          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->.  The `value` property of the result is the highest index number in the current project's resource collection.
           type: '(result: <xref uid="office!Office.AsyncResult:interface" />&lt;number&gt;) =&gt; void'
       return:
         type: void
@@ -793,7 +793,7 @@ methods:
       content: 'getMaxResourceIndexAsync(callback?: (result: AsyncResult<number>) => void): void;'
       parameters:
         - id: callback
-          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->. The `value` property of the result is the highest index number in the current project's resource collection.
+          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->.  The `value` property of the result is the highest index number in the current project's resource collection.
           type: '(result: <xref uid="office!Office.AsyncResult:interface" />&lt;number&gt;) =&gt; void'
       return:
         type: void
@@ -898,7 +898,7 @@ methods:
           description: Provides an option for preserving context data of any type, unchanged, for use in a callback.
           type: <xref uid="office!Office.AsyncContextOptions:interface" />
         - id: callback
-          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->. The `value` property of the result is the highest index number in the current project's task collection.
+          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->.  The `value` property of the result is the highest index number in the current project's task collection.
           type: '(result: <xref uid="office!Office.AsyncResult:interface" />&lt;number&gt;) =&gt; void'
       return:
         type: void
@@ -919,7 +919,7 @@ methods:
       content: 'getMaxTaskIndexAsync(callback?: (result: AsyncResult<number>) => void): void;'
       parameters:
         - id: callback
-          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->. The `value` property of the result is the highest index number in the current project's task collection.
+          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->.  The `value` property of the result is the highest index number in the current project's task collection.
           type: '(result: <xref uid="office!Office.AsyncResult:interface" />&lt;number&gt;) =&gt; void'
       return:
         type: void
@@ -1022,7 +1022,7 @@ methods:
           description: Provides an option for preserving context data of any type, unchanged, for use in a callback.
           type: <xref uid="office!Office.AsyncContextOptions:interface" />
         - id: callback
-          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->. The `value` property of the result contains the `fieldValue` property, which represents the value of the specified field.
+          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->.  The `value` property of the result contains the `fieldValue` property, which represents the value of the specified field.
           type: '(result: <xref uid="office!Office.AsyncResult:interface" />&lt;any&gt;) =&gt; void'
       return:
         type: void
@@ -1043,7 +1043,7 @@ methods:
           description: Project level fields.
           type: number
         - id: callback
-          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->. The `value` property of the result contains the `fieldValue` property, which represents the value of the specified field.
+          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->.  The `value` property of the result contains the `fieldValue` property, which represents the value of the specified field.
           type: '(result: <xref uid="office!Office.AsyncResult:interface" />&lt;any&gt;) =&gt; void'
       return:
         type: void
@@ -1136,7 +1136,7 @@ methods:
           description: Provides an option for preserving context data of any type, unchanged, for use in a callback.
           type: <xref uid="office!Office.AsyncContextOptions:interface" />
         - id: callback
-          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->. The `value` property of the result is the GUID of the resource as a string.
+          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->.  The `value` property of the result is the GUID of the resource as a string.
           type: '(result: <xref uid="office!Office.AsyncResult:interface" />&lt;string&gt;) =&gt; void'
       return:
         type: void
@@ -1160,7 +1160,7 @@ methods:
           description: The index of the resource in the collection of resources for the project.
           type: number
         - id: callback
-          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->. The `value` property of the result is the GUID of the resource as a string.
+          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->.  The `value` property of the result is the GUID of the resource as a string.
           type: '(result: <xref uid="office!Office.AsyncResult:interface" />&lt;string&gt;) =&gt; void'
       return:
         type: void
@@ -1266,7 +1266,7 @@ methods:
           description: Provides an option for preserving context data of any type, unchanged, for use in a callback.
           type: <xref uid="office!Office.AsyncContextOptions:interface" />
         - id: callback
-          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->. The `value` property of the result is the GUID of the resource as a string.
+          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->.  The `value` property of the result is the GUID of the resource as a string.
           type: '(result: <xref uid="office!Office.AsyncResult:interface" />&lt;string&gt;) =&gt; void'
       return:
         type: void
@@ -1290,7 +1290,7 @@ methods:
           description: Resource Fields.
           type: number
         - id: callback
-          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->. The `value` property of the result is the GUID of the resource as a string.
+          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->.  The `value` property of the result is the GUID of the resource as a string.
           type: '(result: <xref uid="office!Office.AsyncResult:interface" />&lt;string&gt;) =&gt; void'
       return:
         type: void
@@ -1403,7 +1403,7 @@ methods:
 
       In the `callback` function that's passed to the `getSelectedDataAsync` method, you can use the properties of the `AsyncResult` object to return the following information.
 
-      <table> <tr> <th>Property</th> <th>Use</th> </tr> <tr> <td><code>AsyncResult.value</code></td> <td>Access the selected data as a string. If the selection doesn't contain text, returns an empty string.</td> </tr> <tr> <td><code>AsyncResult.status</code></td> <td>Determine the success or failure of the operation.</td> </tr> <tr> <td><code>AsyncResult.error</code></td> <td>Access an <code>Error</code> object that provides error information if the operation failed.</td> </tr> <tr> <td><code>AsyncResult.asyncContext</code></td> <td>Define an item of any type that's returned in the <code>AsyncResult</code> object without being altered.</td> </tr> </table>
+      <table>  <tr>  <th>Property</th>  <th>Use</th>  </tr>  <tr>  <td><code>AsyncResult.value</code></td>  <td>Access the selected data as a string. If the selection doesn't contain text, returns an empty string.</td>  </tr>  <tr>  <td><code>AsyncResult.status</code></td>  <td>Determine the success or failure of the operation.</td>  </tr>  <tr>  <td><code>AsyncResult.error</code></td>  <td>Access an <code>Error</code> object that provides error information if the operation failed.</td>  </tr>  <tr>  <td><code>AsyncResult.asyncContext</code></td>  <td>Define an item of any type that's returned in the <code>AsyncResult</code> object without being altered.</td>  </tr> </table>
 
       #### Examples
 
@@ -1452,7 +1452,7 @@ methods:
           description: Provides options for customizing what data is returned and how it's formatted.
           type: <xref uid="office!Office.GetSelectedDataOptions:interface" />
         - id: callback
-          description: Optional. A function that's invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->. The `value` property of the result is a string containing the selected text.
+          description: Optional. A function that's invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->.  The `value` property of the result is a string containing the selected text.
           type: '(result: <xref uid="office!Office.AsyncResult:interface" />&lt;string&gt;) =&gt; void'
       return:
         type: void
@@ -1479,11 +1479,11 @@ methods:
 
       The possible values for the [Office.CoercionType](xref:office!Office.CoercionType:enum) parameter vary by the Office application.
 
-      <table> <tr> <th><code>CoercionType</code></th> <th>Supported applications</th> </tr> <tr> <td><code>Office.CoercionType.Html</code></td> <td><ul><li>Word</li></ul></td> </tr> <tr> <td><code>Office.CoercionType.Matrix</code> (array of arrays)</td> <td><ul><li>Excel</li><li>Word</li></ul></td> </tr> <tr> <td><code>Office.CoercionType.Ooxml</code> (Office Open XML)</td> <td><ul><li>Word</li></ul></td> </tr> <tr> <td><code>Office.CoercionType.SlideRange</code></td> <td><ul><li>PowerPoint</li></ul></td> </tr> <tr> <td><code>Office.CoercionType.Table</code> (TableData object)</td> <td><ul><li>Excel</li><li>Word</li></ul></td> </tr> <tr> <td><code>Office.CoercionType.Text</code> (string)</td> <td><ul><li>Excel</li><li>PowerPoint</li><li>Project</li><li>Word</li></ul></td> </tr> <tr> <td><code>Office.CoercionType.XmlSvg</code></td> <td><ul><li>Excel on Windows and on Mac</li></ul></td> </tr> </table>
+      <table>  <tr>  <th><code>CoercionType</code></th>  <th>Supported applications</th>  </tr>  <tr>  <td><code>Office.CoercionType.Html</code></td>  <td><ul><li>Word</li></ul></td>  </tr>  <tr>  <td><code>Office.CoercionType.Matrix</code> (array of arrays)</td>  <td><ul><li>Excel</li><li>Word</li></ul></td>  </tr>  <tr>  <td><code>Office.CoercionType.Ooxml</code> (Office Open XML)</td>  <td><ul><li>Word</li></ul></td>  </tr>  <tr>  <td><code>Office.CoercionType.SlideRange</code></td>  <td><ul><li>PowerPoint</li></ul></td>  </tr>  <tr>  <td><code>Office.CoercionType.Table</code> (TableData object)</td>  <td><ul><li>Excel</li><li>Word</li></ul></td>  </tr>  <tr>  <td><code>Office.CoercionType.Text</code> (string)</td>  <td><ul><li>Excel</li><li>PowerPoint</li><li>Project</li><li>Word</li></ul></td>  </tr>  <tr>  <td><code>Office.CoercionType.XmlSvg</code></td>  <td><ul><li>Excel on Windows and on Mac</li></ul></td>  </tr> </table>
 
       In the `callback` function that's passed to the `getSelectedDataAsync` method, you can use the properties of the `AsyncResult` object to return the following information.
 
-      <table> <tr> <th>Property</th> <th>Use</th> </tr> <tr> <td><code>AsyncResult.value</code></td> <td>Access the selected data. The type depends on the `coercionType` parameter specified in the call.</td> </tr> <tr> <td><code>AsyncResult.status</code></td> <td>Determine the success or failure of the operation.</td> </tr> <tr> <td><code>AsyncResult.error</code></td> <td>Access an <code>Error</code> object that provides error information if the operation failed.</td> </tr> <tr> <td><code>AsyncResult.asyncContext</code></td> <td>Define an item of any type that's returned in the <code>AsyncResult</code> object without being altered.</td> </tr> </table>
+      <table>  <tr>  <th>Property</th>  <th>Use</th>  </tr>  <tr>  <td><code>AsyncResult.value</code></td>  <td>Access the selected data. The type depends on the `coercionType` parameter specified in the call.</td>  </tr>  <tr>  <td><code>AsyncResult.status</code></td>  <td>Determine the success or failure of the operation.</td>  </tr>  <tr>  <td><code>AsyncResult.error</code></td>  <td>Access an <code>Error</code> object that provides error information if the operation failed.</td>  </tr>  <tr>  <td><code>AsyncResult.asyncContext</code></td>  <td>Define an item of any type that's returned in the <code>AsyncResult</code> object without being altered.</td>  </tr> </table>
 
       For other coercion types or when the coercion type is not known at compile time, use the generic version of this method and specify the type parameter explicitly.
 
@@ -1496,7 +1496,7 @@ methods:
           description: The type of data structure to return. See the Remarks section for each application's supported coercion types.
           type: <xref uid="office!Office.CoercionType:enum" />
         - id: callback
-          description: Optional. A function that's invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->. The `value` property of the result is the data in the current selection. This is returned in the data structure or format you specified with the `coercionType` parameter. (See Remarks for more information about data coercion.)
+          description: Optional. A function that's invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->.  The `value` property of the result is the data in the current selection.  This is returned in the data structure or format you specified with the `coercionType` parameter.  (See Remarks for more information about data coercion.)
           type: '(result: <xref uid="office!Office.AsyncResult:interface" />&lt;T&gt;) =&gt; void'
       return:
         type: void
@@ -1517,7 +1517,7 @@ methods:
 
       In the `callback` function that's passed to the `getSelectedDataAsync` method, you can use the properties of the `AsyncResult` object to return the following information.
 
-      <table> <tr> <th>Property</th> <th>Use</th> </tr> <tr> <td><code>AsyncResult.value</code></td> <td>Access the selected data as a [Office.TableData](xref:office!Office.TableData:class) object. Returns `null` if no table is selected.</td> </tr> <tr> <td><code>AsyncResult.status</code></td> <td>Determine the success or failure of the operation.</td> </tr> <tr> <td><code>AsyncResult.error</code></td> <td>Access an <code>Error</code> object that provides error information if the operation failed.</td> </tr> <tr> <td><code>AsyncResult.asyncContext</code></td> <td>Define an item of any type that's returned in the <code>AsyncResult</code> object without being altered.</td> </tr> </table>
+      <table>  <tr>  <th>Property</th>  <th>Use</th>  </tr>  <tr>  <td><code>AsyncResult.value</code></td>  <td>Access the selected data as a [Office.TableData](xref:office!Office.TableData:class) object. Returns `null` if no table is selected.</td>  </tr>  <tr>  <td><code>AsyncResult.status</code></td>  <td>Determine the success or failure of the operation.</td>  </tr>  <tr>  <td><code>AsyncResult.error</code></td>  <td>Access an <code>Error</code> object that provides error information if the operation failed.</td>  </tr>  <tr>  <td><code>AsyncResult.asyncContext</code></td>  <td>Define an item of any type that's returned in the <code>AsyncResult</code> object without being altered.</td>  </tr> </table>
 
     isPreview: false
     isDeprecated: false
@@ -1531,7 +1531,7 @@ methods:
           description: Provides options for customizing what data is returned and how it's formatted.
           type: <xref uid="office!Office.GetSelectedDataOptions:interface" />
         - id: callback
-          description: Optional. A function that's invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->. The `value` property of the result is a [Office.TableData](xref:office!Office.TableData:class) object containing the data in the current selection.
+          description: Optional. A function that's invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->.  The `value` property of the result is a [Office.TableData](xref:office!Office.TableData:class) object containing the data in the current selection.
           type: '(result: <xref uid="office!Office.AsyncResult:interface" />&lt;<xref uid="office!Office.TableData:class" />&gt;) =&gt; void'
       return:
         type: void
@@ -1552,7 +1552,7 @@ methods:
 
       In the `callback` function that's passed to the `getSelectedDataAsync` method, you can use the properties of the `AsyncResult` object to return the following information.
 
-      <table> <tr> <th>Property</th> <th>Use</th> </tr> <tr> <td><code>AsyncResult.value</code></td> <td>Access the selected data as an array of arrays. Returns an empty array if no data is selected.</td> </tr> <tr> <td><code>AsyncResult.status</code></td> <td>Determine the success or failure of the operation.</td> </tr> <tr> <td><code>AsyncResult.error</code></td> <td>Access an <code>Error</code> object that provides error information if the operation failed.</td> </tr> <tr> <td><code>AsyncResult.asyncContext</code></td> <td>Define an item of any type that's returned in the <code>AsyncResult</code> object without being altered.</td> </tr> </table>
+      <table>  <tr>  <th>Property</th>  <th>Use</th>  </tr>  <tr>  <td><code>AsyncResult.value</code></td>  <td>Access the selected data as an array of arrays. Returns an empty array if no data is selected.</td>  </tr>  <tr>  <td><code>AsyncResult.status</code></td>  <td>Determine the success or failure of the operation.</td>  </tr>  <tr>  <td><code>AsyncResult.error</code></td>  <td>Access an <code>Error</code> object that provides error information if the operation failed.</td>  </tr>  <tr>  <td><code>AsyncResult.asyncContext</code></td>  <td>Define an item of any type that's returned in the <code>AsyncResult</code> object without being altered.</td>  </tr> </table>
 
     isPreview: false
     isDeprecated: false
@@ -1566,7 +1566,7 @@ methods:
           description: Provides options for customizing what data is returned and how it's formatted.
           type: <xref uid="office!Office.GetSelectedDataOptions:interface" />
         - id: callback
-          description: Optional. A function that's invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->. The `value` property of the result is an array of arrays containing the data in the current selection.
+          description: Optional. A function that's invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->.  The `value` property of the result is an array of arrays containing the data in the current selection.
           type: '(result: <xref uid="office!Office.AsyncResult:interface" />&lt;any[][]&gt;) =&gt; void'
       return:
         type: void
@@ -1583,7 +1583,7 @@ methods:
 
       In the `callback` function that's passed to the `getSelectedDataAsync` method, you can use the properties of the `AsyncResult` object to return the following information.
 
-      <table> <tr> <th>Property</th> <th>Use</th> </tr> <tr> <td><code>AsyncResult.value</code></td> <td>Access the selected slides as a [Office.SlideRange](xref:office!Office.SlideRange:interface) object containing the IDs, titles, and indexes of the selected slides.</td> </tr> <tr> <td><code>AsyncResult.status</code></td> <td>Determine the success or failure of the operation.</td> </tr> <tr> <td><code>AsyncResult.error</code></td> <td>Access an <code>Error</code> object that provides error information if the operation failed.</td> </tr> <tr> <td><code>AsyncResult.asyncContext</code></td> <td>Define an item of any type that's returned in the <code>AsyncResult</code> object without being altered.</td> </tr> </table>
+      <table>  <tr>  <th>Property</th>  <th>Use</th>  </tr>  <tr>  <td><code>AsyncResult.value</code></td>  <td>Access the selected slides as a [Office.SlideRange](xref:office!Office.SlideRange:interface) object containing the IDs, titles, and indexes of the selected slides.</td>  </tr>  <tr>  <td><code>AsyncResult.status</code></td>  <td>Determine the success or failure of the operation.</td>  </tr>  <tr>  <td><code>AsyncResult.error</code></td>  <td>Access an <code>Error</code> object that provides error information if the operation failed.</td>  </tr>  <tr>  <td><code>AsyncResult.asyncContext</code></td>  <td>Define an item of any type that's returned in the <code>AsyncResult</code> object without being altered.</td>  </tr> </table>
 
     isPreview: false
     isDeprecated: false
@@ -1597,7 +1597,7 @@ methods:
           description: Provides options for customizing what data is returned and how it's formatted.
           type: <xref uid="office!Office.GetSelectedDataOptions:interface" />
         - id: callback
-          description: Optional. A function that's invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->. The `value` property of the result is a [Office.SlideRange](xref:office!Office.SlideRange:interface) object containing the selected slides.
+          description: Optional. A function that's invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->.  The `value` property of the result is a [Office.SlideRange](xref:office!Office.SlideRange:interface) object containing the selected slides.
           type: '(result: <xref uid="office!Office.AsyncResult:interface" />&lt;<xref uid="office!Office.SlideRange:interface" />&gt;) =&gt; void'
       return:
         type: void
@@ -1624,11 +1624,11 @@ methods:
 
       The possible values for the [Office.CoercionType](xref:office!Office.CoercionType:enum) parameter vary by the Office application.
 
-      <table> <tr> <th><code>CoercionType</code></th> <th>Supported applications</th> </tr> <tr> <td><code>Office.CoercionType.Html</code></td> <td><ul><li>Word</li></ul></td> </tr> <tr> <td><code>Office.CoercionType.Matrix</code> (array of arrays)</td> <td><ul><li>Excel</li><li>Word</li></ul></td> </tr> <tr> <td><code>Office.CoercionType.Ooxml</code> (Office Open XML)</td> <td><ul><li>Word</li></ul></td> </tr> <tr> <td><code>Office.CoercionType.SlideRange</code></td> <td><ul><li>PowerPoint</li></ul></td> </tr> <tr> <td><code>Office.CoercionType.Table</code> (TableData object)</td> <td><ul><li>Excel</li><li>Word</li></ul></td> </tr> <tr> <td><code>Office.CoercionType.Text</code> (string)</td> <td><ul><li>Excel</li><li>PowerPoint</li><li>Project</li><li>Word</li></ul></td> </tr> <tr> <td><code>Office.CoercionType.XmlSvg</code></td> <td><ul><li>Excel on Windows and on Mac</li></ul></td> </tr> </table>
+      <table>  <tr>  <th><code>CoercionType</code></th>  <th>Supported applications</th>  </tr>  <tr>  <td><code>Office.CoercionType.Html</code></td>  <td><ul><li>Word</li></ul></td>  </tr>  <tr>  <td><code>Office.CoercionType.Matrix</code> (array of arrays)</td>  <td><ul><li>Excel</li><li>Word</li></ul></td>  </tr>  <tr>  <td><code>Office.CoercionType.Ooxml</code> (Office Open XML)</td>  <td><ul><li>Word</li></ul></td>  </tr>  <tr>  <td><code>Office.CoercionType.SlideRange</code></td>  <td><ul><li>PowerPoint</li></ul></td>  </tr>  <tr>  <td><code>Office.CoercionType.Table</code> (TableData object)</td>  <td><ul><li>Excel</li><li>Word</li></ul></td>  </tr>  <tr>  <td><code>Office.CoercionType.Text</code> (string)</td>  <td><ul><li>Excel</li><li>PowerPoint</li><li>Project</li><li>Word</li></ul></td>  </tr>  <tr>  <td><code>Office.CoercionType.XmlSvg</code></td>  <td><ul><li>Excel on Windows and on Mac</li></ul></td>  </tr> </table>
 
       In the `callback` function that's passed to the `getSelectedDataAsync` method, you can use the properties of the `AsyncResult` object to return the following information.
 
-      <table> <tr> <th>Property</th> <th>Use</th> </tr> <tr> <td><code>AsyncResult.value</code></td> <td>Access the selected data. The type depends on the <code>coercionType</code> parameter specified in the call.</td> </tr> <tr> <td><code>AsyncResult.status</code></td> <td>Determine the success or failure of the operation.</td> </tr> <tr> <td><code>AsyncResult.error</code></td> <td>Access an <code>Error</code> object that provides error information if the operation failed.</td> </tr> <tr> <td><code>AsyncResult.asyncContext</code></td> <td>Define an item of any type that's returned in the <code>AsyncResult</code> object without being altered.</td> </tr> </table>
+      <table>  <tr>  <th>Property</th>  <th>Use</th>  </tr>  <tr>  <td><code>AsyncResult.value</code></td>  <td>Access the selected data. The type depends on the <code>coercionType</code> parameter specified in the call.</td>  </tr>  <tr>  <td><code>AsyncResult.status</code></td>  <td>Determine the success or failure of the operation.</td>  </tr>  <tr>  <td><code>AsyncResult.error</code></td>  <td>Access an <code>Error</code> object that provides error information if the operation failed.</td>  </tr>  <tr>  <td><code>AsyncResult.asyncContext</code></td>  <td>Define an item of any type that's returned in the <code>AsyncResult</code> object without being altered.</td>  </tr> </table>
 
       For other coercion types or when the coercion type isn't known at compile time, use the generic version of this method and specify the type parameter explicitly.
 
@@ -1644,7 +1644,7 @@ methods:
           description: Provides options for customizing what data is returned and how it's formatted.
           type: <xref uid="office!Office.GetSelectedDataOptions:interface" />
         - id: callback
-          description: Optional. A function that's invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->. The `value` property of the result is the data in the current selection. This is returned in the data structure or format you specified with the `coercionType` parameter. (See Remarks for more information about data coercion.)
+          description: Optional. A function that's invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->.  The `value` property of the result is the data in the current selection.  This is returned in the data structure or format you specified with the `coercionType` parameter.  (See Remarks for more information about data coercion.)
           type: '(result: <xref uid="office!Office.AsyncResult:interface" />&lt;T&gt;) =&gt; void'
       return:
         type: void
@@ -1665,7 +1665,7 @@ methods:
 
       In the `callback` function that's passed to the `getSelectedDataAsync` method, you can use the properties of the `AsyncResult` object to return the following information.
 
-      <table> <tr> <th>Property</th> <th>Use</th> </tr> <tr> <td><code>AsyncResult.value</code></td> <td>Access the selected data as a string. If the selection does not contain text, returns an empty string.</td> </tr> <tr> <td><code>AsyncResult.status</code></td> <td>Determine the success or failure of the operation.</td> </tr> <tr> <td><code>AsyncResult.error</code></td> <td>Access an <code>Error</code> object that provides error information if the operation failed.</td> </tr> <tr> <td><code>AsyncResult.asyncContext</code></td> <td>Define an item of any type that's returned in the <code>AsyncResult</code> object without being altered.</td> </tr> </table>
+      <table>  <tr>  <th>Property</th>  <th>Use</th>  </tr>  <tr>  <td><code>AsyncResult.value</code></td>  <td>Access the selected data as a string. If the selection does not contain text, returns an empty string.</td>  </tr>  <tr>  <td><code>AsyncResult.status</code></td>  <td>Determine the success or failure of the operation.</td>  </tr>  <tr>  <td><code>AsyncResult.error</code></td>  <td>Access an <code>Error</code> object that provides error information if the operation failed.</td>  </tr>  <tr>  <td><code>AsyncResult.asyncContext</code></td>  <td>Define an item of any type that's returned in the <code>AsyncResult</code> object without being altered.</td>  </tr> </table>
 
     isPreview: false
     isDeprecated: false
@@ -1676,7 +1676,7 @@ methods:
           description: Must be `Office.CoercionType.Text`<!-- -->.
           type: <xref uid="office!Office.CoercionType.Text:member" />
         - id: callback
-          description: Optional. A function that's invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->. The `value` property of the result is a string containing the selected text.
+          description: Optional. A function that's invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->.  The `value` property of the result is a string containing the selected text.
           type: '(result: <xref uid="office!Office.AsyncResult:interface" />&lt;string&gt;) =&gt; void'
       return:
         type: void
@@ -1697,7 +1697,7 @@ methods:
 
       In the `callback` function that's passed to the `getSelectedDataAsync` method, you can use the properties of the `AsyncResult` object to return the following information.
 
-      <table> <tr> <th>Property</th> <th>Use</th> </tr> <tr> <td><code>AsyncResult.value</code></td> <td>Access the selected data as a [Office.TableData](xref:office!Office.TableData:class) object. Returns `null` if no table is selected.</td> </tr> <tr> <td><code>AsyncResult.status</code></td> <td>Determine the success or failure of the operation.</td> </tr> <tr> <td><code>AsyncResult.error</code></td> <td>Access an <code>Error</code> object that provides error information if the operation failed.</td> </tr> <tr> <td><code>AsyncResult.asyncContext</code></td> <td>Define an item of any type that's returned in the <code>AsyncResult</code> object without being altered.</td> </tr> </table>
+      <table>  <tr>  <th>Property</th>  <th>Use</th>  </tr>  <tr>  <td><code>AsyncResult.value</code></td>  <td>Access the selected data as a [Office.TableData](xref:office!Office.TableData:class) object. Returns `null` if no table is selected.</td>  </tr>  <tr>  <td><code>AsyncResult.status</code></td>  <td>Determine the success or failure of the operation.</td>  </tr>  <tr>  <td><code>AsyncResult.error</code></td>  <td>Access an <code>Error</code> object that provides error information if the operation failed.</td>  </tr>  <tr>  <td><code>AsyncResult.asyncContext</code></td>  <td>Define an item of any type that's returned in the <code>AsyncResult</code> object without being altered.</td>  </tr> </table>
 
     isPreview: false
     isDeprecated: false
@@ -1708,7 +1708,7 @@ methods:
           description: Must be `Office.CoercionType.Table`<!-- -->.
           type: <xref uid="office!Office.CoercionType.Table:member" />
         - id: callback
-          description: Optional. A function that's invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->. The `value` property of the result is a [Office.TableData](xref:office!Office.TableData:class) object containing the data in the current selection.
+          description: Optional. A function that's invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->.  The `value` property of the result is a [Office.TableData](xref:office!Office.TableData:class) object containing the data in the current selection.
           type: '(result: <xref uid="office!Office.AsyncResult:interface" />&lt;<xref uid="office!Office.TableData:class" />&gt;) =&gt; void'
       return:
         type: void
@@ -1729,7 +1729,7 @@ methods:
 
       In the `callback` function that's passed to the `getSelectedDataAsync` method, you can use the properties of the `AsyncResult` object to return the following information.
 
-      <table> <tr> <th>Property</th> <th>Use</th> </tr> <tr> <td><code>AsyncResult.value</code></td> <td>Access the selected data as an array of arrays. Returns an empty array if no data is selected.</td> </tr> <tr> <td><code>AsyncResult.status</code></td> <td>Determine the success or failure of the operation.</td> </tr> <tr> <td><code>AsyncResult.error</code></td> <td>Access an <code>Error</code> object that provides error information if the operation failed.</td> </tr> <tr> <td><code>AsyncResult.asyncContext</code></td> <td>Define an item of any type that's returned in the <code>AsyncResult</code> object without being altered.</td> </tr> </table>
+      <table>  <tr>  <th>Property</th>  <th>Use</th>  </tr>  <tr>  <td><code>AsyncResult.value</code></td>  <td>Access the selected data as an array of arrays. Returns an empty array if no data is selected.</td>  </tr>  <tr>  <td><code>AsyncResult.status</code></td>  <td>Determine the success or failure of the operation.</td>  </tr>  <tr>  <td><code>AsyncResult.error</code></td>  <td>Access an <code>Error</code> object that provides error information if the operation failed.</td>  </tr>  <tr>  <td><code>AsyncResult.asyncContext</code></td>  <td>Define an item of any type that's returned in the <code>AsyncResult</code> object without being altered.</td>  </tr> </table>
 
     isPreview: false
     isDeprecated: false
@@ -1740,7 +1740,7 @@ methods:
           description: Must be `Office.CoercionType.Matrix`<!-- -->.
           type: <xref uid="office!Office.CoercionType.Matrix:member" />
         - id: callback
-          description: Optional. A function that's invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->. The `value` property of the result is an array of arrays containing the data in the current selection.
+          description: Optional. A function that's invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->.  The `value` property of the result is an array of arrays containing the data in the current selection.
           type: '(result: <xref uid="office!Office.AsyncResult:interface" />&lt;any[][]&gt;) =&gt; void'
       return:
         type: void
@@ -1757,7 +1757,7 @@ methods:
 
       In the `callback` function that's passed to the `getSelectedDataAsync` method, you can use the properties of the `AsyncResult` object to return the following information.
 
-      <table> <tr> <th>Property</th> <th>Use</th> </tr> <tr> <td><code>AsyncResult.value</code></td> <td>Access the selected slides as a [Office.SlideRange](xref:office!Office.SlideRange:interface) object containing the IDs, titles, and indexes of the selected slides.</td> </tr> <tr> <td><code>AsyncResult.status</code></td> <td>Determine the success or failure of the operation.</td> </tr> <tr> <td><code>AsyncResult.error</code></td> <td>Access an <code>Error</code> object that provides error information if the operation failed.</td> </tr> <tr> <td><code>AsyncResult.asyncContext</code></td> <td>Define an item of any type that's returned in the <code>AsyncResult</code> object without being altered.</td> </tr> </table>
+      <table>  <tr>  <th>Property</th>  <th>Use</th>  </tr>  <tr>  <td><code>AsyncResult.value</code></td>  <td>Access the selected slides as a [Office.SlideRange](xref:office!Office.SlideRange:interface) object containing the IDs, titles, and indexes of the selected slides.</td>  </tr>  <tr>  <td><code>AsyncResult.status</code></td>  <td>Determine the success or failure of the operation.</td>  </tr>  <tr>  <td><code>AsyncResult.error</code></td>  <td>Access an <code>Error</code> object that provides error information if the operation failed.</td>  </tr>  <tr>  <td><code>AsyncResult.asyncContext</code></td>  <td>Define an item of any type that's returned in the <code>AsyncResult</code> object without being altered.</td>  </tr> </table>
 
     isPreview: false
     isDeprecated: false
@@ -1768,7 +1768,7 @@ methods:
           description: Must be `Office.CoercionType.SlideRange`<!-- -->.
           type: <xref uid="office!Office.CoercionType.SlideRange:member" />
         - id: callback
-          description: Optional. A function that's invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->. The `value` property of the result is a [Office.SlideRange](xref:office!Office.SlideRange:interface) object containing the selected slides.
+          description: Optional. A function that's invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->.  The `value` property of the result is a [Office.SlideRange](xref:office!Office.SlideRange:interface) object containing the selected slides.
           type: '(result: <xref uid="office!Office.AsyncResult:interface" />&lt;<xref uid="office!Office.SlideRange:interface" />&gt;) =&gt; void'
       return:
         type: void
@@ -1789,7 +1789,7 @@ methods:
           description: Provides an option for preserving context data of any type, unchanged, for use in a callback.
           type: <xref uid="office!Office.AsyncContextOptions:interface" />
         - id: callback
-          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->. The `value` property of the result is the GUID of the resource as a string.
+          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->.  The `value` property of the result is the GUID of the resource as a string.
           type: '(result: <xref uid="office!Office.AsyncResult:interface" />&lt;string&gt;) =&gt; void'
       return:
         type: void
@@ -1807,7 +1807,7 @@ methods:
       content: 'getSelectedResourceAsync(callback?: (result: AsyncResult<string>) => void): void;'
       parameters:
         - id: callback
-          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->. The `value` property of the result is the GUID of the resource as a string.
+          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->.  The `value` property of the result is the GUID of the resource as a string.
           type: '(result: <xref uid="office!Office.AsyncResult:interface" />&lt;string&gt;) =&gt; void'
       return:
         type: void
@@ -1921,7 +1921,7 @@ methods:
           description: Provides an option for preserving context data of any type, unchanged, for use in a callback.
           type: <xref uid="office!Office.AsyncContextOptions:interface" />
         - id: callback
-          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->. The `value` property of the result is the GUID of the resource as a string.
+          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->.  The `value` property of the result is the GUID of the resource as a string.
           type: '(result: <xref uid="office!Office.AsyncResult:interface" />&lt;string&gt;) =&gt; void'
       return:
         type: void
@@ -1939,7 +1939,7 @@ methods:
       content: 'getSelectedTaskAsync(callback?: (result: AsyncResult<string>) => void): void;'
       parameters:
         - id: callback
-          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->. The `value` property of the result is the GUID of the resource as a string.
+          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->.  The `value` property of the result is the GUID of the resource as a string.
           type: '(result: <xref uid="office!Office.AsyncResult:interface" />&lt;string&gt;) =&gt; void'
       return:
         type: void
@@ -2031,7 +2031,7 @@ methods:
           description: Provides an option for preserving context data of any type, unchanged, for use in a callback.
           type: <xref uid="office!Office.AsyncContextOptions:interface" />
         - id: callback
-          description: 'Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->. The `value` property of the result contains the following properties: `viewName` - The name of the view, as a ProjectViewTypes constant. `viewType` - The type of view, as the integer value of a ProjectViewTypes constant.'
+          description: 'Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->.  The `value` property of the result contains the following properties:  `viewName` - The name of the view, as a ProjectViewTypes constant.  `viewType` - The type of view, as the integer value of a ProjectViewTypes constant.'
           type: '(result: <xref uid="office!Office.AsyncResult:interface" />&lt;any&gt;) =&gt; void'
       return:
         type: void
@@ -2049,7 +2049,7 @@ methods:
       content: 'getSelectedViewAsync(callback?: (result: AsyncResult<any>) => void): void;'
       parameters:
         - id: callback
-          description: 'Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->. The `value` property of the result contains the following properties: `viewName` - The name of the view, as a ProjectViewTypes constant. `viewType` - The type of view, as the integer value of a ProjectViewTypes constant.'
+          description: 'Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->.  The `value` property of the result contains the following properties:  `viewName` - The name of the view, as a ProjectViewTypes constant.  `viewType` - The type of view, as the integer value of a ProjectViewTypes constant.'
           type: '(result: <xref uid="office!Office.AsyncResult:interface" />&lt;any&gt;) =&gt; void'
       return:
         type: void
@@ -2120,7 +2120,7 @@ methods:
           description: Provides an option for preserving context data of any type, unchanged, for use in a callback.
           type: <xref uid="office!Office.AsyncContextOptions:interface" />
         - id: callback
-          description: 'Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->. The `value` property of the result contains the following properties: `taskName` - The name of the task. `wssTaskId` - The ID of the task in the synchronized SharePoint task list. If the project isn''t synchronized with a SharePoint task list, the value is 0. `resourceNames` - The comma-separated list of the names of resources that are assigned to the task.'
+          description: 'Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->.  The `value` property of the result contains the following properties:  `taskName` - The name of the task.  `wssTaskId` - The ID of the task in the synchronized SharePoint task list. If the project isn''t synchronized with a SharePoint task list, the value is 0.  `resourceNames` - The comma-separated list of the names of resources that are assigned to the task.'
           type: '(result: <xref uid="office!Office.AsyncResult:interface" />&lt;any&gt;) =&gt; void'
       return:
         type: void
@@ -2141,7 +2141,7 @@ methods:
           description: Either a string or value of the Task ID.
           type: string
         - id: callback
-          description: 'Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->. The `value` property of the result contains the following properties: `taskName` - The name of the task. `wssTaskId` - The ID of the task in the synchronized SharePoint task list. If the project is not synchronized with a SharePoint task list, the value is 0. `resourceNames` - The comma-separated list of the names of resources that are assigned to the task.'
+          description: 'Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->.  The `value` property of the result contains the following properties:  `taskName` - The name of the task.  `wssTaskId` - The ID of the task in the synchronized SharePoint task list. If the project is not synchronized with a SharePoint task list, the value is 0.  `resourceNames` - The comma-separated list of the names of resources that are assigned to the task.'
           type: '(result: <xref uid="office!Office.AsyncResult:interface" />&lt;any&gt;) =&gt; void'
       return:
         type: void
@@ -2240,7 +2240,7 @@ methods:
           description: Provides an option for preserving context data of any type, unchanged, for use in a callback.
           type: <xref uid="office!Office.AsyncContextOptions:interface" />
         - id: callback
-          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->. The `value` property of the result is the GUID of the task as a string.
+          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->.  The `value` property of the result is the GUID of the task as a string.
           type: '(result: <xref uid="office!Office.AsyncResult:interface" />&lt;string&gt;) =&gt; void'
       return:
         type: void
@@ -2264,7 +2264,7 @@ methods:
           description: The index of the task in the collection of tasks for the project.
           type: number
         - id: callback
-          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->. The `value` property of the result is the GUID of the task as a string.
+          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->.  The `value` property of the result is the GUID of the task as a string.
           type: '(result: <xref uid="office!Office.AsyncResult:interface" />&lt;string&gt;) =&gt; void'
       return:
         type: void
@@ -2371,7 +2371,7 @@ methods:
           description: Provides an option for preserving context data of any type, unchanged, for use in a callback.
           type: <xref uid="office!Office.AsyncContextOptions:interface" />
         - id: callback
-          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->. The `value` property of the result contains the `fieldValue` property, which represents the value of the specified field.
+          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->.  The `value` property of the result contains the `fieldValue` property, which represents the value of the specified field.
           type: '(result: <xref uid="office!Office.AsyncResult:interface" />&lt;any&gt;) =&gt; void'
       return:
         type: void
@@ -2395,7 +2395,7 @@ methods:
           description: Task Fields.
           type: number
         - id: callback
-          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->. The `value` property of the result contains the `fieldValue` property, which represents the value of the specified field.
+          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->.  The `value` property of the result contains the `fieldValue` property, which represents the value of the specified field.
           type: '(result: <xref uid="office!Office.AsyncResult:interface" />&lt;any&gt;) =&gt; void'
       return:
         type: void
@@ -2504,7 +2504,7 @@ methods:
           description: Provides an option for preserving context data of any type, unchanged, for use in a callback.
           type: <xref uid="office!Office.AsyncContextOptions:interface" />
         - id: callback
-          description: 'Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->. The `value` property of the result contains the following properties: `listName` - the name of the synchronized SharePoint task list. `serverUrl` - the URL of the synchronized SharePoint task list.'
+          description: 'Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->.  The `value` property of the result contains the following properties:  `listName` - the name of the synchronized SharePoint task list.  `serverUrl` - the URL of the synchronized SharePoint task list.'
           type: '(result: <xref uid="office!Office.AsyncResult:interface" />&lt;any&gt;) =&gt; void'
       return:
         type: void
@@ -2522,7 +2522,7 @@ methods:
       content: 'getWSSUrlAsync(callback?: (result: AsyncResult<any>) => void): void;'
       parameters:
         - id: callback
-          description: 'Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->. The `value` property of the result contains the following properties: `listName` - the name of the synchronized SharePoint task list. `serverUrl` - the URL of the synchronized SharePoint task list.'
+          description: 'Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->.  The `value` property of the result contains the following properties:  `listName` - the name of the synchronized SharePoint task list.  `serverUrl` - the URL of the synchronized SharePoint task list.'
           type: '(result: <xref uid="office!Office.AsyncResult:interface" />&lt;any&gt;) =&gt; void'
       return:
         type: void
@@ -2560,7 +2560,7 @@ methods:
           description: Provides options for whether to select the location that is navigated to.
           type: <xref uid="office!Office.GoToByIdOptions:interface" />
         - id: callback
-          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->. The `value` property of the result is the current view.
+          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->.  The `value` property of the result is the current view.
           type: '(result: <xref uid="office!Office.AsyncResult:interface" />&lt;any&gt;) =&gt; void'
       return:
         type: void
@@ -2692,7 +2692,7 @@ methods:
           description: The type of the location to go to.
           type: <xref uid="office!Office.GoToType:enum" />
         - id: callback
-          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->. The `value` property of the result is the current view.
+          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->.  The `value` property of the result is the current view.
           type: '(result: <xref uid="office!Office.AsyncResult:interface" />&lt;any&gt;) =&gt; void'
       return:
         type: void
@@ -2988,19 +2988,19 @@ methods:
 
       The following application-specific actions apply when writing data to a selection.
 
-      <table> <tr> <th>Application</th> <th>Condition</th> <th>Behavior</th> </tr> <tr> <td>Word</td> <td>If there's no selection and the insertion point is at a valid location, the specified <code>data</code> is inserted at the insertion point</td> <td>If <code>data</code> is a string, the specified text is inserted.</td> </tr> <tr> <td></td> <td></td> <td>If <code>data</code> is an array of arrays ("matrix") or a TableData object, a new Word table is inserted.</td> </tr> <tr> <td></td> <td></td> <td>If <code>data</code> is HTML, the specified HTML is inserted. (**Important**: If any of the HTML you insert is invalid, Word won't raise an error. Word will insert as much of the HTML as it can and omits any invalid data).</td> </tr> <tr> <td></td> <td></td> <td>If <code>data</code> is Office Open XML, the specified XML is inserted.</td> </tr> <tr> <td></td> <td></td> <td>If <code>data</code> is a Base64-encoded image stream, the specified image is inserted.</td> </tr> <tr> <td></td> <td>If there's a selection</td> <td>It will be replaced with the specified <code>data</code> following the same rules as above.</td> </tr> <tr> <td></td> <td>Insert images</td> <td>Inserted images are placed inline. The imageLeft and imageTop parameters are ignored. The image aspect ratio is always locked. If only one of the imageWidth and imageHeight parameter is given, the other value will be automatically scaled to keep the original aspect ratio.</td> </tr>
+      <table>  <tr>  <th>Application</th>  <th>Condition</th>  <th>Behavior</th>  </tr>  <tr>  <td>Word</td>  <td>If there's no selection and the insertion point is at a valid location, the specified <code>data</code> is inserted at the insertion point</td>  <td>If <code>data</code> is a string, the specified text is inserted.</td>  </tr>  <tr>  <td></td>  <td></td>  <td>If <code>data</code> is an array of arrays ("matrix") or a TableData object, a new Word table is inserted.</td>  </tr>  <tr>  <td></td>  <td></td>  <td>If <code>data</code> is HTML, the specified HTML is inserted. (**Important**: If any of the HTML you insert is invalid, Word won't raise an error. Word will insert as much of the HTML as it can and omits any invalid data).</td>  </tr>  <tr>  <td></td>  <td></td>  <td>If <code>data</code> is Office Open XML, the specified XML is inserted.</td>  </tr>  <tr>  <td></td>  <td></td>  <td>If <code>data</code> is a Base64-encoded image stream, the specified image is inserted.</td>  </tr>  <tr>  <td></td>  <td>If there's a selection</td>  <td>It will be replaced with the specified <code>data</code> following the same rules as above.</td>  </tr>  <tr>  <td></td>  <td>Insert images</td>  <td>Inserted images are placed inline. The imageLeft and imageTop parameters are ignored. The image aspect ratio is always locked. If only one of the imageWidth and imageHeight parameter is given, the other value will be automatically scaled to keep the original aspect ratio.</td>  </tr>
 
-      <tr> <td>Excel</td> <td>If a single cell is selected</td> <td>If <code>data</code> is a string, the specified text is inserted as the value of the current cell.</td> </tr> <tr> <td></td> <td></td> <td>If <code>data</code> is an array of arrays ("matrix"), the specified set of rows and columns are inserted, if no other data in surrounding cells will be overwritten.</td> </tr> <tr> <td></td> <td></td> <td>If <code>data</code> is a TableData object, a new Excel table with the specified set of rows and headers is inserted, if no other data in surrounding cells will be overwritten.</td> </tr> <tr> <td></td> <td>If multiple cells are selected</td> <td>If the shape doesn't match the shape of <code>data</code>, an error is returned.</td> </tr> <tr> <td></td> <td></td> <td>If the shape of the selection exactly matches the shape of <code>data</code>, the values of the selected cells are updated based on the values in <code>data</code>.</td> </tr> <tr> <td></td> <td>Insert images</td> <td>Inserted images are floating. The position imageLeft and imageTop parameters are relative to currently selected cells. Negative imageLeft and imageTop values are allowed and possibly readjusted by Excel to position the image inside a worksheet. Image aspect ratio is locked unless both imageWidth and imageHeight parameters are provided. If only one of the imageWidth and imageHeight parameter is given, the other value will be automatically scaled to keep the original aspect ratio.</td> </tr> <tr> <td></td> <td>All other cases</td> <td>An error is returned.</td> </tr>
+      <tr>  <td>Excel</td>  <td>If a single cell is selected</td>  <td>If <code>data</code> is a string, the specified text is inserted as the value of the current cell.</td>  </tr>  <tr>  <td></td>  <td></td>  <td>If <code>data</code> is an array of arrays ("matrix"), the specified set of rows and columns are inserted, if no other data in surrounding cells will be overwritten.</td>  </tr>  <tr>  <td></td>  <td></td>  <td>If <code>data</code> is a TableData object, a new Excel table with the specified set of rows and headers is inserted, if no other data in surrounding cells will be overwritten.</td>  </tr>  <tr>  <td></td>  <td>If multiple cells are selected</td>  <td>If the shape doesn't match the shape of <code>data</code>, an error is returned.</td>  </tr>  <tr>  <td></td>  <td></td>  <td>If the shape of the selection exactly matches the shape of <code>data</code>, the values of the selected cells are updated based on the values in <code>data</code>.</td>  </tr>  <tr>  <td></td>  <td>Insert images</td>  <td>Inserted images are floating. The position imageLeft and imageTop parameters are relative to currently selected cells. Negative imageLeft and imageTop values are allowed and possibly readjusted by Excel to position the image inside a worksheet. Image aspect ratio is locked unless both imageWidth and imageHeight parameters are provided. If only one of the imageWidth and imageHeight parameter is given, the other value will be automatically scaled to keep the original aspect ratio.</td>  </tr>  <tr>  <td></td>  <td>All other cases</td>  <td>An error is returned.</td>  </tr>
 
-      <tr> <td>Excel on the web</td> <td>In addition to the behaviors described for Excel above, these limits apply when writing data in Excel on the web</td> <td>The total number of cells you can write to a worksheet with the <code>data</code> parameter can't exceed 20,000 in a single call to this method.</td> </tr> <tr> <td></td> <td></td> <td>The number of formatting groups passed to the <code>cellFormat</code> parameter can't exceed 100. A single formatting group consists of a set of formatting applied to a specified range of cells.</td> </tr>
+      <tr>  <td>Excel on the web</td>  <td>In addition to the behaviors described for Excel above, these limits apply when writing data in Excel on the web</td>  <td>The total number of cells you can write to a worksheet with the <code>data</code> parameter can't exceed 20,000 in a single call to this method.</td>  </tr>  <tr>  <td></td>  <td></td>  <td>The number of formatting groups passed to the <code>cellFormat</code> parameter can't exceed 100. A single formatting group consists of a set of formatting applied to a specified range of cells.</td>  </tr>
 
-      <tr> <td>PowerPoint</td> <td>Insert image</td> <td>Inserted images are floating. The position imageLeft and imageTop parameters are optional but if provided, both should be present. If a single value is provided, it will be ignored. Negative imageLeft and imageTop values are allowed and can position an image outside of a slide. If no optional parameter is given and slide has a placeholder, the image will replace the placeholder in the slide. Image aspect ratio will be locked unless both imageWidth and imageHeight parameters are provided. If only one of the imageWidth and imageHeight parameter is given, the other value will be automatically scaled to keep the original aspect ratio.</td> </tr> </table>
+      <tr>  <td>PowerPoint</td>  <td>Insert image</td>  <td>Inserted images are floating. The position imageLeft and imageTop parameters are optional but if provided, both should be present. If a single value is provided, it will be ignored. Negative imageLeft and imageTop values are allowed and can position an image outside of a slide. If no optional parameter is given and slide has a placeholder, the image will replace the placeholder in the slide. Image aspect ratio will be locked unless both imageWidth and imageHeight parameters are provided. If only one of the imageWidth and imageHeight parameter is given, the other value will be automatically scaled to keep the original aspect ratio.</td>  </tr> </table>
 
       **Applications**
 
       The possible values for the [Office.CoercionType](xref:office!Office.CoercionType:enum) parameter vary by the Office application.
 
-      <table> <tr> <th><code>CoercionType</code></th> <th>Supported applications</th> </tr> <tr> <td><code>Office.CoercionType.Html</code></td> <td><ul><li>Word</li></ul></td> </tr> <tr> <td><code>Office.CoercionType.Matrix</code> (array of arrays)</td> <td><ul><li>Excel</li><li>Word</li></ul></td> </tr> <tr> <td><code>Office.CoercionType.Ooxml</code> (Office Open XML)</td> <td><ul><li>Word</li></ul></td> </tr> <tr> <td><code>Office.CoercionType.SlideRange</code></td> <td><ul><li>PowerPoint on the web and on Windows</li></ul></td> </tr> <tr> <td><code>Office.CoercionType.Table</code> (TableData object)</td> <td><ul><li>Excel</li><li>Word</li></ul></td> </tr> <tr> <td><code>Office.CoercionType.Text</code> (string)</td> <td><ul><li>Excel</li><li>PowerPoint</li><li>Project</li><li>Word</li></ul></td> </tr> <tr> <td><code>Office.CoercionType.XmlSvg</code></td> <td><ul><li>Excel on Windows and on Mac</li><li>PowerPoint on the web, on Windows, and on Mac</li><li>Word on Windows and on Mac</li></ul></td> </tr> </table>
+      <table>  <tr>  <th><code>CoercionType</code></th>  <th>Supported applications</th>  </tr>  <tr>  <td><code>Office.CoercionType.Html</code></td>  <td><ul><li>Word</li></ul></td>  </tr>  <tr>  <td><code>Office.CoercionType.Matrix</code> (array of arrays)</td>  <td><ul><li>Excel</li><li>Word</li></ul></td>  </tr>  <tr>  <td><code>Office.CoercionType.Ooxml</code> (Office Open XML)</td>  <td><ul><li>Word</li></ul></td>  </tr>  <tr>  <td><code>Office.CoercionType.SlideRange</code></td>  <td><ul><li>PowerPoint on the web and on Windows</li></ul></td>  </tr>  <tr>  <td><code>Office.CoercionType.Table</code> (TableData object)</td>  <td><ul><li>Excel</li><li>Word</li></ul></td>  </tr>  <tr>  <td><code>Office.CoercionType.Text</code> (string)</td>  <td><ul><li>Excel</li><li>PowerPoint</li><li>Project</li><li>Word</li></ul></td>  </tr>  <tr>  <td><code>Office.CoercionType.XmlSvg</code></td>  <td><ul><li>Excel on Windows and on Mac</li><li>PowerPoint on the web, on Windows, and on Mac</li><li>Word on Windows and on Mac</li></ul></td>  </tr> </table>
 
       #### Examples
 
@@ -3141,7 +3141,7 @@ methods:
           description: Provides options for how to insert data to the selection.
           type: <xref uid="office!Office.SetSelectedDataOptions:interface" />
         - id: callback
-          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->. The AsyncResult.value property always returns `undefined` because there is no object or data to retrieve.
+          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->.  The AsyncResult.value property always returns `undefined` because there is no object or data to retrieve.
           type: '(result: <xref uid="office!Office.AsyncResult:interface" />&lt;void&gt;) =&gt; void'
       return:
         type: void
@@ -3174,19 +3174,19 @@ methods:
 
       The following application-specific actions apply when writing data to a selection.
 
-      <table> <tr> <th>Application</th> <th>Condition</th> <th>Behavior</th> </tr> <tr> <td>Word</td> <td>If there's no selection and the insertion point is at a valid location, the specified <code>data</code> is inserted at the insertion point</td> <td>If <code>data</code> is a string, the specified text is inserted.</td> </tr> <tr> <td></td> <td></td> <td>If <code>data</code> is an array of arrays ("matrix") or a TableData object, a new Word table is inserted.</td> </tr> <tr> <td></td> <td></td> <td>If <code>data</code> is HTML, the specified HTML is inserted. (**Important**: If any of the HTML you insert is invalid, Word won't raise an error. Word will insert as much of the HTML as it can and omits any invalid data).</td> </tr> <tr> <td></td> <td></td> <td>If <code>data</code> is Office Open XML, the specified XML is inserted.</td> </tr> <tr> <td></td> <td></td> <td>If <code>data</code> is a Base64-encoded image stream, the specified image is inserted.</td> </tr> <tr> <td></td> <td>If there's a selection</td> <td>It will be replaced with the specified <code>data</code> following the same rules as above.</td> </tr> <tr> <td></td> <td>Insert images</td> <td>Inserted images are placed inline. The imageLeft and imageTop parameters are ignored. The image aspect ratio is always locked. If only one of the imageWidth and imageHeight parameter is given, the other value will be automatically scaled to keep the original aspect ratio.</td> </tr>
+      <table>  <tr>  <th>Application</th>  <th>Condition</th>  <th>Behavior</th>  </tr>  <tr>  <td>Word</td>  <td>If there's no selection and the insertion point is at a valid location, the specified <code>data</code> is inserted at the insertion point</td>  <td>If <code>data</code> is a string, the specified text is inserted.</td>  </tr>  <tr>  <td></td>  <td></td>  <td>If <code>data</code> is an array of arrays ("matrix") or a TableData object, a new Word table is inserted.</td>  </tr>  <tr>  <td></td>  <td></td>  <td>If <code>data</code> is HTML, the specified HTML is inserted. (**Important**: If any of the HTML you insert is invalid, Word won't raise an error. Word will insert as much of the HTML as it can and omits any invalid data).</td>  </tr>  <tr>  <td></td>  <td></td>  <td>If <code>data</code> is Office Open XML, the specified XML is inserted.</td>  </tr>  <tr>  <td></td>  <td></td>  <td>If <code>data</code> is a Base64-encoded image stream, the specified image is inserted.</td>  </tr>  <tr>  <td></td>  <td>If there's a selection</td>  <td>It will be replaced with the specified <code>data</code> following the same rules as above.</td>  </tr>  <tr>  <td></td>  <td>Insert images</td>  <td>Inserted images are placed inline. The imageLeft and imageTop parameters are ignored. The image aspect ratio is always locked. If only one of the imageWidth and imageHeight parameter is given, the other value will be automatically scaled to keep the original aspect ratio.</td>  </tr>
 
-      <tr> <td>Excel</td> <td>If a single cell is selected</td> <td>If <code>data</code> is a string, the specified text is inserted as the value of the current cell.</td> </tr> <tr> <td></td> <td></td> <td>If <code>data</code> is an array of arrays ("matrix"), the specified set of rows and columns are inserted, if no other data in surrounding cells will be overwritten.</td> </tr> <tr> <td></td> <td></td> <td>If <code>data</code> is a TableData object, a new Excel table with the specified set of rows and headers is inserted, if no other data in surrounding cells will be overwritten.</td> </tr> <tr> <td></td> <td>If multiple cells are selected</td> <td>If the shape doesn't match the shape of <code>data</code>, an error is returned.</td> </tr> <tr> <td></td> <td></td> <td>If the shape of the selection exactly matches the shape of <code>data</code>, the values of the selected cells are updated based on the values in <code>data</code>.</td> </tr> <tr> <td></td> <td>Insert images</td> <td>Inserted images are floating. The position imageLeft and imageTop parameters are relative to currently selected cells. Negative imageLeft and imageTop values are allowed and possibly readjusted by Excel to position the image inside a worksheet. Image aspect ratio is locked unless both imageWidth and imageHeight parameters are provided. If only one of the imageWidth and imageHeight parameter is given, the other value will be automatically scaled to keep the original aspect ratio.</td> </tr> <tr> <td></td> <td>All other cases</td> <td>An error is returned.</td> </tr>
+      <tr>  <td>Excel</td>  <td>If a single cell is selected</td>  <td>If <code>data</code> is a string, the specified text is inserted as the value of the current cell.</td>  </tr>  <tr>  <td></td>  <td></td>  <td>If <code>data</code> is an array of arrays ("matrix"), the specified set of rows and columns are inserted, if no other data in surrounding cells will be overwritten.</td>  </tr>  <tr>  <td></td>  <td></td>  <td>If <code>data</code> is a TableData object, a new Excel table with the specified set of rows and headers is inserted, if no other data in surrounding cells will be overwritten.</td>  </tr>  <tr>  <td></td>  <td>If multiple cells are selected</td>  <td>If the shape doesn't match the shape of <code>data</code>, an error is returned.</td>  </tr>  <tr>  <td></td>  <td></td>  <td>If the shape of the selection exactly matches the shape of <code>data</code>, the values of the selected cells are updated based on the values in <code>data</code>.</td>  </tr>  <tr>  <td></td>  <td>Insert images</td>  <td>Inserted images are floating. The position imageLeft and imageTop parameters are relative to currently selected cells. Negative imageLeft and imageTop values are allowed and possibly readjusted by Excel to position the image inside a worksheet. Image aspect ratio is locked unless both imageWidth and imageHeight parameters are provided. If only one of the imageWidth and imageHeight parameter is given, the other value will be automatically scaled to keep the original aspect ratio.</td>  </tr>  <tr>  <td></td>  <td>All other cases</td>  <td>An error is returned.</td>  </tr>
 
-      <tr> <td>Excel on the web</td> <td>In addition to the behaviors described for Excel above, these limits apply when writing data in Excel on the web</td> <td>The total number of cells you can write to a worksheet with the <code>data</code> parameter can't exceed 20,000 in a single call to this method.</td> </tr> <tr> <td></td> <td></td> <td>The number of formatting groups passed to the <code>cellFormat</code> parameter can't exceed 100. A single formatting group consists of a set of formatting applied to a specified range of cells.</td> </tr>
+      <tr>  <td>Excel on the web</td>  <td>In addition to the behaviors described for Excel above, these limits apply when writing data in Excel on the web</td>  <td>The total number of cells you can write to a worksheet with the <code>data</code> parameter can't exceed 20,000 in a single call to this method.</td>  </tr>  <tr>  <td></td>  <td></td>  <td>The number of formatting groups passed to the <code>cellFormat</code> parameter can't exceed 100. A single formatting group consists of a set of formatting applied to a specified range of cells.</td>  </tr>
 
-      <tr> <td>PowerPoint</td> <td>Insert image</td> <td>Inserted images are floating. The position imageLeft and imageTop parameters are optional but if provided, both should be present. If a single value is provided, it will be ignored. Negative imageLeft and imageTop values are allowed and can position an image outside of a slide. If no optional parameter is given and slide has a placeholder, the image will replace the placeholder in the slide. Image aspect ratio will be locked unless both imageWidth and imageHeight parameters are provided. If only one of the imageWidth and imageHeight parameter is given, the other value will be automatically scaled to keep the original aspect ratio.</td> </tr> </table>
+      <tr>  <td>PowerPoint</td>  <td>Insert image</td>  <td>Inserted images are floating. The position imageLeft and imageTop parameters are optional but if provided, both should be present. If a single value is provided, it will be ignored. Negative imageLeft and imageTop values are allowed and can position an image outside of a slide. If no optional parameter is given and slide has a placeholder, the image will replace the placeholder in the slide. Image aspect ratio will be locked unless both imageWidth and imageHeight parameters are provided. If only one of the imageWidth and imageHeight parameter is given, the other value will be automatically scaled to keep the original aspect ratio.</td>  </tr> </table>
 
       **Applications**
 
       The possible values for the [Office.CoercionType](xref:office!Office.CoercionType:enum) parameter vary by the Office application.
 
-      <table> <tr> <th><code>CoercionType</code></th> <th>Supported applications</th> </tr> <tr> <td><code>Office.CoercionType.Html</code></td> <td><ul><li>Word</li></ul></td> </tr> <tr> <td><code>Office.CoercionType.Matrix</code> (array of arrays)</td> <td><ul><li>Excel</li><li>Word</li></ul></td> </tr> <tr> <td><code>Office.CoercionType.Ooxml</code> (Office Open XML)</td> <td><ul><li>Word</li></ul></td> </tr> <tr> <td><code>Office.CoercionType.SlideRange</code></td> <td><ul><li>PowerPoint on the web and on Windows</li></ul></td> </tr> <tr> <td><code>Office.CoercionType.Table</code> (TableData object)</td> <td><ul><li>Excel</li><li>Word</li></ul></td> </tr> <tr> <td><code>Office.CoercionType.Text</code> (string)</td> <td><ul><li>Excel</li><li>PowerPoint</li><li>Project</li><li>Word</li></ul></td> </tr> <tr> <td><code>Office.CoercionType.XmlSvg</code></td> <td><ul><li>Excel on Windows and on Mac</li><li>PowerPoint on the web, on Windows, and on Mac</li><li>Word on Windows and on Mac</li></ul></td> </tr> </table>
+      <table>  <tr>  <th><code>CoercionType</code></th>  <th>Supported applications</th>  </tr>  <tr>  <td><code>Office.CoercionType.Html</code></td>  <td><ul><li>Word</li></ul></td>  </tr>  <tr>  <td><code>Office.CoercionType.Matrix</code> (array of arrays)</td>  <td><ul><li>Excel</li><li>Word</li></ul></td>  </tr>  <tr>  <td><code>Office.CoercionType.Ooxml</code> (Office Open XML)</td>  <td><ul><li>Word</li></ul></td>  </tr>  <tr>  <td><code>Office.CoercionType.SlideRange</code></td>  <td><ul><li>PowerPoint on the web and on Windows</li></ul></td>  </tr>  <tr>  <td><code>Office.CoercionType.Table</code> (TableData object)</td>  <td><ul><li>Excel</li><li>Word</li></ul></td>  </tr>  <tr>  <td><code>Office.CoercionType.Text</code> (string)</td>  <td><ul><li>Excel</li><li>PowerPoint</li><li>Project</li><li>Word</li></ul></td>  </tr>  <tr>  <td><code>Office.CoercionType.XmlSvg</code></td>  <td><ul><li>Excel on Windows and on Mac</li><li>PowerPoint on the web, on Windows, and on Mac</li><li>Word on Windows and on Mac</li></ul></td>  </tr> </table>
 
     isPreview: false
     isDeprecated: false
@@ -3208,7 +3208,7 @@ methods:
             - A TableData object: A table with headers will be inserted. In Excel, if you specify formulas in the TableData object you pass for the data parameter, you might not get the results you expect due to the "calculated columns" feature of Excel, which automatically duplicates formulas within a column. To work around this when you want to write `data` that contains formulas to a selected table, try specifying the data as an array of arrays (instead of a TableData object), and specify the coercionType as Microsoft.Office.Matrix or "matrix". However, this technique will block the "calculated columns" feature only when one of the following conditions is met: (1) you are writing to all the cells of the column, or (2) there are already at least two different formulas in the column.
           type: string | <xref uid="office!Office.TableData:class" /> | any[][]
         - id: callback
-          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->. The AsyncResult.value property always returns `undefined` because there is no object or data to retrieve.
+          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->.  The AsyncResult.value property always returns `undefined` because there is no object or data to retrieve.
           type: '(result: <xref uid="office!Office.AsyncResult:interface" />&lt;void&gt;) =&gt; void'
       return:
         type: void

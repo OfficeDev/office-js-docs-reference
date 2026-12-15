@@ -144,7 +144,7 @@ methods:
     uid: excel!Excel.TableColumnCollection#addAsJson:member(1)
     package: excel!
     fullName: addAsJson(index, values, name)
-    summary: Adds a new column to the table. Unlike `add()`<!-- -->, `addAsJson()` takes any type of cell value, such as image or entity data types.
+    summary: Adds a new column to the table.  Unlike `add()`<!-- -->, `addAsJson()` takes any type of cell value, such as image or entity data types.
     remarks: '[API set: ExcelApi 1.16](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -249,7 +249,7 @@ methods:
     uid: excel!Excel.TableColumnCollection#getItemOrNullObject:member(1)
     package: excel!
     fullName: getItemOrNullObject(key)
-    summary: Gets a column object by name or ID. If the column doesn't exist, then this method returns an object with its `isNullObject` property set to `true`<!-- -->. For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
+    summary: Gets a column object by name or ID.  If the column doesn't exist, then this method returns an object with its `isNullObject` property set to `true`<!-- -->.  For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
     remarks: |-
       [API set: ExcelApi 1.4](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)
 

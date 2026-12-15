@@ -536,10 +536,10 @@ methods:
           description: The name of the attachment that is shown while the attachment is uploading. The maximum length is 255 characters.
           type: string
         - id: options
-          description: 'An object literal that contains one or more of the following properties:- `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function. `isInline`<!-- -->: If true, indicates that the attachment will be shown inline as an image in the message body and won''t be displayed in the attachment list.'
+          description: 'An object literal that contains one or more of the following properties:-  `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.  `isInline`<!-- -->: If true, indicates that the attachment will be shown inline as an image in the message body and won''t be displayed in the attachment list.'
           type: '<xref uid="office!Office.AsyncContextOptions:interface" /> & { isInline: boolean }'
         - id: callback
-          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter of type `Office.AsyncResult`<!-- -->. On success, the attachment identifier is provided in the `asyncResult.value` property. The identifier varies depending on the Outlook client. In Outlook on the web and the new Outlook on Windows, the Exchange Web Services (EWS) ID is returned. If `isInline` is set to `true`<!-- -->, a temporary attachment ID prefixed with `addinId` is initially returned while the attachment is uploaded to the server. Once the upload completes, the attachment is then assigned an EWS ID. For details, see the notes in the Remarks section. In Outlook on Windows (classic) and on Mac, the index of the attachment is returned for inline and non-inline attachments. If uploading the attachment fails, a description of the error is provided in `asyncResult.error`<!-- -->.
+          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter of  type `Office.AsyncResult`<!-- -->. On success, the attachment identifier is provided in the `asyncResult.value` property. The identifier varies depending on the Outlook client.  In Outlook on the web and the new Outlook on Windows, the Exchange Web Services (EWS) ID is returned. If `isInline` is set to `true`<!-- -->, a temporary attachment ID prefixed with  `addinId` is initially returned while the attachment is uploaded to the server. Once the upload completes, the attachment is then assigned an EWS ID. For details, see the notes in the Remarks section.  In Outlook on Windows (classic) and on Mac, the index of the attachment is returned for inline and non-inline attachments. If uploading the attachment fails, a description of the error is provided in `asyncResult.error`<!-- -->.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;string&gt;) =&gt; void'
       return:
         type: void
@@ -593,7 +593,7 @@ methods:
           description: The name of the attachment that is shown while the attachment is uploading. The maximum length is 255 characters.
           type: string
         - id: callback
-          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter of type `Office.AsyncResult`<!-- -->. On success, the attachment identifier is provided in the `asyncResult.value` property. The identifier varies depending on the Outlook client. In Outlook on the web and the new Outlook on Windows, the Exchange Web Services (EWS) ID is returned. If `isInline` is set to `true`<!-- -->, a temporary attachment ID prefixed with `addinId` is initially returned while the attachment is uploaded to the server. Once the upload completes, the attachment is then assigned an EWS ID. For details, see the notes in the Remarks section. In Outlook on Windows (classic) and on Mac, the index of the attachment is returned for inline and non-inline attachments. If uploading the attachment fails, a description of the error is provided in `asyncResult.error`<!-- -->.
+          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter of  type `Office.AsyncResult`<!-- -->. On success, the attachment identifier is provided in the `asyncResult.value` property. The identifier varies depending on the Outlook client.  In Outlook on the web and the new Outlook on Windows, the Exchange Web Services (EWS) ID is returned. If `isInline` is set to `true`<!-- -->, a temporary attachment ID prefixed with  `addinId` is initially returned while the attachment is uploaded to the server. Once the upload completes, the attachment is then assigned an EWS ID. For details, see the notes in the Remarks section.  In Outlook on Windows (classic) and on Mac, the index of the attachment is returned for inline and non-inline attachments. If uploading the attachment fails, a description of the error is provided in `asyncResult.error`<!-- -->.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;string&gt;) =&gt; void'
       return:
         type: void
@@ -658,10 +658,10 @@ methods:
           description: The name of the attachment that is shown while the attachment is uploading. The maximum length is 255 characters.
           type: string
         - id: options
-          description: 'An object literal that contains one or more of the following properties:- `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.'
+          description: 'An object literal that contains one or more of the following properties:-  `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.'
           type: <xref uid="office!Office.AsyncContextOptions:interface" />
         - id: callback
-          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter of type `Office.AsyncResult`<!-- -->. On success, the attachment identifier will be provided in the `asyncResult.value` property. If adding the attachment fails, the `asyncResult` object will contain an `Error` object that provides a description of the error.
+          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter of  type `Office.AsyncResult`<!-- -->. On success, the attachment identifier will be provided in the `asyncResult.value` property.  If adding the attachment fails, the `asyncResult` object will contain an `Error` object that provides a description of  the error.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;string&gt;) =&gt; void'
       return:
         type: void
@@ -701,7 +701,7 @@ methods:
           description: The name of the attachment that is shown while the attachment is uploading. The maximum length is 255 characters.
           type: string
         - id: callback
-          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter of type `Office.AsyncResult`<!-- -->. On success, the attachment identifier will be provided in the `asyncResult.value` property. If adding the attachment fails, the `asyncResult` object will contain an `Error` object that provides a description of the error.
+          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter of  type `Office.AsyncResult`<!-- -->. On success, the attachment identifier will be provided in the `asyncResult.value` property.  If adding the attachment fails, the `asyncResult` object will contain an `Error` object that provides a description of  the error.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;string&gt;) =&gt; void'
       return:
         type: void
@@ -785,13 +785,13 @@ methods:
       content: 'getSelectedDataAsync(coercionType: Office.CoercionType | string, options: Office.AsyncContextOptions, callback: (asyncResult: Office.AsyncResult<any>) => void): void;'
       parameters:
         - id: coercionType
-          description: Requests a format for the data. If `Text`<!-- -->, the method returns the plain text as a string, removing any HTML tags present. If `Html`<!-- -->, the method returns the selected text, whether it is plaintext or HTML.
+          description: Requests a format for the data. If `Text`<!-- -->, the method returns the plain text as a string, removing any HTML tags present.  If `Html`<!-- -->, the method returns the selected text, whether it is plaintext or HTML.
           type: <xref uid="office!Office.CoercionType:enum" /> | string
         - id: options
-          description: 'An object literal that contains one or more of the following properties:- `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.'
+          description: 'An object literal that contains one or more of the following properties:-  `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.'
           type: <xref uid="office!Office.AsyncContextOptions:interface" />
         - id: callback
-          description: When the method completes, the function passed in the `callback` parameter is called with a single parameter of type `Office.AsyncResult`<!-- -->.
+          description: When the method completes, the function passed in the `callback` parameter is called with a single parameter of  type `Office.AsyncResult`<!-- -->.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;any&gt;) =&gt; void'
       return:
         type: void
@@ -835,10 +835,10 @@ methods:
       content: 'getSelectedDataAsync(coercionType: Office.CoercionType | string, callback: (asyncResult: Office.AsyncResult<any>) => void): void;'
       parameters:
         - id: coercionType
-          description: Requests a format for the data. If `Text`<!-- -->, the method returns the plain text as a string, removing any HTML tags present. If `Html`<!-- -->, the method returns the selected text, whether it is plaintext or HTML.
+          description: Requests a format for the data. If `Text`<!-- -->, the method returns the plain text as a string, removing any HTML tags present.  If `Html`<!-- -->, the method returns the selected text, whether it is plaintext or HTML.
           type: <xref uid="office!Office.CoercionType:enum" /> | string
         - id: callback
-          description: When the method completes, the function passed in the `callback` parameter is called with a single parameter of type `Office.AsyncResult`<!-- -->.
+          description: When the method completes, the function passed in the `callback` parameter is called with a single parameter of  type `Office.AsyncResult`<!-- -->.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;any&gt;) =&gt; void'
       return:
         type: void
@@ -884,10 +884,10 @@ methods:
       content: 'loadCustomPropertiesAsync(callback: (asyncResult: Office.AsyncResult<CustomProperties>) => void, userContext?: any): void;'
       parameters:
         - id: callback
-          description: When the method completes, the function passed in the `callback` parameter is called with a single parameter of type `Office.AsyncResult`<!-- -->.
+          description: When the method completes, the function passed in the `callback` parameter is called with a single parameter of  type `Office.AsyncResult`<!-- -->.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;<xref uid="outlook!Office.CustomProperties:interface" />&gt;) =&gt; void'
         - id: userContext
-          description: Optional. Developers can provide any object they wish to access in the callback function. This object can be accessed by the `asyncResult.asyncContext` property in the callback function.
+          description: Optional. Developers can provide any object they wish to access in the callback function.  This object can be accessed by the `asyncResult.asyncContext` property in the callback function.
           type: any
       return:
         type: void
@@ -936,13 +936,13 @@ methods:
       content: 'removeAttachmentAsync(attachmentId: string, options: Office.AsyncContextOptions, callback?: (asyncResult: Office.AsyncResult<void>) => void): void;'
       parameters:
         - id: attachmentId
-          description: The identifier of the attachment to remove. The maximum string length of the `attachmentId` is 200 characters in Outlook on the web and on Windows (new and classic).
+          description: The identifier of the attachment to remove. The maximum string length of the `attachmentId`  is 200 characters in Outlook on the web and on Windows (new and classic).
           type: string
         - id: options
-          description: 'An object literal that contains one or more of the following properties:- `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.'
+          description: 'An object literal that contains one or more of the following properties:-  `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.'
           type: <xref uid="office!Office.AsyncContextOptions:interface" />
         - id: callback
-          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter of type `Office.AsyncResult`<!-- -->. If removing the attachment fails, the `asyncResult.error` property will contain an error code with the reason for the failure.
+          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter of  type `Office.AsyncResult`<!-- -->. If removing the attachment fails, the `asyncResult.error` property will contain an error code  with the reason for the failure.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;void&gt;) =&gt; void'
       return:
         type: void
@@ -974,10 +974,10 @@ methods:
       content: 'removeAttachmentAsync(attachmentId: string, callback?: (asyncResult: Office.AsyncResult<void>) => void): void;'
       parameters:
         - id: attachmentId
-          description: The identifier of the attachment to remove. The maximum string length of the `attachmentId` is 200 characters in Outlook on the web and on Windows (new and classic).
+          description: The identifier of the attachment to remove. The maximum string length of the `attachmentId`  is 200 characters in Outlook on the web and on Windows (new and classic).
           type: string
         - id: callback
-          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter of type `Office.AsyncResult`<!-- -->. If removing the attachment fails, the `asyncResult.error` property will contain an error code with the reason for the failure.
+          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter of  type `Office.AsyncResult`<!-- -->. If removing the attachment fails, the `asyncResult.error` property will contain an error code  with the reason for the failure.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;void&gt;) =&gt; void'
       return:
         type: void
@@ -1016,10 +1016,10 @@ methods:
       content: 'saveAsync(options: Office.AsyncContextOptions, callback: (asyncResult: Office.AsyncResult<string>) => void): void;'
       parameters:
         - id: options
-          description: 'An object literal that contains one or more of the following properties:- `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.'
+          description: 'An object literal that contains one or more of the following properties:-  `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.'
           type: <xref uid="office!Office.AsyncContextOptions:interface" />
         - id: callback
-          description: When the method completes, the function passed in the `callback` parameter is called with a single parameter, `asyncResult`<!-- -->, which is an `Office.AsyncResult` object. The EWS message ID is returned in the `asyncResult.value` property.
+          description: When the method completes, the function passed in the `callback` parameter is called with a single parameter, `asyncResult`<!-- -->,  which is an `Office.AsyncResult` object. The EWS message ID is returned in the `asyncResult.value` property.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;string&gt;) =&gt; void'
       return:
         type: void
@@ -1077,7 +1077,7 @@ methods:
       content: 'saveAsync(callback: (asyncResult: Office.AsyncResult<string>) => void): void;'
       parameters:
         - id: callback
-          description: When the method completes, the function passed in the `callback` parameter is called with a single parameter, `asyncResult`<!-- -->, which is an `Office.AsyncResult` object. The EWS message ID is returned in the `asyncResult.value` property.
+          description: When the method completes, the function passed in the `callback` parameter is called with a single parameter, `asyncResult`<!-- -->,  which is an `Office.AsyncResult` object. The EWS message ID is returned in the `asyncResult.value` property.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;string&gt;) =&gt; void'
       return:
         type: void
@@ -1121,13 +1121,13 @@ methods:
       content: 'setSelectedDataAsync(data: string, options: Office.AsyncContextOptions & CoercionTypeOptions, callback?: (asyncResult: Office.AsyncResult<void>) => void): void;'
       parameters:
         - id: data
-          description: The data to be inserted. Data is not to exceed 1,000,000 characters. If more than 1,000,000 characters are passed in, an `ArgumentOutOfRange` exception is thrown.
+          description: The data to be inserted. Data is not to exceed 1,000,000 characters.  If more than 1,000,000 characters are passed in, an `ArgumentOutOfRange` exception is thrown.
           type: string
         - id: options
-          description: 'An object literal that contains one or more of the following properties:- `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function. `coercionType`<!-- -->: If text, the current style is applied in Outlook on the web, on Windows ([new](https://support.microsoft.com/office/656bb8d9-5a60-49b2-a98b-ba7822bc7627) and classic), and on Mac. If the field is an HTML editor, only the text data is inserted, even if the data is HTML. If the data is HTML and the field supports HTML (the subject doesn''t), the current style is applied in Outlook on the web and new Outlook on Windows. The default style is applied in Outlook on Windows (classic) and on Mac. If the field is a text field, an `InvalidDataFormat` error is returned. If `coercionType` is not set, the result depends on the field: if the field is HTML then HTML is used; if the field is text, then plain text is used.'
+          description: 'An object literal that contains one or more of the following properties:-  `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.  `coercionType`<!-- -->: If text, the current style is applied in Outlook on the web, on Windows  ([new](https://support.microsoft.com/office/656bb8d9-5a60-49b2-a98b-ba7822bc7627) and classic), and on Mac.  If the field is an HTML editor, only the text data is inserted, even if the data is HTML.  If the data is HTML and the field supports HTML (the subject doesn''t), the current style is applied in  Outlook on the web and new Outlook on Windows. The default style is applied in Outlook on Windows (classic) and on Mac.  If the field is a text field, an `InvalidDataFormat` error is returned.  If `coercionType` is not set, the result depends on the field:  if the field is HTML then HTML is used; if the field is text, then plain text is used.'
           type: <xref uid="office!Office.AsyncContextOptions:interface" /> & <xref uid="outlook!Office.CoercionTypeOptions:interface" />
         - id: callback
-          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter of type `Office.AsyncResult`<!-- -->.
+          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter of  type `Office.AsyncResult`<!-- -->.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;void&gt;) =&gt; void'
       return:
         type: void
@@ -1157,10 +1157,10 @@ methods:
       content: 'setSelectedDataAsync(data: string, callback?: (asyncResult: Office.AsyncResult<void>) => void): void;'
       parameters:
         - id: data
-          description: The data to be inserted. Data is not to exceed 1,000,000 characters. If more than 1,000,000 characters are passed in, an `ArgumentOutOfRange` exception is thrown.
+          description: The data to be inserted. Data is not to exceed 1,000,000 characters.  If more than 1,000,000 characters are passed in, an `ArgumentOutOfRange` exception is thrown.
           type: string
         - id: callback
-          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter of type `Office.AsyncResult`<!-- -->.
+          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter of  type `Office.AsyncResult`<!-- -->.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;void&gt;) =&gt; void'
       return:
         type: void

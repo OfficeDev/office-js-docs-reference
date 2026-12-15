@@ -1477,7 +1477,7 @@ methods:
     uid: word!Word.Range#highlight:member(1)
     package: word!
     fullName: highlight()
-    summary: Highlights the range temporarily without changing document content. To highlight the text permanently, set the range's `font.highlightColor`<!-- -->.
+    summary: Highlights the range temporarily without changing document content.  To highlight the text permanently, set the range's `font.highlightColor`<!-- -->.
     remarks: |-
       [API set: WordApi 1.8](/javascript/api/requirement-sets/word/word-api-requirement-sets)
 

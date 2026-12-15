@@ -139,7 +139,7 @@ methods:
     uid: powerpoint!PowerPoint.Hyperlink#getLinkedShapeOrNullObject:member(1)
     package: powerpoint!
     fullName: getLinkedShapeOrNullObject()
-    summary: Returns the [PowerPoint.Shape](xref:powerpoint!PowerPoint.Shape:class) object that the hyperlink is applied to. If the hyperlink is not of type `shape`<!-- -->, or it is within a domain that does not currently support a [PowerPoint.Shape](xref:powerpoint!PowerPoint.Shape:class)<!-- -->, then this method returns an object with its `isNullObject` property set to `true`<!-- -->. For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
+    summary: Returns the [PowerPoint.Shape](xref:powerpoint!PowerPoint.Shape:class) object that the hyperlink is applied to.  If the hyperlink is not of type `shape`<!-- -->, or it is within a domain that does not currently support a [PowerPoint.Shape](xref:powerpoint!PowerPoint.Shape:class)<!-- -->, then this method returns an object with its `isNullObject` property set to `true`<!-- -->.  For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
     remarks: '[API set: PowerPointApi 1.10](/javascript/api/requirement-sets/powerpoint/powerpoint-api-requirement-sets)'
 
     isPreview: false
@@ -153,7 +153,7 @@ methods:
     uid: powerpoint!PowerPoint.Hyperlink#getLinkedTextRangeOrNullObject:member(1)
     package: powerpoint!
     fullName: getLinkedTextRangeOrNullObject()
-    summary: Returns the [PowerPoint.TextRange](xref:powerpoint!PowerPoint.TextRange:class) object that the hyperlink is applied to. If the hyperlink is not of type `textRange`<!-- -->, or it is within a domain that does not currently support a [PowerPoint.TextRange](xref:powerpoint!PowerPoint.TextRange:class)<!-- -->, then this method returns an object with its `isNullObject` property set to `true`<!-- -->. For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
+    summary: Returns the [PowerPoint.TextRange](xref:powerpoint!PowerPoint.TextRange:class) object that the hyperlink is applied to.  If the hyperlink is not of type `textRange`<!-- -->, or it is within a domain that does not currently support a [PowerPoint.TextRange](xref:powerpoint!PowerPoint.TextRange:class)<!-- -->, then this method returns an object with its `isNullObject` property set to `true`<!-- -->.  For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
     remarks: '[API set: PowerPointApi 1.10](/javascript/api/requirement-sets/powerpoint/powerpoint-api-requirement-sets)'
 
     isPreview: false

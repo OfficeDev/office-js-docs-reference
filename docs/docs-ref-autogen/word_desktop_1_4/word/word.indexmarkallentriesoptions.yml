@@ -71,7 +71,7 @@ properties:
     uid: word!Word.IndexMarkAllEntriesOptions#entry:member
     package: word!
     fullName: entry
-    summary: If provided, specifies the text you want to appear in the index, in the form `MainEntry[:Subentry]`<!-- -->. The default value is "". Either this property or `entryAutoText` must be provided.
+    summary: If provided, specifies the text you want to appear in the index, in the form `MainEntry[:Subentry]`<!-- -->. The default value is "".  Either this property or `entryAutoText` must be provided.
     remarks: '[API set: WordApiDesktop 1.4](/javascript/api/requirement-sets/word/word-api-requirement-sets)'
 
     isPreview: false
@@ -84,7 +84,7 @@ properties:
     uid: word!Word.IndexMarkAllEntriesOptions#entryAutoText:member
     package: word!
     fullName: entryAutoText
-    summary: If provided, specifies the `AutoText` entry that contains the text you want to appear in the index (if this property is specified, `entry` is ignored). The default value is "". Either this property or `entry` must be provided.
+    summary: If provided, specifies the `AutoText` entry that contains the text you want to appear in the index (if this property is specified, `entry` is ignored). The default value is "".  Either this property or `entry` must be provided.
     remarks: '[API set: WordApiDesktop 1.4](/javascript/api/requirement-sets/word/word-api-requirement-sets)'
 
     isPreview: false

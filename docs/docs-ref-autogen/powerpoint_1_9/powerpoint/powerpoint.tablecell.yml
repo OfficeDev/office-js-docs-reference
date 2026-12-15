@@ -60,7 +60,7 @@ properties:
     uid: powerpoint!PowerPoint.TableCell#columnCount:member
     package: powerpoint!
     fullName: columnCount
-    summary: Gets the number of table columns this cell spans across. Will be greater than or equal to 1.
+    summary: Gets the number of table columns this cell spans across.  Will be greater than or equal to 1.
     remarks: '[API set: PowerPointApi 1.8](/javascript/api/requirement-sets/powerpoint/powerpoint-api-requirement-sets)'
 
     isPreview: false
@@ -164,7 +164,7 @@ properties:
     uid: powerpoint!PowerPoint.TableCell#rowCount:member
     package: powerpoint!
     fullName: rowCount
-    summary: Gets the number of table rows this cell spans across. Will be greater than or equal to 1.
+    summary: Gets the number of table rows this cell spans across.  Will be greater than or equal to 1.
     remarks: '[API set: PowerPointApi 1.8](/javascript/api/requirement-sets/powerpoint/powerpoint-api-requirement-sets)'
 
     isPreview: false
@@ -231,7 +231,7 @@ properties:
     uid: powerpoint!PowerPoint.TableCell#textRuns:member
     package: powerpoint!
     fullName: textRuns
-    summary: Specifies the contents of the table cell as an array of [PowerPoint.TextRun](xref:powerpoint!PowerPoint.TextRun:interface) objects. Each `TextRun` object represents a sequence of one or more characters that share the same font attributes.
+    summary: Specifies the contents of the table cell as an array of [PowerPoint.TextRun](xref:powerpoint!PowerPoint.TextRun:interface) objects.  Each `TextRun` object represents a sequence of one or more characters that share the same font attributes.
     remarks: '[API set: PowerPointApi 1.9](/javascript/api/requirement-sets/powerpoint/powerpoint-api-requirement-sets)'
 
     isPreview: false
@@ -320,7 +320,7 @@ methods:
     uid: powerpoint!PowerPoint.TableCell#resize:member(1)
     package: powerpoint!
     fullName: resize(rowCount, columnCount)
-    summary: Resizes the table cell to span across a specified number of rows and columns. If rowCount or columnCount are greater than 1, the cell will become a merged area. If the cell is already a merged area and rowCount and columnCount are set to 1, the cell will no longer be a merged area.
+    summary: Resizes the table cell to span across a specified number of rows and columns.  If rowCount or columnCount are greater than 1, the cell will become a merged area. If the cell  is already a merged area and rowCount and columnCount are set to 1, the cell will no longer be  a merged area.
     remarks: '[API set: PowerPointApi 1.9](/javascript/api/requirement-sets/powerpoint/powerpoint-api-requirement-sets)'
 
     isPreview: false

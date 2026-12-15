@@ -80,10 +80,10 @@ methods:
           description: The names of the internet headers to be returned.
           type: string[]
         - id: options
-          description: 'An object literal that contains one or more of the following properties:- `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.'
+          description: 'An object literal that contains one or more of the following properties:-  `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.'
           type: <xref uid="office!Office.AsyncContextOptions:interface" />
         - id: callback
-          description: When the method completes, the function passed in the `callback` parameter is called with a single parameter, `asyncResult`<!-- -->, of type `Office.AsyncResult`<!-- -->. The string key-value pairs of internet headers are returned in the `asyncResult.value` property. Any errors encountered are provided in the `asyncResult.error` property.
+          description: When the method completes, the function passed in the `callback` parameter is called with a single parameter,  `asyncResult`<!-- -->, of type `Office.AsyncResult`<!-- -->. The string key-value pairs of internet headers are returned in the  `asyncResult.value` property. Any errors encountered are provided in the `asyncResult.error` property.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;Record&lt;string, string&gt;&gt;) =&gt; void'
       return:
         type: void
@@ -114,7 +114,7 @@ methods:
           description: The names of the internet headers to be returned.
           type: string[]
         - id: callback
-          description: When the method completes, the function passed in the `callback` parameter is called with a single parameter, `asyncResult`<!-- -->, of type `Office.AsyncResult`<!-- -->. The string key-value pairs of internet headers are returned in the `asyncResult.value` property. Any errors encountered are provided in the `asyncResult.error` property.
+          description: When the method completes, the function passed in the `callback` parameter is called with a single parameter,  `asyncResult`<!-- -->, of type `Office.AsyncResult`<!-- -->. The string key-value pairs of internet headers are returned in the  `asyncResult.value` property. Any errors encountered are provided in the `asyncResult.error` property.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;Record&lt;string, string&gt;&gt;) =&gt; void'
       return:
         type: void
@@ -166,10 +166,10 @@ methods:
           description: The names of the internet headers to be removed.
           type: string[]
         - id: options
-          description: 'An object literal that contains one or more of the following properties:- `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.'
+          description: 'An object literal that contains one or more of the following properties:-  `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.'
           type: <xref uid="office!Office.AsyncContextOptions:interface" />
         - id: callback
-          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter, `asyncResult`<!-- -->, of type `Office.AsyncResult`<!-- -->. Any errors encountered are provided in the `asyncResult.error` property.
+          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter,  `asyncResult`<!-- -->, of type `Office.AsyncResult`<!-- -->. Any errors encountered are provided in the `asyncResult.error` property.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;void&gt;) =&gt; void'
       return:
         type: void
@@ -204,7 +204,7 @@ methods:
           description: The names of the internet headers to be removed.
           type: string[]
         - id: callback
-          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter, `asyncResult`<!-- -->, of type `Office.AsyncResult`<!-- -->. Any errors encountered are provided in the `asyncResult.error` property.
+          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter,  `asyncResult`<!-- -->, of type `Office.AsyncResult`<!-- -->. Any errors encountered are provided in the `asyncResult.error` property.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;void&gt;) =&gt; void'
       return:
         type: void
@@ -258,13 +258,13 @@ methods:
       content: 'setAsync(headers: Record<string, string>, options: Office.AsyncContextOptions, callback?: (asyncResult: Office.AsyncResult<void>) => void): void;'
       parameters:
         - id: headers
-          description: The names and corresponding values of the headers to be set. This should be a record object with its keys being internet header names and values being the corresponding header value strings.
+          description: The names and corresponding values of the headers to be set. This should be a record object with its keys being internet header names  and values being the corresponding header value strings.
           type: Record&lt;string, string&gt;
         - id: options
-          description: 'An object literal that contains one or more of the following properties:- `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.'
+          description: 'An object literal that contains one or more of the following properties:-  `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.'
           type: <xref uid="office!Office.AsyncContextOptions:interface" />
         - id: callback
-          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter, `asyncResult`<!-- -->, of type `Office.AsyncResult`<!-- -->. Any errors encountered are provided in the `asyncResult.error` property.
+          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter,  `asyncResult`<!-- -->, of type `Office.AsyncResult`<!-- -->. Any errors encountered are provided in the `asyncResult.error` property.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;void&gt;) =&gt; void'
       return:
         type: void
@@ -300,10 +300,10 @@ methods:
       content: 'setAsync(headers: Record<string, string>, callback?: (asyncResult: Office.AsyncResult<void>) => void): void;'
       parameters:
         - id: headers
-          description: The names and corresponding values of the headers to be set. This should be a record object with its keys being internet header names and values being the corresponding header value strings.
+          description: The names and corresponding values of the headers to be set. This should be a record object with its keys being internet header names  and values being the corresponding header value strings.
           type: Record&lt;string, string&gt;
         - id: callback
-          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter, `asyncResult`<!-- -->, of type `Office.AsyncResult`<!-- -->. Any errors encountered are provided in the `asyncResult.error` property.
+          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter,  `asyncResult`<!-- -->, of type `Office.AsyncResult`<!-- -->. Any errors encountered are provided in the `asyncResult.error` property.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;void&gt;) =&gt; void'
       return:
         type: void

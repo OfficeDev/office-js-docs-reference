@@ -21,7 +21,7 @@ fields:
     uid: excel!Excel.ShowAsCalculation.index:member
     package: excel!
     summary: |-
-      Calculates the values as follows: ((value in cell) x (Grand Total of Grand Totals)) / ((Grand Row Total) x (Grand Column Total))
+      Calculates the values as follows:  ((value in cell) x (Grand Total of Grand Totals)) / ((Grand Row Total) x (Grand Column Total))
 
       * \[Api set: ExcelApi 1.8\]
     value: '"Index"'

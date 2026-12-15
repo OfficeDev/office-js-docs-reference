@@ -76,7 +76,7 @@ fields:
     uid: excel!Excel.LinkedEntityDataDomainRefreshMode.manual:member
     package: excel!
     summary: |-
-      Manual refresh by the user. Refresh is not triggered automatically.
+      Manual refresh by the user.  Refresh is not triggered automatically.
 
       * [API set: ExcelApi 1.19](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)
     value: '"Manual"'
@@ -84,7 +84,7 @@ fields:
     uid: excel!Excel.LinkedEntityDataDomainRefreshMode.onLoad:member
     package: excel!
     summary: |-
-      Refresh on workbook load, applicable to linked entity data domains defined by service data providers, such as Bing or Power BI. Refresh on add-in load, applicable to linked entity data domains defined by Office Add-ins.
+      Refresh on workbook load, applicable to linked entity data domains defined by service data providers, such as Bing or Power BI.  Refresh on add-in load, applicable to linked entity data domains defined by Office Add-ins.
 
       * [API set: ExcelApi 1.19](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)
     value: '"OnLoad"'
@@ -92,7 +92,7 @@ fields:
     uid: excel!Excel.LinkedEntityDataDomainRefreshMode.periodic:member
     package: excel!
     summary: |-
-      Refresh automatically based on the frequency, in seconds, specified by `periodicRefreshInterval`<!-- -->. For linked entity data domains defined by service data providers, such as Bing or Power BI, this value also initiates a refresh each time the workbook is opened. For linked entity data domains defined by Office Add-ins, this value also initiates a refresh each time the add-in loads.
+      Refresh automatically based on the frequency, in seconds, specified by `periodicRefreshInterval`<!-- -->.  For linked entity data domains defined by service data providers, such as Bing or Power BI, this value also initiates a refresh each time the workbook is opened.  For linked entity data domains defined by Office Add-ins, this value also initiates a refresh each time the add-in loads.
 
       * [API set: ExcelApi 1.19](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)
     value: '"Periodic"'

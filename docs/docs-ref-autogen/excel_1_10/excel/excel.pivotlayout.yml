@@ -58,7 +58,7 @@ properties:
     uid: excel!Excel.PivotLayout#layoutType:member
     package: excel!
     fullName: layoutType
-    summary: This property indicates the PivotLayoutType of all fields on the PivotTable. If fields have different states, this will be null.
+    summary: This property indicates the PivotLayoutType of all fields on the PivotTable.  If fields have different states, this will be null.
     remarks: |-
       [API set: ExcelApi 1.8](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)
 
@@ -210,7 +210,7 @@ properties:
     uid: excel!Excel.PivotLayout#subtotalLocation:member
     package: excel!
     fullName: subtotalLocation
-    summary: This property indicates the `SubtotalLocationType` of all fields on the PivotTable. If fields have different states, this will be `null`<!-- -->.
+    summary: This property indicates the `SubtotalLocationType` of all fields on the PivotTable.  If fields have different states, this will be `null`<!-- -->.
     remarks: '[API set: ExcelApi 1.8](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false

@@ -45,7 +45,7 @@ properties:
     uid: excel!Excel.SearchCriteria#completeMatch:member
     package: excel!
     fullName: completeMatch
-    summary: Specifies if the match needs to be complete or partial. A complete match matches the entire contents of the cell. A partial match matches a substring within the content of the cell (e.g., `cat` partially matches `caterpillar` and `scatter`<!-- -->). Default is `false` (partial).
+    summary: Specifies if the match needs to be complete or partial.  A complete match matches the entire contents of the cell. A partial match matches a substring within the content of the cell (e.g., `cat` partially matches `caterpillar` and `scatter`<!-- -->).  Default is `false` (partial).
     remarks: '[API set: ExcelApi 1.9](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false

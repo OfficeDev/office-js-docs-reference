@@ -746,7 +746,7 @@ methods:
       content: 'importStylesFromJson(stylesJson: string): OfficeExtension.ClientResult<string[]>;'
       parameters:
         - id: stylesJson
-          description: A JSON-formatted string representing the styles. The default value is `ignore`<!-- -->.
+          description: A JSON-formatted string representing the styles.  The default value is `ignore`<!-- -->.
           type: string
       return:
         type: <xref uid="office!OfficeExtension.ClientResult:class" />&lt;string[]&gt;
@@ -755,7 +755,7 @@ methods:
     uid: word!Word.Document#insertFileFromBase64:member(1)
     package: word!
     fullName: insertFileFromBase64(base64File, insertLocation, insertFileOptions)
-    summary: Inserts a document into the target document at a specific location with additional properties. Headers, footers, watermarks, and other section properties are copied by default. The maximum size of the document being inserted is 4 MB.
+    summary: Inserts a document into the target document at a specific location with additional properties.  Headers, footers, watermarks, and other section properties are copied by default.  The maximum size of the document being inserted is 4 MB.
     remarks: |-
       [API set: WordApi 1.5](/javascript/api/requirement-sets/word/word-api-requirement-sets)
 

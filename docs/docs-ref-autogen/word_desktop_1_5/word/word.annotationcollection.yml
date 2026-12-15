@@ -55,7 +55,7 @@ methods:
     uid: word!Word.AnnotationCollection#getFirstOrNullObject:member(1)
     package: word!
     fullName: getFirstOrNullObject()
-    summary: Gets the first annotation in this collection. If this collection is empty, then this method will return an object with its `isNullObject` property set to `true`<!-- -->. For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
+    summary: Gets the first annotation in this collection. If this collection is empty, then this method will return an object with its `isNullObject` property set to `true`<!-- -->.  For further information,  see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
     remarks: '\[Api set: WordApi 1.7\]'
 
     isPreview: false

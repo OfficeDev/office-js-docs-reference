@@ -53,13 +53,13 @@ methods:
       content: 'addAsync(recipients: Array<string | EmailUser | EmailAddressDetails>, options: Office.AsyncContextOptions, callback?: (asyncResult: Office.AsyncResult<void>) => void): void;'
       parameters:
         - id: recipients
-          description: The recipients to add to the recipients list. The array of recipients can contain strings of SMTP email addresses, [EmailUser](xref:outlook!Office.EmailUser:interface) objects, or [EmailAddressDetails](xref:outlook!Office.EmailAddressDetails:interface) objects.
+          description: The recipients to add to the recipients list. The array of recipients can contain strings of SMTP email addresses,  [EmailUser](xref:outlook!Office.EmailUser:interface) objects, or [EmailAddressDetails](xref:outlook!Office.EmailAddressDetails:interface) objects.
           type: Array&lt;string | <xref uid="outlook!Office.EmailUser:interface" /> | <xref uid="outlook!Office.EmailAddressDetails:interface" />&gt;
         - id: options
-          description: 'An object literal that contains one or more of the following properties:- `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.'
+          description: 'An object literal that contains one or more of the following properties:-  `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.'
           type: <xref uid="office!Office.AsyncContextOptions:interface" />
         - id: callback
-          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter of type `Office.AsyncResult`<!-- -->. If adding the recipients fails, the `asyncResult.error` property will contain an error code.
+          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter  of type `Office.AsyncResult`<!-- -->. If adding the recipients fails, the `asyncResult.error` property will contain an error code.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;void&gt;) =&gt; void'
       return:
         type: void
@@ -102,10 +102,10 @@ methods:
       content: 'addAsync(recipients: Array<string | EmailUser | EmailAddressDetails>, callback?: (asyncResult: Office.AsyncResult<void>) => void): void;'
       parameters:
         - id: recipients
-          description: The recipients to add to the recipients list. The array of recipients can contain strings of SMTP email addresses, [EmailUser](xref:outlook!Office.EmailUser:interface) objects, or [EmailAddressDetails](xref:outlook!Office.EmailAddressDetails:interface) objects.
+          description: The recipients to add to the recipients list. The array of recipients can contain strings of SMTP email addresses,  [EmailUser](xref:outlook!Office.EmailUser:interface) objects, or [EmailAddressDetails](xref:outlook!Office.EmailAddressDetails:interface) objects.
           type: Array&lt;string | <xref uid="outlook!Office.EmailUser:interface" /> | <xref uid="outlook!Office.EmailAddressDetails:interface" />&gt;
         - id: callback
-          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter of type `Office.AsyncResult`<!-- -->. If adding the recipients fails, the `asyncResult.error` property will contain an error code.
+          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter  of type `Office.AsyncResult`<!-- -->. If adding the recipients fails, the `asyncResult.error` property will contain an error code.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;void&gt;) =&gt; void'
       return:
         type: void
@@ -160,10 +160,10 @@ methods:
       content: 'getAsync(options: Office.AsyncContextOptions, callback: (asyncResult: Office.AsyncResult<EmailAddressDetails[]>) => void): void;'
       parameters:
         - id: options
-          description: 'An object literal that contains one or more of the following properties:- `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.'
+          description: 'An object literal that contains one or more of the following properties:-  `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.'
           type: <xref uid="office!Office.AsyncContextOptions:interface" />
         - id: callback
-          description: When the method completes, the function passed in the `callback` parameter is called with a single parameter, `asyncResult`<!-- -->, of type `Office.AsyncResult`<!-- -->. The `asyncResult.value` property of the result is an array of [EmailAddressDetails](xref:outlook!Office.EmailAddressDetails:interface) objects.
+          description: When the method completes, the function passed in the `callback` parameter is called with a single parameter, `asyncResult`<!-- -->,  of type `Office.AsyncResult`<!-- -->. The `asyncResult.value` property of the result is an array of  [EmailAddressDetails](xref:outlook!Office.EmailAddressDetails:interface) objects.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;<xref uid="outlook!Office.EmailAddressDetails:interface" />[]&gt;) =&gt; void'
       return:
         type: void
@@ -216,7 +216,7 @@ methods:
       content: 'getAsync(callback: (asyncResult: Office.AsyncResult<EmailAddressDetails[]>) => void): void;'
       parameters:
         - id: callback
-          description: When the method completes, the function passed in the `callback` parameter is called with a single parameter, `asyncResult`<!-- -->, of type `Office.AsyncResult`<!-- -->. The `asyncResult.value` property of the result is an array of [EmailAddressDetails](xref:outlook!Office.EmailAddressDetails:interface) objects.
+          description: When the method completes, the function passed in the `callback` parameter is called with a single parameter, `asyncResult`<!-- -->,  of type `Office.AsyncResult`<!-- -->. The `asyncResult.value` property of the result is an array of  [EmailAddressDetails](xref:outlook!Office.EmailAddressDetails:interface) objects.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;<xref uid="outlook!Office.EmailAddressDetails:interface" />[]&gt;) =&gt; void'
       return:
         type: void
@@ -262,13 +262,13 @@ methods:
       content: 'setAsync(recipients: Array<string | EmailUser | EmailAddressDetails>, options: Office.AsyncContextOptions, callback: (asyncResult: Office.AsyncResult<void>) => void): void;'
       parameters:
         - id: recipients
-          description: The recipients to add to the recipients list. The array of recipients can contain strings of SMTP email addresses, [EmailUser](xref:outlook!Office.EmailUser:interface) objects, or [EmailAddressDetails](xref:outlook!Office.EmailAddressDetails:interface) objects.
+          description: The recipients to add to the recipients list. The array of recipients can contain strings of SMTP email addresses,  [EmailUser](xref:outlook!Office.EmailUser:interface) objects, or [EmailAddressDetails](xref:outlook!Office.EmailAddressDetails:interface) objects.
           type: Array&lt;string | <xref uid="outlook!Office.EmailUser:interface" /> | <xref uid="outlook!Office.EmailAddressDetails:interface" />&gt;
         - id: options
-          description: 'An object literal that contains one or more of the following properties:- `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.'
+          description: 'An object literal that contains one or more of the following properties:-  `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.'
           type: <xref uid="office!Office.AsyncContextOptions:interface" />
         - id: callback
-          description: When the method completes, the function passed in the `callback` parameter is called with a single parameter of type `Office.AsyncResult`<!-- -->. If setting the recipients fails the `asyncResult.error` property will contain a code that indicates any error that occurred while adding the data.
+          description: When the method completes, the function passed in the `callback` parameter is called with a single parameter of  type `Office.AsyncResult`<!-- -->. If setting the recipients fails the `asyncResult.error` property will contain a code that  indicates any error that occurred while adding the data.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;void&gt;) =&gt; void'
       return:
         type: void
@@ -314,10 +314,10 @@ methods:
       content: 'setAsync(recipients: Array<string | EmailUser | EmailAddressDetails>, callback: (asyncResult: Office.AsyncResult<void>) => void): void;'
       parameters:
         - id: recipients
-          description: The recipients to add to the recipients list. The array of recipients can contain strings of SMTP email addresses, [EmailUser](xref:outlook!Office.EmailUser:interface) objects, or [EmailAddressDetails](xref:outlook!Office.EmailAddressDetails:interface) objects.
+          description: The recipients to add to the recipients list. The array of recipients can contain strings of SMTP email addresses,  [EmailUser](xref:outlook!Office.EmailUser:interface) objects, or [EmailAddressDetails](xref:outlook!Office.EmailAddressDetails:interface) objects.
           type: Array&lt;string | <xref uid="outlook!Office.EmailUser:interface" /> | <xref uid="outlook!Office.EmailAddressDetails:interface" />&gt;
         - id: callback
-          description: When the method completes, the function passed in the `callback` parameter is called with a single parameter of type `Office.AsyncResult`<!-- -->. If setting the recipients fails the `asyncResult.error` property will contain a code that indicates any error that occurred while adding the data.
+          description: When the method completes, the function passed in the `callback` parameter is called with a single parameter of  type `Office.AsyncResult`<!-- -->. If setting the recipients fails the `asyncResult.error` property will contain a code that  indicates any error that occurred while adding the data.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;void&gt;) =&gt; void'
       return:
         type: void

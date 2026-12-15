@@ -175,7 +175,7 @@ methods:
 
       - In the callback function passed to the displayDialogAsync method, you can use the properties of the AsyncResult object to return the following information.
 
-      <table> <tr> <th>Property</th> <th>Use</th> </tr> <tr> <td><code>AsyncResult.value</code></td> <td>Access the Dialog object.</td> </tr> <tr> <td><code>AsyncResult.status</code></td> <td>Determine the success or failure of the operation.</td> </tr> <tr> <td><code>AsyncResult.error</code></td> <td>Access an Error object that provides error information if the operation failed.</td> </tr> <tr> <td><code>AsyncResult.asyncContext</code></td> <td>Access your user-defined object or value, if you passed one as the asyncContext parameter.</td> </tr> </table>
+      <table>  <tr>  <th>Property</th>  <th>Use</th>  </tr>  <tr>  <td><code>AsyncResult.value</code></td>  <td>Access the Dialog object.</td>  </tr>  <tr>  <td><code>AsyncResult.status</code></td>  <td>Determine the success or failure of the operation.</td>  </tr>  <tr>  <td><code>AsyncResult.error</code></td>  <td>Access an Error object that provides error information if the operation failed.</td>  </tr>  <tr>  <td><code>AsyncResult.asyncContext</code></td>  <td>Access your user-defined object or value, if you passed one as the asyncContext parameter.</td>  </tr> </table>
 
       #### Examples
 
@@ -254,7 +254,7 @@ methods:
 
       - In the callback function passed to the displayDialogAsync method, you can use the properties of the AsyncResult object to return the following information.
 
-      <table> <tr> <th>Property</th> <th>Use</th> </tr> <tr> <td><code>AsyncResult.value</code></td> <td>Access the Dialog object.</td> </tr> <tr> <td><code>AsyncResult.status</code></td> <td>Determine the success or failure of the operation.</td> </tr> <tr> <td><code>AsyncResult.error</code></td> <td>Access an Error object that provides error information if the operation failed.</td> </tr> <tr> <td><code>AsyncResult.asyncContext</code></td> <td>Access your user-defined object or value, if you passed one as the asyncContext parameter.</td> </tr> </table>
+      <table>  <tr>  <th>Property</th>  <th>Use</th>  </tr>  <tr>  <td><code>AsyncResult.value</code></td>  <td>Access the Dialog object.</td>  </tr>  <tr>  <td><code>AsyncResult.status</code></td>  <td>Determine the success or failure of the operation.</td>  </tr>  <tr>  <td><code>AsyncResult.error</code></td>  <td>Access an Error object that provides error information if the operation failed.</td>  </tr>  <tr>  <td><code>AsyncResult.asyncContext</code></td>  <td>Access your user-defined object or value, if you passed one as the asyncContext parameter.</td>  </tr> </table>
 
     isPreview: false
     isDeprecated: false

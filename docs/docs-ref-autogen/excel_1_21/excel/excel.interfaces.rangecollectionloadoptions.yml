@@ -105,7 +105,7 @@ properties:
     uid: excel!Excel.Interfaces.RangeCollectionLoadOptions#control:member
     package: excel!
     fullName: control
-    summary: 'For EACH ITEM in the collection: Accesses the cell control applied to this range. If the range has multiple cell controls, this returns `EmptyCellControl`<!-- -->.'
+    summary: 'For EACH ITEM in the collection: Accesses the cell control applied to this range.  If the range has multiple cell controls, this returns `EmptyCellControl`<!-- -->.'
     remarks: '\[Api set: ExcelApi 1.18\]'
 
     isPreview: false
@@ -183,7 +183,7 @@ properties:
     uid: excel!Excel.Interfaces.RangeCollectionLoadOptions#hasSpill:member
     package: excel!
     fullName: hasSpill
-    summary: 'For EACH ITEM in the collection: Represents if all cells have a spill border. Returns `true` if all cells have a spill border, or `false` if all cells do not have a spill border. Returns `null` if there are cells both with and without spill borders within the range.'
+    summary: 'For EACH ITEM in the collection: Represents if all cells have a spill border.  Returns `true` if all cells have a spill border, or `false` if all cells do not have a spill border.  Returns `null` if there are cells both with and without spill borders within the range.'
     remarks: '\[Api set: ExcelApi 1.12\]'
 
     isPreview: false
@@ -313,7 +313,7 @@ properties:
     uid: excel!Excel.Interfaces.RangeCollectionLoadOptions#numberFormatLocal:member
     package: excel!
     fullName: numberFormatLocal
-    summary: 'For EACH ITEM in the collection: Represents Excel''s number format code for the given range, based on the language settings of the user. Excel does not perform any language or format coercion when getting or setting the `numberFormatLocal` property. Any returned text uses the locally-formatted strings based on the language specified in the system settings.'
+    summary: 'For EACH ITEM in the collection: Represents Excel''s number format code for the given range, based on the language settings of the user.  Excel does not perform any language or format coercion when getting or setting the `numberFormatLocal` property.  Any returned text uses the locally-formatted strings based on the language specified in the system settings.'
     remarks: '\[Api set: ExcelApi 1.7\]'
 
     isPreview: false
@@ -365,7 +365,7 @@ properties:
     uid: excel!Excel.Interfaces.RangeCollectionLoadOptions#savedAsArray:member
     package: excel!
     fullName: savedAsArray
-    summary: 'For EACH ITEM in the collection: Represents if all the cells would be saved as an array formula. Returns `true` if all cells would be saved as an array formula, or `false` if all cells would not be saved as an array formula. Returns `null` if some cells would be saved as an array formula and some would not be.'
+    summary: 'For EACH ITEM in the collection: Represents if all the cells would be saved as an array formula.  Returns `true` if all cells would be saved as an array formula, or `false` if all cells would not be saved as an array formula.  Returns `null` if some cells would be saved as an array formula and some would not be.'
     remarks: '\[Api set: ExcelApi 1.12\]'
 
     isPreview: false
@@ -378,7 +378,7 @@ properties:
     uid: excel!Excel.Interfaces.RangeCollectionLoadOptions#style:member
     package: excel!
     fullName: style
-    summary: 'For EACH ITEM in the collection: Represents the style of the current range. If the styles of the cells are inconsistent, `null` will be returned. For custom styles, the style name will be returned. For built-in styles, a string representing a value in the `BuiltInStyle` enum will be returned.'
+    summary: 'For EACH ITEM in the collection: Represents the style of the current range.  If the styles of the cells are inconsistent, `null` will be returned.  For custom styles, the style name will be returned. For built-in styles, a string representing a value in the `BuiltInStyle` enum will be returned.'
     remarks: '\[Api set: ExcelApi 1.7\]'
 
     isPreview: false
@@ -417,7 +417,7 @@ properties:
     uid: excel!Excel.Interfaces.RangeCollectionLoadOptions#values:member
     package: excel!
     fullName: values
-    summary: 'For EACH ITEM in the collection: Represents the raw values of the specified range. The data returned could be a string, number, or Boolean. Cells that contain an error will return the error string. If the returned value starts with a plus ("+"), minus ("-"), or equal sign ("="), Excel interprets this value as a formula. Locale-shaped strings (such as the date "19-8-2025" in nl-NL or fr-FR, format DD-MM-YYYY) are stored as text instead of as dates. To ensure dates are stored as dates, use a locale-aware API like `formulasLocal` or use a locale-neutral format like ISO (YYYY-MM-DD) or a numeric date serial.'
+    summary: 'For EACH ITEM in the collection: Represents the raw values of the specified range. The data returned could be a string, number, or Boolean. Cells that contain an error will return the error string.  If the returned value starts with a plus ("+"), minus ("-"), or equal sign ("="), Excel interprets this value as a formula.  Locale-shaped strings (such as the date "19-8-2025" in nl-NL or fr-FR, format DD-MM-YYYY) are stored as text instead of as dates. To ensure dates are stored as dates, use a locale-aware API like `formulasLocal` or use a locale-neutral format like ISO (YYYY-MM-DD) or a numeric date serial.'
     remarks: '\[Api set: ExcelApi 1.1\]'
 
     isPreview: false
@@ -430,7 +430,7 @@ properties:
     uid: excel!Excel.Interfaces.RangeCollectionLoadOptions#valuesAsJson:member
     package: excel!
     fullName: valuesAsJson
-    summary: 'For EACH ITEM in the collection: A JSON representation of the values in the cells in this range. Unlike `Range.values`<!-- -->, `Range.valuesAsJson` supports all data types which can be in a cell. Examples include formatted number values and web images, in addition to the standard Boolean, number, and string values. Data returned from this API always aligns with the en-US locale. To retrieve data in the user''s display locale, use `Range.valuesAsJsonLocal`<!-- -->.'
+    summary: 'For EACH ITEM in the collection: A JSON representation of the values in the cells in this range.  Unlike `Range.values`<!-- -->, `Range.valuesAsJson` supports all data types which can be in a cell. Examples include formatted number values and web images, in addition to the standard Boolean, number, and string values.  Data returned from this API always aligns with the en-US locale. To retrieve data in the user''s display locale, use `Range.valuesAsJsonLocal`<!-- -->.'
     remarks: '\[Api set: ExcelApi 1.16\]'
 
     isPreview: false
@@ -443,7 +443,7 @@ properties:
     uid: excel!Excel.Interfaces.RangeCollectionLoadOptions#valuesAsJsonLocal:member
     package: excel!
     fullName: valuesAsJsonLocal
-    summary: 'For EACH ITEM in the collection: A JSON representation of the values in the cells in this range. Unlike `Range.values`<!-- -->, `Range.valuesAsJsonLocal` supports all data types which can be in a cell. Examples include formatted number values and web images, in addition to the standard Boolean, number, and string values. Data returned from this API always aligns with the user''s display locale. To retrieve data independent of locale, use `Range.valuesAsJson`<!-- -->.'
+    summary: 'For EACH ITEM in the collection: A JSON representation of the values in the cells in this range.  Unlike `Range.values`<!-- -->, `Range.valuesAsJsonLocal` supports all data types which can be in a cell. Examples include formatted number values and web images, in addition to the standard Boolean, number, and string values.  Data returned from this API always aligns with the user''s display locale. To retrieve data independent of locale, use `Range.valuesAsJson`<!-- -->.'
     remarks: '\[Api set: ExcelApi 1.16\]'
 
     isPreview: false

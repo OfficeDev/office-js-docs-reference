@@ -32,7 +32,7 @@ properties:
     uid: word!Word.Interfaces.IndexCollectionLoadOptions#filter:member
     package: word!
     fullName: filter
-    summary: 'For EACH ITEM in the collection: Gets a value that represents how Microsoft Word classifies the first character of entries in the index. See `IndexFilter` for available values.'
+    summary: 'For EACH ITEM in the collection: Gets a value that represents how Microsoft Word classifies the first character of entries in the index.  See `IndexFilter` for available values.'
     remarks: '[API set: WordApiDesktop 1.4](/javascript/api/requirement-sets/word/word-api-requirement-sets)'
 
     isPreview: false
@@ -45,7 +45,7 @@ properties:
     uid: word!Word.Interfaces.IndexCollectionLoadOptions#headingSeparator:member
     package: word!
     fullName: headingSeparator
-    summary: 'For EACH ITEM in the collection: Gets the text between alphabetical groups (entries that start with the same letter) in the index. Corresponds to the **<!-- -->\\<!-- -->h** switch for an [INDEX field](https://support.microsoft.com/office/adafcf4a-cb30-43f6-85c7-743da1635d9e)<!-- -->.'
+    summary: 'For EACH ITEM in the collection: Gets the text between alphabetical groups (entries that start with the same letter) in the index. Corresponds to  the **<!-- -->\\<!-- -->h** switch for an [INDEX field](https://support.microsoft.com/office/adafcf4a-cb30-43f6-85c7-743da1635d9e)<!-- -->.'
     remarks: '[API set: WordApiDesktop 1.4](/javascript/api/requirement-sets/word/word-api-requirement-sets)'
 
     isPreview: false
@@ -110,7 +110,7 @@ properties:
     uid: word!Word.Interfaces.IndexCollectionLoadOptions#separateAccentedLetterHeadings:member
     package: word!
     fullName: separateAccentedLetterHeadings
-    summary: 'For EACH ITEM in the collection: Gets if the index contains separate headings for accented letters (for example, words that begin with "À" are under one heading and words that begin with "A" are under another).'
+    summary: 'For EACH ITEM in the collection: Gets if the index contains separate headings for accented letters (for example, words that begin with "À" are under  one heading and words that begin with "A" are under another).'
     remarks: '[API set: WordApiDesktop 1.4](/javascript/api/requirement-sets/word/word-api-requirement-sets)'
 
     isPreview: false

@@ -3,7 +3,7 @@ name: Excel.AllowEditRangeCollection
 uid: excel!Excel.AllowEditRangeCollection:class
 package: excel!
 fullName: Excel.AllowEditRangeCollection
-summary: Represents the set of `AllowEditRange` objects found in a worksheet. `AllowEditRange` objects work with worksheet protection properties. When worksheet protection is enabled, an `AllowEditRange` object can be used to allow editing of a specific range, while maintaining protection on the rest of the worksheet.
+summary: Represents the set of `AllowEditRange` objects found in a worksheet. `AllowEditRange` objects work with worksheet protection properties.  When worksheet protection is enabled, an `AllowEditRange` object can be used to allow editing of a specific range, while maintaining protection on the rest of the worksheet.
 remarks: |-
   [API set: ExcelApiOnline 1.1](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)
 
@@ -46,7 +46,7 @@ methods:
     uid: excel!Excel.AllowEditRangeCollection#add:member(1)
     package: excel!
     fullName: add(title, rangeAddress, options)
-    summary: Adds an `AllowEditRange` object to the worksheet. Worksheet protection must be disabled or paused for this method to work properly. If worksheet protection is enabled and not paused, then this method throws an `AccessDenied` error and the add operation fails.
+    summary: Adds an `AllowEditRange` object to the worksheet.  Worksheet protection must be disabled or paused for this method to work properly.  If worksheet protection is enabled and not paused, then this method throws an `AccessDenied` error and the add operation fails.
     remarks: '[API set: ExcelApiOnline 1.1](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -133,7 +133,7 @@ methods:
           type: string
       return:
         type: <xref uid="excel!Excel.AllowEditRange:class" />
-        description: The `AllowEditRange` with the title. If there is no `AllowEditRange` with the given title, then this method returns an object with its `isNullObject` property set to `true`<!-- -->. For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
+        description: The `AllowEditRange` with the title.  If there is no `AllowEditRange` with the given title, then this method returns an object with its `isNullObject` property set to `true`<!-- -->.  For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
   - name: load(options)
     uid: excel!Excel.AllowEditRangeCollection#load:member(1)
     package: excel!
@@ -192,7 +192,7 @@ methods:
     uid: excel!Excel.AllowEditRangeCollection#pauseProtection:member(1)
     package: excel!
     fullName: pauseProtection(password)
-    summary: Pauses worksheet protection for all `AllowEditRange` objects found in this worksheet that have the given password for the user in the current session. This method does nothing if worksheet protection isn't enabled or is paused. If worksheet protection cannot be paused, this method throws an `UnsupportedOperation` error and fails to pause protection for the range. If the password does not match any `AllowEditRange` objects in the collection, then this method throws a `BadPassword` error and fails to pause protection for any range in the collection.
+    summary: Pauses worksheet protection for all `AllowEditRange` objects found in this worksheet that have the given password for the user in the current session.  This method does nothing if worksheet protection isn't enabled or is paused.  If worksheet protection cannot be paused, this method throws an `UnsupportedOperation` error and fails to pause protection for the range.  If the password does not match any `AllowEditRange` objects in the collection, then this method throws a `BadPassword` error and fails to pause protection for any range in the collection.
     remarks: '[API set: ExcelApiOnline 1.1](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false

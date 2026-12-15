@@ -179,7 +179,7 @@ properties:
     uid: excel!Excel.Application#iterativeCalculation:member
     package: excel!
     fullName: iterativeCalculation
-    summary: Returns the iterative calculation settings. In Excel on Windows and Mac, the settings will apply to the Excel Application. In Excel on the web and other platforms, the settings will apply to the active workbook.
+    summary: Returns the iterative calculation settings.  In Excel on Windows and Mac, the settings will apply to the Excel Application.  In Excel on the web and other platforms, the settings will apply to the active workbook.
     remarks: '[API set: ExcelApi 1.9](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -205,7 +205,7 @@ properties:
     uid: excel!Excel.Application#useSystemSeparators:member
     package: excel!
     fullName: useSystemSeparators
-    summary: Specifies if the system separators of Excel are enabled. System separators include the decimal separator and thousands separator.
+    summary: Specifies if the system separators of Excel are enabled.  System separators include the decimal separator and thousands separator.
     remarks: '[API set: ExcelApi 1.11](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false

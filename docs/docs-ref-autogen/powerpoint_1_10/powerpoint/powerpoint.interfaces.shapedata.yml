@@ -20,7 +20,7 @@ properties:
     summary: |-
       The alt text description of the Shape.
 
-      Alt text provides alternative, text-based representations of the information contained in the Shape. This information is useful for people with vision or cognitive impairments who may not be able to see or understand the shape.
+      Alt text provides alternative, text-based representations of the information contained in the Shape.  This information is useful for people with vision or cognitive impairments who may not be able to see or understand the shape.
     remarks: '[API set: PowerPointApi 1.10](/javascript/api/requirement-sets/powerpoint/powerpoint-api-requirement-sets)'
 
     isPreview: false
@@ -36,7 +36,7 @@ properties:
     summary: |-
       The alt text title of the Shape.
 
-      Alt text provides alternative, text-based representations of the information contained in the Shape. This information is useful for people with vision or cognitive impairments who may not be able to see or understand the shape. A title can be read to a person with a disability and is used to determine whether they wish to hear the description of the content.
+      Alt text provides alternative, text-based representations of the information contained in the Shape.  This information is useful for people with vision or cognitive impairments who may not be able to see or understand the shape.  A title can be read to a person with a disability and is used to determine whether they wish to hear the description of the content.
     remarks: '[API set: PowerPointApi 1.10](/javascript/api/requirement-sets/powerpoint/powerpoint-api-requirement-sets)'
 
     isPreview: false
@@ -91,7 +91,7 @@ properties:
     summary: |-
       Represents whether the shape is decorative or not.
 
-      Decorative objects add visual interest but aren't informative (e.g. stylistic borders). People using screen readers will hear these are decorative so they know they aren't missing any important information.
+      Decorative objects add visual interest but aren't informative (e.g. stylistic borders).  People using screen readers will hear these are decorative so they know they aren't missing any important information.
     remarks: '[API set: PowerPointApi 1.10](/javascript/api/requirement-sets/powerpoint/powerpoint-api-requirement-sets)'
 
     isPreview: false
@@ -150,7 +150,7 @@ properties:
     uid: powerpoint!PowerPoint.Interfaces.ShapeData#rotation:member
     package: powerpoint!
     fullName: rotation
-    summary: Specifies the rotation, in degrees, of the shape around the z-axis. A positive value indicates clockwise rotation, and a negative value indicates counterclockwise rotation.
+    summary: Specifies the rotation, in degrees, of the shape around the z-axis.  A positive value indicates clockwise rotation, and a negative value indicates counterclockwise rotation.
     remarks: '[API set: PowerPointApi 1.10](/javascript/api/requirement-sets/powerpoint/powerpoint-api-requirement-sets)'
 
     isPreview: false
@@ -215,7 +215,7 @@ properties:
     uid: powerpoint!PowerPoint.Interfaces.ShapeData#zOrderPosition:member
     package: powerpoint!
     fullName: zOrderPosition
-    summary: Returns the z-order position of the shape, with 0 representing the bottom of the order stack. Every shape on a slide has a unique z-order, but each slide also has a unique z-order stack, so two shapes on separate slides could have the same z-order number.
+    summary: Returns the z-order position of the shape, with 0 representing the bottom of the order stack. Every shape on a slide has a unique z-order, but  each slide also has a unique z-order stack, so two shapes on separate slides could have the same z-order number.
     remarks: '[API set: PowerPointApi 1.8](/javascript/api/requirement-sets/powerpoint/powerpoint-api-requirement-sets)'
 
     isPreview: false

@@ -15,7 +15,7 @@ properties:
     package: word!
     fullName: formula
     summary: |-
-      If provided, specifies the mathematical formula you want the [= (Formula) field](https://support.microsoft.com/office/32d5c9de-3516-4ec3-80ed-d1fc2b5bc21d) to evaluate. The `formula` property is optional only if the selection is in a cell and there is at least one cell that contains a value above or to the left of the cell that contains the insertion point. If the cells above the insertion point contain values, the inserted field is `{=SUM(ABOVE)}`<!-- -->; if the cells to the left of the insertion point contain values, the inserted field is `{=SUM(LEFT)}`<!-- -->. If both the cells above the insertion point and the cells to the left of it contain values, Microsoft Word uses the following rules to determine which `SUM` function to insert.
+      If provided, specifies the mathematical formula you want the [= (Formula) field](https://support.microsoft.com/office/32d5c9de-3516-4ec3-80ed-d1fc2b5bc21d) to evaluate.  The `formula` property is optional only if the selection is in a cell and there is at least one cell that contains a value above or to the left of the cell that contains the insertion point. If the cells above the insertion point contain values, the inserted field is `{=SUM(ABOVE)}`<!-- -->; if the cells to the left of the insertion point contain values, the inserted field is `{=SUM(LEFT)}`<!-- -->. If both the cells above the insertion point and the cells to the left of it contain values, Microsoft Word uses the following rules to determine which `SUM` function to insert.
 
       - If the cell immediately above the insertion point contains a value, Word inserts `{=SUM(ABOVE)}`<!-- -->.
 

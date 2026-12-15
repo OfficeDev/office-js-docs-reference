@@ -3,7 +3,7 @@ name: Excel.NamedSheetView
 uid: excel!Excel.NamedSheetView:class
 package: excel!
 fullName: Excel.NamedSheetView
-summary: Represents a named sheet view of a worksheet. A sheet view stores the sort and filter rules for a particular worksheet. Every sheet view (even a temporary sheet view) has a unique, worksheet-scoped name that is used to access the view.
+summary: Represents a named sheet view of a worksheet. A sheet view stores the sort and filter rules for a particular worksheet.  Every sheet view (even a temporary sheet view) has a unique, worksheet-scoped name that is used to access the view.
 remarks: |-
   [API set: ExcelApiOnline 1.1](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)
 
@@ -32,7 +32,7 @@ properties:
     uid: excel!Excel.NamedSheetView#name:member
     package: excel!
     fullName: name
-    summary: Specifies the name of the sheet view. The temporary sheet view name is the empty string (""). Naming the view by using the name property causes the sheet view to be saved.
+    summary: Specifies the name of the sheet view.  The temporary sheet view name is the empty string (""). Naming the view by using the name property causes the sheet view to be saved.
     remarks: '[API set: ExcelApiOnline 1.1](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false

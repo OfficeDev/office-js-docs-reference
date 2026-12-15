@@ -3,7 +3,7 @@ name: Excel.Interfaces.ConditionalFormatLoadOptions
 uid: excel!Excel.Interfaces.ConditionalFormatLoadOptions:interface
 package: excel!
 fullName: Excel.Interfaces.ConditionalFormatLoadOptions
-summary: An object encapsulating a conditional format's range, format, rule, and other properties. To learn more about the conditional formatting object model, read [Apply conditional formatting to Excel ranges](https://learn.microsoft.com/office/dev/add-ins/excel/excel-add-ins-conditional-formatting)<!-- -->.
+summary: An object encapsulating a conditional format's range, format, rule, and other properties.  To learn more about the conditional formatting object model, read [Apply conditional formatting to Excel ranges](https://learn.microsoft.com/office/dev/add-ins/excel/excel-add-ins-conditional-formatting)<!-- -->.
 remarks: '\[Api set: ExcelApi 1.6\]'
 
 isPreview: false
@@ -196,7 +196,7 @@ properties:
     uid: excel!Excel.Interfaces.ConditionalFormatLoadOptions#priority:member
     package: excel!
     fullName: priority
-    summary: The priority (or index) within the conditional format collection that this conditional format currently exists in. Changing this also changes other conditional formats' priorities, to allow for a contiguous priority order. Use a negative priority to begin from the back. Priorities greater than the bounds will get and set to the maximum (or minimum if negative) priority. Also note that if you change the priority, you have to re-fetch a new copy of the object at that new priority location if you want to make further changes to it.
+    summary: The priority (or index) within the conditional format collection that this conditional format currently exists in. Changing this also  changes other conditional formats' priorities, to allow for a contiguous priority order.  Use a negative priority to begin from the back.  Priorities greater than the bounds will get and set to the maximum (or minimum if negative) priority.  Also note that if you change the priority, you have to re-fetch a new copy of the object at that new priority location if you want to make further changes to it.
     remarks: '\[Api set: ExcelApi 1.6\]'
 
     isPreview: false
@@ -209,7 +209,7 @@ properties:
     uid: excel!Excel.Interfaces.ConditionalFormatLoadOptions#stopIfTrue:member
     package: excel!
     fullName: stopIfTrue
-    summary: If the conditions of this conditional format are met, no lower-priority formats shall take effect on that cell. Value is `null` on data bars, icon sets, and color scales as there's no concept of `StopIfTrue` for these.
+    summary: If the conditions of this conditional format are met, no lower-priority formats shall take effect on that cell.  Value is `null` on data bars, icon sets, and color scales as there's no concept of `StopIfTrue` for these.
     remarks: '\[Api set: ExcelApi 1.6\]'
 
     isPreview: false
@@ -222,7 +222,7 @@ properties:
     uid: excel!Excel.Interfaces.ConditionalFormatLoadOptions#textComparison:member
     package: excel!
     fullName: textComparison
-    summary: Returns the specific text conditional format properties if the current conditional format is a text type. For example, to format cells matching the word "Text".
+    summary: Returns the specific text conditional format properties if the current conditional format is a text type.  For example, to format cells matching the word "Text".
     remarks: '\[Api set: ExcelApi 1.6\]'
 
     isPreview: false
@@ -235,7 +235,7 @@ properties:
     uid: excel!Excel.Interfaces.ConditionalFormatLoadOptions#textComparisonOrNullObject:member
     package: excel!
     fullName: textComparisonOrNullObject
-    summary: Returns the specific text conditional format properties if the current conditional format is a text type. For example, to format cells matching the word "Text".
+    summary: Returns the specific text conditional format properties if the current conditional format is a text type.  For example, to format cells matching the word "Text".
     remarks: '\[Api set: ExcelApi 1.6\]'
 
     isPreview: false
@@ -248,7 +248,7 @@ properties:
     uid: excel!Excel.Interfaces.ConditionalFormatLoadOptions#topBottom:member
     package: excel!
     fullName: topBottom
-    summary: Returns the top/bottom conditional format properties if the current conditional format is a `TopBottom` type. For example, to format the top 10% or bottom 10 items.
+    summary: Returns the top/bottom conditional format properties if the current conditional format is a `TopBottom` type.  For example, to format the top 10% or bottom 10 items.
     remarks: '\[Api set: ExcelApi 1.6\]'
 
     isPreview: false
@@ -261,7 +261,7 @@ properties:
     uid: excel!Excel.Interfaces.ConditionalFormatLoadOptions#topBottomOrNullObject:member
     package: excel!
     fullName: topBottomOrNullObject
-    summary: Returns the top/bottom conditional format properties if the current conditional format is a `TopBottom` type. For example, to format the top 10% or bottom 10 items.
+    summary: Returns the top/bottom conditional format properties if the current conditional format is a `TopBottom` type.  For example, to format the top 10% or bottom 10 items.
     remarks: '\[Api set: ExcelApi 1.6\]'
 
     isPreview: false

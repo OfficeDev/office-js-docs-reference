@@ -146,7 +146,7 @@ methods:
           description: Provides an option for preserving context data of any type, unchanged, for use in a callback.
           type: <xref uid="office!Office.AsyncContextOptions:interface" />
         - id: callback
-          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->. The `value` property of the result is an array of CustomXmlNode objects that represent the nodes specified by the XPath expression passed to the `xPath` parameter.
+          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->.  The `value` property of the result is an array of CustomXmlNode objects that represent the nodes specified by the XPath expression passed to the `xPath` parameter.
           type: '(result: <xref uid="office!Office.AsyncResult:interface" />&lt;<xref uid="office!Office.CustomXmlNode:interface" />[]&gt;) =&gt; void'
       return:
         type: void
@@ -191,7 +191,7 @@ methods:
           description: The XPath expression that specifies the nodes to get. Required.
           type: string
         - id: callback
-          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->. The `value` property of the result is an array of CustomXmlNode objects that represent the nodes specified by the XPath expression passed to the `xPath` parameter.
+          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->.  The `value` property of the result is an array of CustomXmlNode objects that represent the nodes specified by the XPath expression passed to the `xPath` parameter.
           type: '(result: <xref uid="office!Office.AsyncResult:interface" />&lt;<xref uid="office!Office.CustomXmlNode:interface" />[]&gt;) =&gt; void'
       return:
         type: void
@@ -212,7 +212,7 @@ methods:
           description: Provides an option for preserving context data of any type, unchanged, for use in a callback.
           type: <xref uid="office!Office.AsyncContextOptions:interface" />
         - id: callback
-          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->. The `value` property of the result is a string that contains the value of the referenced node.
+          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->.  The `value` property of the result is a string that contains the value of the referenced node.
           type: '(result: <xref uid="office!Office.AsyncResult:interface" />&lt;string&gt;) =&gt; void'
       return:
         type: void
@@ -254,7 +254,7 @@ methods:
       content: 'getNodeValueAsync(callback?: (result: AsyncResult<string>) => void): void;'
       parameters:
         - id: callback
-          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->. The `value` property of the result is a string that contains the value of the referenced node.
+          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->.  The `value` property of the result is a string that contains the value of the referenced node.
           type: '(result: <xref uid="office!Office.AsyncResult:interface" />&lt;string&gt;) =&gt; void'
       return:
         type: void
@@ -314,7 +314,7 @@ methods:
           description: Provides an option for preserving context data of any type, unchanged, for use in a callback.
           type: <xref uid="office!Office.AsyncContextOptions:interface" />
         - id: callback
-          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->. The `value` property of the result is a string that contains the inner text of the referenced nodes.
+          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->.  The `value` property of the result is a string that contains the inner text of the referenced nodes.
           type: '(result: <xref uid="office!Office.AsyncResult:interface" />&lt;string&gt;) =&gt; void'
       return:
         type: void
@@ -332,7 +332,7 @@ methods:
       content: 'getTextAsync(callback?: (result: AsyncResult<string>) => void): void;'
       parameters:
         - id: callback
-          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->. The `value` property of the result is a string that contains the inner text of the referenced nodes.
+          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->.  The `value` property of the result is a string that contains the inner text of the referenced nodes.
           type: '(result: <xref uid="office!Office.AsyncResult:interface" />&lt;string&gt;) =&gt; void'
       return:
         type: void
@@ -353,7 +353,7 @@ methods:
           description: Provides an option for preserving context data of any type, unchanged, for use in a callback.
           type: <xref uid="office!Office.AsyncContextOptions:interface" />
         - id: callback
-          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->. The `value` property of the result is a string that contains the XML of the referenced node.
+          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->.  The `value` property of the result is a string that contains the XML of the referenced node.
           type: '(result: <xref uid="office!Office.AsyncResult:interface" />&lt;string&gt;) =&gt; void'
       return:
         type: void
@@ -395,7 +395,7 @@ methods:
       content: 'getXmlAsync(callback?: (result: AsyncResult<string>) => void): void;'
       parameters:
         - id: callback
-          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->. The `value` property of the result is a string that contains the XML of the referenced node.
+          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->.  The `value` property of the result is a string that contains the XML of the referenced node.
           type: '(result: <xref uid="office!Office.AsyncResult:interface" />&lt;string&gt;) =&gt; void'
       return:
         type: void

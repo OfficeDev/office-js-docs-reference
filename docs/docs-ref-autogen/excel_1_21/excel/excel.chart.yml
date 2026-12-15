@@ -3,7 +3,7 @@ name: Excel.Chart
 uid: excel!Excel.Chart:class
 package: excel!
 fullName: Excel.Chart
-summary: Represents a chart object in a workbook. To learn more about the chart object model, see [Work with charts using the Excel JavaScript API](https://learn.microsoft.com/office/dev/add-ins/excel/excel-add-ins-charts)<!-- -->.
+summary: Represents a chart object in a workbook.  To learn more about the chart object model, see [Work with charts using the Excel JavaScript API](https://learn.microsoft.com/office/dev/add-ins/excel/excel-add-ins-charts)<!-- -->.
 remarks: '\[Api set: ExcelApi 1.1\]'
 
 isPreview: false
@@ -261,7 +261,7 @@ properties:
     uid: excel!Excel.Chart#showDataLabelsOverMaximum:member
     package: excel!
     fullName: showDataLabelsOverMaximum
-    summary: Specifies whether to show the data labels when the value is greater than the maximum value on the value axis. If the value axis becomes smaller than the size of the data points, you can use this property to set whether to show the data labels. This property applies to 2-D charts only.
+    summary: Specifies whether to show the data labels when the value is greater than the maximum value on the value axis.  If the value axis becomes smaller than the size of the data points, you can use this property to set whether to show the data labels.  This property applies to 2-D charts only.
     remarks: '\[Api set: ExcelApi 1.8\]'
 
     isPreview: false
@@ -382,7 +382,7 @@ methods:
     uid: excel!Excel.Chart#getDataTableOrNullObject:member(1)
     package: excel!
     fullName: getDataTableOrNullObject()
-    summary: Gets the data table on the chart. If the chart doesn't allow a data table, then this method returns an object with its `isNullObject` property set to `true`<!-- -->. For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
+    summary: Gets the data table on the chart.  If the chart doesn't allow a data table, then this method returns an object with its `isNullObject` property set to `true`<!-- -->.  For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
     remarks: '\[Api set: ExcelApi 1.14\]'
 
     isPreview: false
@@ -396,7 +396,7 @@ methods:
     uid: excel!Excel.Chart#getImage:member(1)
     package: excel!
     fullName: getImage(width, height, fittingMode)
-    summary: Renders the chart as a Base64-encoded image by scaling the chart to fit the specified dimensions. The aspect ratio is preserved as part of the resizing.
+    summary: Renders the chart as a Base64-encoded image by scaling the chart to fit the specified dimensions.  The aspect ratio is preserved as part of the resizing.
     remarks: '\[Api set: ExcelApi 1.2\]'
 
     isPreview: false
@@ -420,7 +420,7 @@ methods:
     uid: excel!Excel.Chart#getImage:member(2)
     package: excel!
     fullName: getImage(width, height, fittingMode)
-    summary: Renders the chart as a Base64-encoded image by scaling the chart to fit the specified dimensions. The aspect ratio is preserved as part of the resizing.
+    summary: Renders the chart as a Base64-encoded image by scaling the chart to fit the specified dimensions.  The aspect ratio is preserved as part of the resizing.
     remarks: '\[Api set: ExcelApi 1.2\]'
 
     isPreview: false

@@ -56,7 +56,7 @@ properties:
     uid: excel!Excel.Interfaces.ChartDataLabelUpdateData#geometricShapeType:member
     package: excel!
     fullName: geometricShapeType
-    summary: Specifies the geometric shape type of the data label. See `Excel.GeometricShapeType` for more details. Value is `null` if the data label is not a geometric shape.
+    summary: Specifies the geometric shape type of the data label. See `Excel.GeometricShapeType` for more details.  Value is `null` if the data label is not a geometric shape.
     remarks: '[API set: ExcelApi 1.19](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -69,7 +69,7 @@ properties:
     uid: excel!Excel.Interfaces.ChartDataLabelUpdateData#horizontalAlignment:member
     package: excel!
     fullName: horizontalAlignment
-    summary: Represents the horizontal alignment for chart data label. See `Excel.ChartTextHorizontalAlignment` for details. This property is valid only when `TextOrientation` of data label is -90, 90, or 180.
+    summary: Represents the horizontal alignment for chart data label.  See `Excel.ChartTextHorizontalAlignment` for details.  This property is valid only when `TextOrientation` of data label is -90, 90, or 180.
     remarks: '[API set: ExcelApi 1.8](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -121,7 +121,7 @@ properties:
     uid: excel!Excel.Interfaces.ChartDataLabelUpdateData#position:member
     package: excel!
     fullName: position
-    summary: Value that represents the position of the data label. See `Excel.ChartDataLabelPosition` for details.
+    summary: Value that represents the position of the data label.  See `Excel.ChartDataLabelPosition` for details.
     remarks: '[API set: ExcelApi 1.7](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -238,7 +238,7 @@ properties:
     uid: excel!Excel.Interfaces.ChartDataLabelUpdateData#textOrientation:member
     package: excel!
     fullName: textOrientation
-    summary: Represents the angle to which the text is oriented for the chart data label. The value should either be an integer from -90 to 90 or the integer 180 for vertically-oriented text.
+    summary: Represents the angle to which the text is oriented for the chart data label.  The value should either be an integer from -90 to 90 or the integer 180 for vertically-oriented text.
     remarks: '[API set: ExcelApi 1.8](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -264,7 +264,7 @@ properties:
     uid: excel!Excel.Interfaces.ChartDataLabelUpdateData#verticalAlignment:member
     package: excel!
     fullName: verticalAlignment
-    summary: Represents the vertical alignment of chart data label. See `Excel.ChartTextVerticalAlignment` for details. This property is valid only when `TextOrientation` of data label is 0.
+    summary: Represents the vertical alignment of chart data label.  See `Excel.ChartTextVerticalAlignment` for details.  This property is valid only when `TextOrientation` of data label is 0.
     remarks: '[API set: ExcelApi 1.8](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false

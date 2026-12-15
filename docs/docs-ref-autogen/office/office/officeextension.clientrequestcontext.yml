@@ -119,7 +119,7 @@ methods:
           description: The object to be loaded.
           type: <xref uid="office!OfficeExtension.ClientObject:class" />
         - id: options
-          description: 'The key-value pairing of load options for the types, such as `{ "Workbook": "worksheets,tables",  "Worksheet": "tables",  "Tables": "name" }`'
+          description: 'The key-value pairing of load options for the types, such as  `{ "Workbook": "worksheets,tables",  "Worksheet": "tables",  "Tables": "name" }`'
           type: '{ [typeName: string]: string | string[] | <xref uid="office!OfficeExtension.LoadOption:interface" /> }'
         - id: maxDepth
           description: The maximum recursive depth.

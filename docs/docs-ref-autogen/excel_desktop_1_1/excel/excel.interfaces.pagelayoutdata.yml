@@ -251,7 +251,7 @@ properties:
     uid: excel!Excel.Interfaces.PageLayoutData#printQuality:member
     package: excel!
     fullName: printQuality
-    summary: Specifies a two-element array that contains both horizontal and vertical print quality values. The first element is the horizontal print quality, and the second element is the vertical print quality. Some printers may not support vertical print quality and the supported values may vary by printer.
+    summary: Specifies a two-element array that contains both horizontal and vertical print quality values.  The first element is the horizontal print quality, and the second element is the vertical print quality.  Some printers may not support vertical print quality and the supported values may vary by printer.
     remarks: '[API set: ExcelApiDesktop 1.1](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -290,7 +290,7 @@ properties:
     uid: excel!Excel.Interfaces.PageLayoutData#zoom:member
     package: excel!
     fullName: zoom
-    summary: The worksheet's print zoom options. The `PageLayoutZoomOptions` object must be set as a JSON object (use `x.zoom = {...}` instead of `x.zoom.scale = ...`<!-- -->).
+    summary: The worksheet's print zoom options.  The `PageLayoutZoomOptions` object must be set as a JSON object (use `x.zoom = {...}` instead of `x.zoom.scale = ...`<!-- -->).
     remarks: '[API set: ExcelApi 1.9](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false

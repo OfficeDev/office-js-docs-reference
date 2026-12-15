@@ -93,7 +93,7 @@ methods:
     uid: excel!Excel.PivotField#applyFilter:member(1)
     package: excel!
     fullName: applyFilter(filter)
-    summary: Sets one or more of the field's current PivotFilters and applies them to the field. If the provided filters are invalid or cannot be applied, an exception is thrown.
+    summary: Sets one or more of the field's current PivotFilters and applies them to the field.  If the provided filters are invalid or cannot be applied, an exception is thrown.
     remarks: '\[Api set: ExcelApi 1.12\]'
 
     isPreview: false
@@ -330,7 +330,7 @@ methods:
     uid: excel!Excel.PivotField#sortByValues:member(1)
     package: excel!
     fullName: sortByValues(sortBy, valuesHierarchy, pivotItemScope)
-    summary: Sorts the PivotField by specified values in a given scope. The scope defines which specific values will be used to sort when there are multiple values from the same DataPivotHierarchy.
+    summary: Sorts the PivotField by specified values in a given scope. The scope defines which specific values will be used to sort when  there are multiple values from the same DataPivotHierarchy.
     remarks: '\[Api set: ExcelApi 1.9\]'
 
     isPreview: false
@@ -354,7 +354,7 @@ methods:
     uid: excel!Excel.PivotField#sortByValues:member(2)
     package: excel!
     fullName: sortByValues(sortBy, valuesHierarchy, pivotItemScope)
-    summary: Sorts the PivotField by specified values in a given scope. The scope defines which specific values will be used to sort when there are multiple values from the same DataPivotHierarchy.
+    summary: Sorts the PivotField by specified values in a given scope. The scope defines which specific values will be used to sort when  there are multiple values from the same DataPivotHierarchy.
     remarks: '\[Api set: ExcelApi 1.9\]'
 
     isPreview: false

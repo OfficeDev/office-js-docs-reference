@@ -47,7 +47,7 @@ methods:
       content: 'requestUpdate(input: ContextMenuUpdaterData): Promise<void>;'
       parameters:
         - id: input
-          description: Represents the updates to be made to the context menu controls. Only the changes specified in the `control` parameter are made. Other context menu controls that aren't specified remain as is in the Office application.
+          description: Represents the updates to be made to the context menu controls. Only the changes specified in the `control` parameter are made.  Other context menu controls that aren't specified remain as is in the Office application.
           type: <xref uid="office!Office.ContextMenuUpdaterData:interface" />
       return:
         type: Promise&lt;void&gt;

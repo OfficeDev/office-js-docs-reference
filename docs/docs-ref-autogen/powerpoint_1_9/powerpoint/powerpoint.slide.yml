@@ -273,7 +273,7 @@ methods:
     uid: powerpoint!PowerPoint.Slide#getImageAsBase64:member(1)
     package: powerpoint!
     fullName: getImageAsBase64(options)
-    summary: Renders an image of the slide. The image is scaled to fit into the desired dimensions. If width and height aren't specified, the true size of the slide is used. If only one of either width or height is specified, the other will be calculated to preserve aspect ratio.
+    summary: Renders an image of the slide. The image is scaled to fit into the desired dimensions.  If width and height aren't specified, the true size of the slide is used. If only one  of either width or height is specified, the other will be calculated to preserve aspect ratio.
     remarks: |-
       [API set: PowerPointApi 1.8](/javascript/api/requirement-sets/powerpoint/powerpoint-api-requirement-sets)
 

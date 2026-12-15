@@ -43,7 +43,7 @@ properties:
     uid: word!Word.Interfaces.SelectionData#hasNoProofing:member
     package: word!
     fullName: hasNoProofing
-    summary: Returns whether the spelling and grammar checker ignores the selected text. If the selected text contains a mix of proofed and un-proofed content, this API returns `null`<!-- -->.
+    summary: Returns whether the spelling and grammar checker ignores the selected text.  If the selected text contains a mix of proofed and un-proofed content, this API returns `null`<!-- -->.
     remarks: '[API set: WordApiDesktop 1.4](/javascript/api/requirement-sets/word/word-api-requirement-sets)'
 
     isPreview: false

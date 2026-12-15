@@ -3,7 +3,7 @@ name: Excel.RangeAreas
 uid: excel!Excel.RangeAreas:class
 package: excel!
 fullName: Excel.RangeAreas
-summary: '`RangeAreas` represents a collection of one or more rectangular ranges in the same worksheet. To learn how to use discontiguous ranges, read [Work with multiple ranges simultaneously in Excel add-ins](https://learn.microsoft.com/office/dev/add-ins/excel/excel-add-ins-multiple-ranges)<!-- -->.'
+summary: '`RangeAreas` represents a collection of one or more rectangular ranges in the same worksheet.  To learn how to use discontiguous ranges, read [Work with multiple ranges simultaneously in Excel add-ins](https://learn.microsoft.com/office/dev/add-ins/excel/excel-add-ins-multiple-ranges)<!-- -->.'
 remarks: |-
   [API set: ExcelApi 1.9](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)
 
@@ -190,7 +190,7 @@ properties:
     uid: excel!Excel.RangeAreas#style:member
     package: excel!
     fullName: style
-    summary: Represents the style for all ranges in this `RangeAreas` object. If the styles of the cells are inconsistent, `null` will be returned. For custom styles, the style name will be returned. For built-in styles, a string representing a value in the `BuiltInStyle` enum will be returned.
+    summary: Represents the style for all ranges in this `RangeAreas` object.  If the styles of the cells are inconsistent, `null` will be returned.  For custom styles, the style name will be returned. For built-in styles, a string representing a value in the `BuiltInStyle` enum will be returned.
     remarks: '[API set: ExcelApi 1.9](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -267,7 +267,7 @@ methods:
     uid: excel!Excel.RangeAreas#clearOrResetContents:member(1)
     package: excel!
     fullName: clearOrResetContents()
-    summary: Clears the values of the cells in the ranges, with special consideration given to cells containing controls. If the ranges contain only blank values and controls set to their default value, then the values and control formatting are removed. Otherwise, this sets the cells with controls to their default value and clears the values of the other cells in the ranges.
+    summary: Clears the values of the cells in the ranges, with special consideration given to cells containing controls.  If the ranges contain only blank values and controls set to their default value, then the values and control formatting are removed.  Otherwise, this sets the cells with controls to their default value and clears the values of the other cells in the ranges.
     remarks: '[API set: ExcelApi 1.18](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -316,7 +316,7 @@ methods:
     uid: excel!Excel.RangeAreas#copyFrom:member(1)
     package: excel!
     fullName: copyFrom(sourceRange, copyType, skipBlanks, transpose)
-    summary: Copies cell data or formatting from the source range or `RangeAreas` to the current `RangeAreas`<!-- -->. The destination `RangeAreas` can be a different size than the source range or `RangeAreas`<!-- -->. The destination will be expanded automatically if it is smaller than the source.
+    summary: Copies cell data or formatting from the source range or `RangeAreas` to the current `RangeAreas`<!-- -->.  The destination `RangeAreas` can be a different size than the source range or `RangeAreas`<!-- -->. The destination will be expanded automatically if it is smaller than the source.
     remarks: |-
       [API set: ExcelApi 1.9](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)
 
@@ -361,7 +361,7 @@ methods:
     uid: excel!Excel.RangeAreas#copyFrom:member(2)
     package: excel!
     fullName: copyFrom(sourceRange, copyType, skipBlanks, transpose)
-    summary: Copies cell data or formatting from the source range or `RangeAreas` to the current `RangeAreas`<!-- -->. The destination `RangeAreas` can be a different size than the source range or `RangeAreas`<!-- -->. The destination will be expanded automatically if it is smaller than the source.
+    summary: Copies cell data or formatting from the source range or `RangeAreas` to the current `RangeAreas`<!-- -->.  The destination `RangeAreas` can be a different size than the source range or `RangeAreas`<!-- -->. The destination will be expanded automatically if it is smaller than the source.
     remarks: '[API set: ExcelApi 1.9](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -434,7 +434,7 @@ methods:
     uid: excel!Excel.RangeAreas#getIntersectionOrNullObject:member(1)
     package: excel!
     fullName: getIntersectionOrNullObject(anotherRange)
-    summary: Returns the `RangeAreas` object that represents the intersection of the given ranges or `RangeAreas`<!-- -->. If no intersection is found, then this method returns an object with its `isNullObject` property set to `true`<!-- -->. For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
+    summary: Returns the `RangeAreas` object that represents the intersection of the given ranges or `RangeAreas`<!-- -->.  If no intersection is found, then this method returns an object with its `isNullObject` property set to `true`<!-- -->.  For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
     remarks: '[API set: ExcelApi 1.9](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -515,7 +515,7 @@ methods:
     uid: excel!Excel.RangeAreas#getSpecialCellsOrNullObject:member(1)
     package: excel!
     fullName: getSpecialCellsOrNullObject(cellType, cellValueType)
-    summary: Returns a `RangeAreas` object that represents all the cells that match the specified type and value. If no special cells are found that match the criteria, then this method returns an object with its `isNullObject` property set to `true`<!-- -->. For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
+    summary: Returns a `RangeAreas` object that represents all the cells that match the specified type and value.  If no special cells are found that match the criteria, then this method returns an object with its `isNullObject` property set to `true`<!-- -->.  For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
     remarks: '[API set: ExcelApi 1.9](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -536,7 +536,7 @@ methods:
     uid: excel!Excel.RangeAreas#getSpecialCellsOrNullObject:member(2)
     package: excel!
     fullName: getSpecialCellsOrNullObject(cellType, cellValueType)
-    summary: Returns a `RangeAreas` object that represents all the cells that match the specified type and value. If no special cells are found that match the criteria, then this method returns an object with its `isNullObject` property set to `true`<!-- -->. For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
+    summary: Returns a `RangeAreas` object that represents all the cells that match the specified type and value.  If no special cells are found that match the criteria, then this method returns an object with its `isNullObject` property set to `true`<!-- -->.  For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
     remarks: '[API set: ExcelApi 1.9](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -575,7 +575,7 @@ methods:
     uid: excel!Excel.RangeAreas#getUsedRangeAreas:member(1)
     package: excel!
     fullName: getUsedRangeAreas(valuesOnly)
-    summary: Returns the used `RangeAreas` that comprises all the used areas of individual rectangular ranges in the `RangeAreas` object. If there are no used cells within the `RangeAreas`<!-- -->, the `ItemNotFound` error will be thrown.
+    summary: Returns the used `RangeAreas` that comprises all the used areas of individual rectangular ranges in the `RangeAreas` object.  If there are no used cells within the `RangeAreas`<!-- -->, the `ItemNotFound` error will be thrown.
     remarks: '[API set: ExcelApi 1.9](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -593,7 +593,7 @@ methods:
     uid: excel!Excel.RangeAreas#getUsedRangeAreasOrNullObject:member(1)
     package: excel!
     fullName: getUsedRangeAreasOrNullObject(valuesOnly)
-    summary: Returns the used `RangeAreas` that comprises all the used areas of individual rectangular ranges in the `RangeAreas` object. If there are no used cells within the `RangeAreas`<!-- -->, then this method returns an object with its `isNullObject` property set to `true`<!-- -->. For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
+    summary: Returns the used `RangeAreas` that comprises all the used areas of individual rectangular ranges in the `RangeAreas` object.  If there are no used cells within the `RangeAreas`<!-- -->, then this method returns an object with its `isNullObject` property set to `true`<!-- -->.  For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
     remarks: '[API set: ExcelApi 1.9](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false

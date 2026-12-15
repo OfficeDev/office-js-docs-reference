@@ -13,7 +13,7 @@ remarks: |-
 
   **States**
 
-  <table> <tr> <th>State</th> <th>Editable?</th> <th>Viewable?</th> </tr> <tr> <td>Appointment Organizer - Compose Series</td> <td>Yes (setAsync)</td> <td>Yes (getAsync)</td> </tr> <tr> <td>Appointment Organizer - Compose Instance</td> <td>No (setAsync returns error)</td> <td>Yes (getAsync)</td> </tr> <tr> <td>Appointment Attendee - Read Series</td> <td>No (setAsync not available)</td> <td>Yes (item.recurrence)</td> </tr> <tr> <td>Appointment Attendee - Read Instance</td> <td>No (setAsync not available)</td> <td>Yes (item.recurrence)</td> </tr> <tr> <td>Meeting Request - Read Series</td> <td>No (setAsync not available)</td> <td>Yes (item.recurrence)</td> </tr> <tr> <td>Meeting Request - Read Instance</td> <td>No (setAsync not available)</td> <td>Yes (item.recurrence)</td> </tr> </table>
+  <table>  <tr>  <th>State</th>  <th>Editable?</th>  <th>Viewable?</th>  </tr>  <tr>  <td>Appointment Organizer - Compose Series</td>  <td>Yes (setAsync)</td>  <td>Yes (getAsync)</td>  </tr>  <tr>  <td>Appointment Organizer - Compose Instance</td>  <td>No (setAsync returns error)</td>  <td>Yes (getAsync)</td>  </tr>  <tr>  <td>Appointment Attendee - Read Series</td>  <td>No (setAsync not available)</td>  <td>Yes (item.recurrence)</td>  </tr>  <tr>  <td>Appointment Attendee - Read Instance</td>  <td>No (setAsync not available)</td>  <td>Yes (item.recurrence)</td>  </tr>  <tr>  <td>Meeting Request - Read Series</td>  <td>No (setAsync not available)</td>  <td>Yes (item.recurrence)</td>  </tr>  <tr>  <td>Meeting Request - Read Instance</td>  <td>No (setAsync not available)</td>  <td>Yes (item.recurrence)</td>  </tr> </table>
 
   #### Used by
 
@@ -140,10 +140,10 @@ methods:
       content: 'getAsync(options: Office.AsyncContextOptions, callback?: (asyncResult: Office.AsyncResult<Recurrence>) => void): void;'
       parameters:
         - id: options
-          description: 'An object literal that contains one or more of the following properties:- `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.'
+          description: 'An object literal that contains one or more of the following properties:-  `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.'
           type: <xref uid="office!Office.AsyncContextOptions:interface" />
         - id: callback
-          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter, `asyncResult`<!-- -->, which is an `Office.AsyncResult` object. The `value` property of the result is a `Recurrence` object.
+          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter,  `asyncResult`<!-- -->, which is an `Office.AsyncResult` object. The `value` property of the result is a `Recurrence` object.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;<xref uid="outlook!Office.Recurrence:interface" />&gt;) =&gt; void'
       return:
         type: void
@@ -169,7 +169,7 @@ methods:
       content: 'getAsync(callback?: (asyncResult: Office.AsyncResult<Recurrence>) => void): void;'
       parameters:
         - id: callback
-          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter, `asyncResult`<!-- -->, which is an `Office.AsyncResult` object. The `value` property of the result is a `Recurrence` object.
+          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter,  `asyncResult`<!-- -->, which is an `Office.AsyncResult` object. The `value` property of the result is a `Recurrence` object.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;<xref uid="outlook!Office.Recurrence:interface" />&gt;) =&gt; void'
       return:
         type: void
@@ -244,10 +244,10 @@ methods:
           description: A recurrence object.
           type: <xref uid="outlook!Office.Recurrence:interface" />
         - id: options
-          description: 'An object literal that contains one or more of the following properties:- `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.'
+          description: 'An object literal that contains one or more of the following properties:-  `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.'
           type: <xref uid="office!Office.AsyncContextOptions:interface" />
         - id: callback
-          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter, `asyncResult`<!-- -->, which is an `Office.AsyncResult` object.
+          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter,  `asyncResult`<!-- -->, which is an `Office.AsyncResult` object.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;void&gt;) =&gt; void'
       return:
         type: void
@@ -283,7 +283,7 @@ methods:
           description: A recurrence object.
           type: <xref uid="outlook!Office.Recurrence:interface" />
         - id: callback
-          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter, `asyncResult`<!-- -->, which is an `Office.AsyncResult` object.
+          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter,  `asyncResult`<!-- -->, which is an `Office.AsyncResult` object.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;void&gt;) =&gt; void'
       return:
         type: void

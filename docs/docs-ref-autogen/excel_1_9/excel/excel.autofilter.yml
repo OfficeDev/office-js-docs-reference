@@ -3,7 +3,7 @@ name: Excel.AutoFilter
 uid: excel!Excel.AutoFilter:class
 package: excel!
 fullName: Excel.AutoFilter
-summary: Represents the `AutoFilter` object. AutoFilter turns the values in Excel column into specific filters based on the cell contents.
+summary: Represents the `AutoFilter` object.  AutoFilter turns the values in Excel column into specific filters based on the cell contents.
 remarks: |-
   [API set: ExcelApi 1.9](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)
 
@@ -148,7 +148,7 @@ methods:
     uid: excel!Excel.AutoFilter#getRangeOrNullObject:member(1)
     package: excel!
     fullName: getRangeOrNullObject()
-    summary: Returns the `Range` object that represents the range to which the AutoFilter applies. If there is no `Range` object associated with the AutoFilter, then this method returns an object with its `isNullObject` property set to `true`<!-- -->. For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
+    summary: Returns the `Range` object that represents the range to which the AutoFilter applies.  If there is no `Range` object associated with the AutoFilter, then this method returns an object with its `isNullObject` property set to `true`<!-- -->.  For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
     remarks: '[API set: ExcelApi 1.9](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
