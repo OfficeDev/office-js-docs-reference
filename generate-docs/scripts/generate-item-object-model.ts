@@ -494,6 +494,7 @@ function extractEventDescription(docComment: string): string {
     let text = cleaned
         .replace(/\{@link\s+[^|}]+\|\s*([^}]+)\}/g, "$1")
         .replace(/\{@link\s+[^}]+\}/g, "")
+        .replace(/\s+/g, " ")
         .trim();
 
     // Extract the first sentence (up to the first period followed by whitespace or end).
