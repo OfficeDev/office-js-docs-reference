@@ -53,7 +53,7 @@ fields:
     uid: excel!Excel.ClearApplyTo.resetContents:member
     package: excel!
     summary: |-
-      Sets all cells in the range to their default state. Cells with cell controls are set to the default value defined by each control. Cells without cell controls are set to blank.
+      Sets all cells in the range to their default state.  Cells with cell controls are set to the default value defined by each control.  Cells without cell controls are set to blank.
 
       * \[Api set: ExcelApi 1.18\]
     value: '"ResetContents"'

@@ -279,7 +279,7 @@ properties:
     uid: excel!Excel.Interfaces.PageLayoutLoadOptions#zoom:member
     package: excel!
     fullName: zoom
-    summary: The worksheet's print zoom options. The `PageLayoutZoomOptions` object must be set as a JSON object (use `x.zoom = {...}` instead of `x.zoom.scale = ...`<!-- -->).
+    summary: The worksheet's print zoom options.  The `PageLayoutZoomOptions` object must be set as a JSON object (use `x.zoom = {...}` instead of `x.zoom.scale = ...`<!-- -->).
     remarks: '[API set: ExcelApi 1.9](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false

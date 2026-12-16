@@ -45,7 +45,7 @@ properties:
     uid: excel!Excel.Interfaces.SlicerCollectionLoadOptions#height:member
     package: excel!
     fullName: height
-    summary: 'For EACH ITEM in the collection: Specifies the height, in points, of the slicer. Throws an `InvalidArgument` exception when set with a negative value or zero as an input.'
+    summary: 'For EACH ITEM in the collection: Specifies the height, in points, of the slicer.  Throws an `InvalidArgument` exception when set with a negative value or zero as an input.'
     remarks: '[API set: ExcelApi 1.10](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -84,7 +84,7 @@ properties:
     uid: excel!Excel.Interfaces.SlicerCollectionLoadOptions#left:member
     package: excel!
     fullName: left
-    summary: 'For EACH ITEM in the collection: Represents the distance, in points, from the left side of the slicer to the left of the worksheet. Throws an `InvalidArgument` error when set with a negative value as an input.'
+    summary: 'For EACH ITEM in the collection: Represents the distance, in points, from the left side of the slicer to the left of the worksheet.  Throws an `InvalidArgument` error when set with a negative value as an input.'
     remarks: '[API set: ExcelApi 1.10](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -110,7 +110,7 @@ properties:
     uid: excel!Excel.Interfaces.SlicerCollectionLoadOptions#sortBy:member
     package: excel!
     fullName: sortBy
-    summary: 'For EACH ITEM in the collection: Specifies the sort order of the items in the slicer. Possible values are: "DataSourceOrder", "Ascending", "Descending".'
+    summary: 'For EACH ITEM in the collection: Specifies the sort order of the items in the slicer.  Possible values are: "DataSourceOrder", "Ascending", "Descending".'
     remarks: '[API set: ExcelApi 1.10](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -123,7 +123,7 @@ properties:
     uid: excel!Excel.Interfaces.SlicerCollectionLoadOptions#style:member
     package: excel!
     fullName: style
-    summary: 'For EACH ITEM in the collection: Constant value that represents the slicer style. Possible values are: "SlicerStyleLight1" through "SlicerStyleLight6", "TableStyleOther1" through "TableStyleOther2", "SlicerStyleDark1" through "SlicerStyleDark6". A custom user-defined style present in the workbook can also be specified.'
+    summary: 'For EACH ITEM in the collection: Constant value that represents the slicer style.  Possible values are: "SlicerStyleLight1" through "SlicerStyleLight6", "TableStyleOther1" through "TableStyleOther2", "SlicerStyleDark1" through "SlicerStyleDark6". A custom user-defined style present in the workbook can also be specified.'
     remarks: '[API set: ExcelApi 1.10](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -136,7 +136,7 @@ properties:
     uid: excel!Excel.Interfaces.SlicerCollectionLoadOptions#top:member
     package: excel!
     fullName: top
-    summary: 'For EACH ITEM in the collection: Represents the distance, in points, from the top edge of the slicer to the top of the worksheet. Throws an `InvalidArgument` error when set with a negative value as an input.'
+    summary: 'For EACH ITEM in the collection: Represents the distance, in points, from the top edge of the slicer to the top of the worksheet.  Throws an `InvalidArgument` error when set with a negative value as an input.'
     remarks: '[API set: ExcelApi 1.10](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -149,7 +149,7 @@ properties:
     uid: excel!Excel.Interfaces.SlicerCollectionLoadOptions#width:member
     package: excel!
     fullName: width
-    summary: 'For EACH ITEM in the collection: Represents the width, in points, of the slicer. Throws an `InvalidArgument` error when set with a negative value or zero as an input.'
+    summary: 'For EACH ITEM in the collection: Represents the width, in points, of the slicer.  Throws an `InvalidArgument` error when set with a negative value or zero as an input.'
     remarks: '[API set: ExcelApi 1.10](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false

@@ -307,7 +307,7 @@ properties:
     uid: excel!Excel.PageLayout#printQuality:member
     package: excel!
     fullName: printQuality
-    summary: Specifies a two-element array that contains both horizontal and vertical print quality values. The first element is the horizontal print quality, and the second element is the vertical print quality. Some printers may not support vertical print quality and the supported values may vary by printer.
+    summary: Specifies a two-element array that contains both horizontal and vertical print quality values.  The first element is the horizontal print quality, and the second element is the vertical print quality.  Some printers may not support vertical print quality and the supported values may vary by printer.
     remarks: '[API set: ExcelApiDesktop 1.1](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -346,7 +346,7 @@ properties:
     uid: excel!Excel.PageLayout#zoom:member
     package: excel!
     fullName: zoom
-    summary: The worksheet's print zoom options. The `PageLayoutZoomOptions` object must be set as a JSON object (use `x.zoom = {...}` instead of `x.zoom.scale = ...`<!-- -->).
+    summary: The worksheet's print zoom options.  The `PageLayoutZoomOptions` object must be set as a JSON object (use `x.zoom = {...}` instead of `x.zoom.scale = ...`<!-- -->).
     remarks: |-
       [API set: ExcelApi 1.9](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)
 
@@ -387,7 +387,7 @@ methods:
     uid: excel!Excel.PageLayout#getPrintAreaOrNullObject:member(1)
     package: excel!
     fullName: getPrintAreaOrNullObject()
-    summary: Gets the `RangeAreas` object, comprising one or more rectangular ranges, that represents the print area for the worksheet. If there is no print area, then this method returns an object with its `isNullObject` property set to `true`<!-- -->. For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
+    summary: Gets the `RangeAreas` object, comprising one or more rectangular ranges, that represents the print area for the worksheet.  If there is no print area, then this method returns an object with its `isNullObject` property set to `true`<!-- -->.  For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
     remarks: '[API set: ExcelApi 1.9](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -415,7 +415,7 @@ methods:
     uid: excel!Excel.PageLayout#getPrintTitleColumnsOrNullObject:member(1)
     package: excel!
     fullName: getPrintTitleColumnsOrNullObject()
-    summary: Gets the range object representing the title columns. If not set, then this method returns an object with its `isNullObject` property set to `true`<!-- -->. For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
+    summary: Gets the range object representing the title columns.  If not set, then this method returns an object with its `isNullObject` property set to `true`<!-- -->.  For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
     remarks: '[API set: ExcelApi 1.9](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -443,7 +443,7 @@ methods:
     uid: excel!Excel.PageLayout#getPrintTitleRowsOrNullObject:member(1)
     package: excel!
     fullName: getPrintTitleRowsOrNullObject()
-    summary: Gets the range object representing the title rows. If not set, then this method returns an object with its `isNullObject` property set to `true`<!-- -->. For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
+    summary: Gets the range object representing the title rows.  If not set, then this method returns an object with its `isNullObject` property set to `true`<!-- -->.  For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
     remarks: '[API set: ExcelApi 1.9](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false

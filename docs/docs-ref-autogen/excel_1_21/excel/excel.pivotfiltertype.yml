@@ -13,7 +13,7 @@ fields:
     uid: excel!Excel.PivotFilterType.date:member
     package: excel!
     summary: |-
-      Filters PivotItems with a date in place of a label. Note: A PivotField cannot simultaneously have a label filter and a date filter applied.
+      Filters PivotItems with a date in place of a label.  Note: A PivotField cannot simultaneously have a label filter and a date filter applied.
 
       * \[Api set: ExcelApi 1.12\]
     value: '"Date"'
@@ -21,7 +21,7 @@ fields:
     uid: excel!Excel.PivotFilterType.label:member
     package: excel!
     summary: |-
-      Filters PivotItems based on their labels. Note: A PivotField cannot simultaneously have a label filter and a date filter applied.
+      Filters PivotItems based on their labels.  Note: A PivotField cannot simultaneously have a label filter and a date filter applied.
 
       * \[Api set: ExcelApi 1.12\]
     value: '"Label"'

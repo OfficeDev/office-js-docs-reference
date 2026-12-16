@@ -3,7 +3,7 @@ name: Excel.Workbook
 uid: excel!Excel.Workbook:class
 package: excel!
 fullName: Excel.Workbook
-summary: Workbook is the top level object which contains related workbook objects such as worksheets, tables, and ranges. To learn more about the workbook object model, read [Work with workbooks using the Excel JavaScript API](https://learn.microsoft.com/office/dev/add-ins/excel/excel-add-ins-workbooks)<!-- -->.
+summary: Workbook is the top level object which contains related workbook objects such as worksheets, tables, and ranges.  To learn more about the workbook object model, read [Work with workbooks using the Excel JavaScript API](https://learn.microsoft.com/office/dev/add-ins/excel/excel-add-ins-workbooks)<!-- -->.
 remarks: |-
   [API set: ExcelApi 1.1](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)
 
@@ -89,7 +89,7 @@ properties:
     uid: excel!Excel.Workbook#chartDataPointTrack:member
     package: excel!
     fullName: chartDataPointTrack
-    summary: True if all charts in the workbook are tracking the actual data points to which they are attached. False if the charts track the index of the data points.
+    summary: True if all charts in the workbook are tracking the actual data points to which they are attached.  False if the charts track the index of the data points.
     remarks: '[API set: ExcelApi 1.9](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -225,7 +225,7 @@ properties:
     uid: excel!Excel.Workbook#isDirty:member
     package: excel!
     fullName: isDirty
-    summary: Specifies if changes have been made since the workbook was last saved. You can set this property to `true` if you want to close a modified workbook without either saving it or being prompted to save it.
+    summary: Specifies if changes have been made since the workbook was last saved.  You can set this property to `true` if you want to close a modified workbook without either saving it or being prompted to save it.
     remarks: '[API set: ExcelApi 1.9](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -605,7 +605,7 @@ properties:
     uid: excel!Excel.Workbook#usePrecisionAsDisplayed:member
     package: excel!
     fullName: usePrecisionAsDisplayed
-    summary: True if calculations in this workbook will be done using only the precision of the numbers as they're displayed. Data will permanently lose accuracy when switching this property from `false` to `true`<!-- -->.
+    summary: True if calculations in this workbook will be done using only the precision of the numbers as they're displayed.  Data will permanently lose accuracy when switching this property from `false` to `true`<!-- -->.
     remarks: '[API set: ExcelApi 1.9](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -762,7 +762,7 @@ methods:
     uid: excel!Excel.Workbook#getActiveChartOrNullObject:member(1)
     package: excel!
     fullName: getActiveChartOrNullObject()
-    summary: Gets the currently active chart in the workbook. If there is no active chart, then this method returns an object with its `isNullObject` property set to `true`<!-- -->. For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
+    summary: Gets the currently active chart in the workbook.  If there is no active chart, then this method returns an object with its `isNullObject` property set to `true`<!-- -->.  For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
     remarks: '[API set: ExcelApi 1.9](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -776,7 +776,7 @@ methods:
     uid: excel!Excel.Workbook#getActiveShape:member(1)
     package: excel!
     fullName: getActiveShape()
-    summary: Gets the active shape in the workbook. Throws an `ItemNotFound` error if there is no active shape.
+    summary: Gets the active shape in the workbook.  Throws an `ItemNotFound` error if there is no active shape.
     remarks: '[API set: ExcelApi 1.19](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -790,7 +790,7 @@ methods:
     uid: excel!Excel.Workbook#getActiveShapeOrNullObject:member(1)
     package: excel!
     fullName: getActiveShapeOrNullObject()
-    summary: Gets the active shape in the workbook. If there is no active shape, then this method returns an object with its `isNullObject` property set to `true`<!-- -->. For more information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
+    summary: Gets the active shape in the workbook.  If there is no active shape, then this method returns an object with its `isNullObject` property set to `true`<!-- -->.  For more information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
     remarks: |-
       [API set: ExcelApi 1.19](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)
 
@@ -846,7 +846,7 @@ methods:
     uid: excel!Excel.Workbook#getActiveSlicerOrNullObject:member(1)
     package: excel!
     fullName: getActiveSlicerOrNullObject()
-    summary: Gets the currently active slicer in the workbook. If there is no active slicer, then this method returns an object with its `isNullObject` property set to `true`<!-- -->. For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
+    summary: Gets the currently active slicer in the workbook.  If there is no active slicer, then this method returns an object with its `isNullObject` property set to `true`<!-- -->.  For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
     remarks: '[API set: ExcelApi 1.10](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -860,7 +860,7 @@ methods:
     uid: excel!Excel.Workbook#getIsActiveCollabSession:member(1)
     package: excel!
     fullName: getIsActiveCollabSession()
-    summary: Returns `true` if the workbook is being edited by multiple users (through co-authoring). Please be aware there might be some delay between when the workbook status changes and when the changes are reflected on the result of the method.
+    summary: Returns `true` if the workbook is being edited by multiple users (through co-authoring).  Please be aware there might be some delay between when the workbook status changes and when the changes are reflected on the result of the method.
     remarks: '[API set: ExcelApi 1.9](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false

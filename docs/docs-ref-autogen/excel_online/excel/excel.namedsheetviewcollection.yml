@@ -64,7 +64,7 @@ methods:
     uid: excel!Excel.NamedSheetViewCollection#enterTemporary:member(1)
     package: excel!
     fullName: enterTemporary()
-    summary: Creates and activates a new temporary sheet view. Temporary views are removed when closing the application, exiting the temporary view with the exit method, or switching to another sheet view. The temporary sheet view can also be accessed with the empty string (""), if the temporary view exists.
+    summary: Creates and activates a new temporary sheet view.  Temporary views are removed when closing the application, exiting the temporary view with the exit method, or switching to another sheet view.  The temporary sheet view can also be accessed with the empty string (""), if the temporary view exists.
     remarks: '[API set: ExcelApiOnline 1.1](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -106,7 +106,7 @@ methods:
     uid: excel!Excel.NamedSheetViewCollection#getCount:member(1)
     package: excel!
     fullName: getCount()
-    summary: Gets the number of sheet views in this worksheet. Includes the temporary sheet view if it exists.
+    summary: Gets the number of sheet views in this worksheet.  Includes the temporary sheet view if it exists.
     remarks: '[API set: ExcelApiOnline 1.1](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false

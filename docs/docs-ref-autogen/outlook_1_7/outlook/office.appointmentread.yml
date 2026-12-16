@@ -768,13 +768,13 @@ methods:
           description: The event that should invoke the handler.
           type: <xref uid="office!Office.EventType:enum" /> | string
         - id: handler
-          description: The function to handle the event. The function must accept a single parameter, which is an object literal. The `type` property on the parameter will match the `eventType` parameter passed to `addHandlerAsync`<!-- -->.
+          description: The function to handle the event. The function must accept a single parameter, which is an object literal.  The `type` property on the parameter will match the `eventType` parameter passed to `addHandlerAsync`<!-- -->.
           type: any
         - id: options
-          description: 'An object literal that contains one or more of the following properties:- `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.'
+          description: 'An object literal that contains one or more of the following properties:-  `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.'
           type: <xref uid="office!Office.AsyncContextOptions:interface" />
         - id: callback
-          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter, `asyncResult`<!-- -->, which is an `Office.AsyncResult` object.
+          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter,  `asyncResult`<!-- -->, which is an `Office.AsyncResult` object.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;void&gt;) =&gt; void'
       return:
         type: void
@@ -802,10 +802,10 @@ methods:
           description: The event that should invoke the handler.
           type: <xref uid="office!Office.EventType:enum" /> | string
         - id: handler
-          description: The function to handle the event. The function must accept a single parameter, which is an object literal. The `type` property on the parameter will match the `eventType` parameter passed to `addHandlerAsync`<!-- -->.
+          description: The function to handle the event. The function must accept a single parameter, which is an object literal.  The `type` property on the parameter will match the `eventType` parameter passed to `addHandlerAsync`<!-- -->.
           type: any
         - id: callback
-          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter, `asyncResult`<!-- -->, which is an `Office.AsyncResult` object.
+          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter,  `asyncResult`<!-- -->, which is an `Office.AsyncResult` object.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;void&gt;) =&gt; void'
       return:
         type: void
@@ -883,7 +883,7 @@ methods:
       content: 'displayReplyAllForm(formData: string | ReplyFormData): void;'
       parameters:
         - id: formData
-          description: A string that contains text and HTML and that represents the body of the reply form. The string is limited to 32 KB OR a [ReplyFormData](xref:outlook!Office.ReplyFormData:interface) object that contains body or attachment data and a callback function.
+          description: A string that contains text and HTML and that represents the body of the reply form. The string is limited to 32 KB  OR a [ReplyFormData](xref:outlook!Office.ReplyFormData:interface) object that contains body or attachment data and a callback function.
           type: string | <xref uid="outlook!Office.ReplyFormData:interface" />
       return:
         type: void
@@ -961,7 +961,7 @@ methods:
       content: 'displayReplyForm(formData: string | ReplyFormData): void;'
       parameters:
         - id: formData
-          description: A string that contains text and HTML and that represents the body of the reply form. The string is limited to 32 KB OR a [ReplyFormData](xref:outlook!Office.ReplyFormData:interface) object that contains body or attachment data and a callback function.
+          description: A string that contains text and HTML and that represents the body of the reply form. The string is limited to 32 KB  OR a [ReplyFormData](xref:outlook!Office.ReplyFormData:interface) object that contains body or attachment data and a callback function.
           type: string | <xref uid="outlook!Office.ReplyFormData:interface" />
       return:
         type: void
@@ -1229,10 +1229,10 @@ methods:
       content: 'loadCustomPropertiesAsync(callback: (asyncResult: Office.AsyncResult<CustomProperties>) => void, userContext?: any): void;'
       parameters:
         - id: callback
-          description: When the method completes, the function passed in the `callback` parameter is called with a single parameter of type `Office.AsyncResult`<!-- -->.
+          description: When the method completes, the function passed in the `callback` parameter is called with a single parameter of  type `Office.AsyncResult`<!-- -->.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;<xref uid="outlook!Office.CustomProperties:interface" />&gt;) =&gt; void'
         - id: userContext
-          description: Optional. Developers can provide any object they wish to access in the callback function. This object can be accessed by the `asyncResult.asyncContext` property in the callback function.
+          description: Optional. Developers can provide any object they wish to access in the callback function.  This object can be accessed by the `asyncResult.asyncContext` property in the callback function.
           type: any
       return:
         type: void
@@ -1260,10 +1260,10 @@ methods:
           description: The event that should revoke the handler.
           type: <xref uid="office!Office.EventType:enum" /> | string
         - id: options
-          description: 'An object literal that contains one or more of the following properties:- `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.'
+          description: 'An object literal that contains one or more of the following properties:-  `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.'
           type: <xref uid="office!Office.AsyncContextOptions:interface" />
         - id: callback
-          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter, `asyncResult`<!-- -->, which is an `Office.AsyncResult` object.
+          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter,  `asyncResult`<!-- -->, which is an `Office.AsyncResult` object.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;void&gt;) =&gt; void'
       return:
         type: void
@@ -1304,7 +1304,7 @@ methods:
           description: The event that should revoke the handler.
           type: <xref uid="office!Office.EventType:enum" /> | string
         - id: callback
-          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter, `asyncResult`<!-- -->, which is an `Office.AsyncResult` object.
+          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter,  `asyncResult`<!-- -->, which is an `Office.AsyncResult` object.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;void&gt;) =&gt; void'
       return:
         type: void

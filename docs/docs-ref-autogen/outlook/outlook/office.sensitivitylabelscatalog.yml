@@ -47,10 +47,10 @@ methods:
       content: 'getAsync(options: Office.AsyncContextOptions, callback: (asyncResult: Office.AsyncResult<SensitivityLabelDetails[]>) => void): void;'
       parameters:
         - id: options
-          description: 'An object literal that contains one or more of the following properties:- `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.'
+          description: 'An object literal that contains one or more of the following properties:-  `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.'
           type: <xref uid="office!Office.AsyncContextOptions:interface" />
         - id: callback
-          description: When the method completes, the function passed in the `callback` parameter is called with a single parameter, `asyncResult`<!-- -->, which is an `Office.AsyncResult` object. The available sensitivity labels and their properties are returned in the `asyncResult.value` property.
+          description: When the method completes, the function passed in the `callback` parameter is called with a single parameter, `asyncResult`<!-- -->,  which is an `Office.AsyncResult` object. The available sensitivity labels and their properties are returned in the  `asyncResult.value` property.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;<xref uid="outlook!Office.SensitivityLabelDetails:interface" />[]&gt;) =&gt; void'
       return:
         type: void
@@ -102,7 +102,7 @@ methods:
       content: 'getAsync(callback: (asyncResult: Office.AsyncResult<SensitivityLabelDetails[]>) => void): void;'
       parameters:
         - id: callback
-          description: When the method completes, the function passed in the `callback` parameter is called with a single parameter, `asyncResult`<!-- -->, which is an `Office.AsyncResult` object. The available sensitivity labels and their properties are returned in the `asyncResult.value` property.
+          description: When the method completes, the function passed in the `callback` parameter is called with a single parameter, `asyncResult`<!-- -->,  which is an `Office.AsyncResult` object. The available sensitivity labels and their properties are returned in the  `asyncResult.value` property.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;<xref uid="outlook!Office.SensitivityLabelDetails:interface" />[]&gt;) =&gt; void'
       return:
         type: void
@@ -131,10 +131,10 @@ methods:
       content: 'getIsEnabledAsync(options: Office.AsyncContextOptions, callback: (asyncResult: Office.AsyncResult<boolean>) => void): void;'
       parameters:
         - id: options
-          description: 'An object literal that contains one or more of the following properties:- `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.'
+          description: 'An object literal that contains one or more of the following properties:-  `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.'
           type: <xref uid="office!Office.AsyncContextOptions:interface" />
         - id: callback
-          description: When the method completes, the function passed in the `callback` parameter is called with a single parameter, `asyncResult`<!-- -->, which is an `Office.AsyncResult` object. The status of the catalog of sensitivity labels is returned in the `asyncResult.value` property.
+          description: When the method completes, the function passed in the `callback` parameter is called with a single parameter, `asyncResult`<!-- -->,  which is an `Office.AsyncResult` object. The status of the catalog of sensitivity labels is returned in the `asyncResult.value` property.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;boolean&gt;) =&gt; void'
       return:
         type: void
@@ -178,7 +178,7 @@ methods:
       content: 'getIsEnabledAsync(callback: (asyncResult: Office.AsyncResult<boolean>) => void): void;'
       parameters:
         - id: callback
-          description: When the method completes, the function passed in the `callback` parameter is called with a single parameter, `asyncResult`<!-- -->, which is an `Office.AsyncResult` object. The status of the catalog of sensitivity labels is returned in the `asyncResult.value` property.
+          description: When the method completes, the function passed in the `callback` parameter is called with a single parameter, `asyncResult`<!-- -->,  which is an `Office.AsyncResult` object. The status of the catalog of sensitivity labels is returned in the `asyncResult.value` property.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;boolean&gt;) =&gt; void'
       return:
         type: void

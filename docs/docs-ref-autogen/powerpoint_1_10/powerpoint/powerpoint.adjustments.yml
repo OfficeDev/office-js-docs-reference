@@ -46,7 +46,7 @@ methods:
     uid: powerpoint!PowerPoint.Adjustments#get:member(1)
     package: powerpoint!
     fullName: get(index)
-    summary: Gets the adjustment value at the specified zero-based index. Throws an `InvalidArgument` exception when the index is out of range.
+    summary: Gets the adjustment value at the specified zero-based index.  Throws an `InvalidArgument` exception when the index is out of range.
     remarks: '[API set: PowerPointApi 1.10](/javascript/api/requirement-sets/powerpoint/powerpoint-api-requirement-sets)'
 
     isPreview: false
@@ -126,7 +126,7 @@ methods:
     uid: powerpoint!PowerPoint.Adjustments#set:member(1)
     package: powerpoint!
     fullName: set(index, value)
-    summary: Sets the adjustment value at the specified zero-based index. Throws an `InvalidArgument` exception when the index is out of range.
+    summary: Sets the adjustment value at the specified zero-based index.  Throws an `InvalidArgument` exception when the index is out of range.
     remarks: '[API set: PowerPointApi 1.10](/javascript/api/requirement-sets/powerpoint/powerpoint-api-requirement-sets)'
 
     isPreview: false

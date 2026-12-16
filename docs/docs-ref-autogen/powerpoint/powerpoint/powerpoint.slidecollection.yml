@@ -103,7 +103,7 @@ methods:
     uid: powerpoint!PowerPoint.SlideCollection#exportAsBase64Presentation:member(1)
     package: powerpoint!
     fullName: exportAsBase64Presentation(values)
-    summary: Exports one or more slides found in this collection to their own presentation file, returned as Base64-encoded data. Throws an `InvalidArgument` exception if provided slide IDs or `Slide` objects are not found in this collection.
+    summary: Exports one or more slides found in this collection to their own presentation file, returned as Base64-encoded data.  Throws an `InvalidArgument` exception if provided slide IDs or `Slide` objects are not found in this collection.
     remarks: '[API set: PowerPointApi 1.10](/javascript/api/requirement-sets/powerpoint/powerpoint-api-requirement-sets)'
 
     isPreview: false
@@ -153,7 +153,7 @@ methods:
     uid: powerpoint!PowerPoint.SlideCollection#getItemAt:member(1)
     package: powerpoint!
     fullName: getItemAt(index)
-    summary: Gets a slide using its zero-based index in the collection. Slides are stored in the same order as they are shown in the presentation.
+    summary: Gets a slide using its zero-based index in the collection. Slides are stored in the same order as they  are shown in the presentation.
     remarks: |-
       [API set: PowerPointApi 1.2](/javascript/api/requirement-sets/powerpoint/powerpoint-api-requirement-sets)
 
@@ -199,7 +199,7 @@ methods:
     uid: powerpoint!PowerPoint.SlideCollection#getItemOrNullObject:member(1)
     package: powerpoint!
     fullName: getItemOrNullObject(id)
-    summary: Gets a slide using its unique ID. If such a slide doesn't exist, an object with an `isNullObject` property set to true is returned. For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
+    summary: Gets a slide using its unique ID. If such a slide doesn't exist, an object with an `isNullObject` property set to true is returned. For further information, see  [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
     remarks: '[API set: PowerPointApi 1.2](/javascript/api/requirement-sets/powerpoint/powerpoint-api-requirement-sets)'
 
     isPreview: false

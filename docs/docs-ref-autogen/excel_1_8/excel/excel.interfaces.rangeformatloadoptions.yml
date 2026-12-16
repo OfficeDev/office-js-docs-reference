@@ -123,7 +123,7 @@ properties:
     uid: excel!Excel.Interfaces.RangeFormatLoadOptions#textOrientation:member
     package: excel!
     fullName: textOrientation
-    summary: The text orientation of all the cells within the range. The text orientation should be an integer either from -90 to 90, or 180 for vertically-oriented text. If the orientation within a range are not uniform, then `null` will be returned.
+    summary: The text orientation of all the cells within the range.  The text orientation should be an integer either from -90 to 90, or 180 for vertically-oriented text.  If the orientation within a range are not uniform, then `null` will be returned.
     remarks: '[API set: ExcelApi 1.7](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -136,7 +136,7 @@ properties:
     uid: excel!Excel.Interfaces.RangeFormatLoadOptions#useStandardHeight:member
     package: excel!
     fullName: useStandardHeight
-    summary: 'Determines if the row height of the `Range` object equals the standard height of the sheet. Returns `true` if the row height of the `Range` object equals the standard height of the sheet. Returns `null` if the range contains more than one row and the rows aren''t all the same height. Returns `false` otherwise. Note: This property is only intended to be set to `true`<!-- -->. Setting it to `false` has no effect.'
+    summary: 'Determines if the row height of the `Range` object equals the standard height of the sheet.  Returns `true` if the row height of the `Range` object equals the standard height of the sheet.  Returns `null` if the range contains more than one row and the rows aren''t all the same height.  Returns `false` otherwise.  Note: This property is only intended to be set to `true`<!-- -->. Setting it to `false` has no effect.'
     remarks: '[API set: ExcelApi 1.7](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -149,7 +149,7 @@ properties:
     uid: excel!Excel.Interfaces.RangeFormatLoadOptions#useStandardWidth:member
     package: excel!
     fullName: useStandardWidth
-    summary: 'Specifies if the column width of the `Range` object equals the standard width of the sheet. Returns `true` if the column width of the `Range` object equals the standard width of the sheet. Returns `null` if the range contains more than one column and the columns aren''t all the same height. Returns `false` otherwise. Note: This property is only intended to be set to `true`<!-- -->. Setting it to `false` has no effect.'
+    summary: 'Specifies if the column width of the `Range` object equals the standard width of the sheet.  Returns `true` if the column width of the `Range` object equals the standard width of the sheet.  Returns `null` if the range contains more than one column and the columns aren''t all the same height.  Returns `false` otherwise.  Note: This property is only intended to be set to `true`<!-- -->. Setting it to `false` has no effect.'
     remarks: '[API set: ExcelApi 1.7](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false

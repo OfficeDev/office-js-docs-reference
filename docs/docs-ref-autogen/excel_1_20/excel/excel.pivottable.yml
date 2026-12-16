@@ -3,7 +3,7 @@ name: Excel.PivotTable
 uid: excel!Excel.PivotTable:class
 package: excel!
 fullName: Excel.PivotTable
-summary: Represents an Excel PivotTable. To learn more about the PivotTable object model, read [Work with PivotTables using the Excel JavaScript API](https://learn.microsoft.com/office/dev/add-ins/excel/excel-add-ins-pivottables)<!-- -->.
+summary: Represents an Excel PivotTable.  To learn more about the PivotTable object model, read [Work with PivotTables using the Excel JavaScript API](https://learn.microsoft.com/office/dev/add-ins/excel/excel-add-ins-pivottables)<!-- -->.
 remarks: |-
   [API set: ExcelApi 1.3](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)
 
@@ -318,7 +318,7 @@ methods:
     uid: excel!Excel.PivotTable#getDataSourceString:member(1)
     package: excel!
     fullName: getDataSourceString()
-    summary: Returns the string representation of the data source for the PivotTable. This method currently supports string representations for table and range objects. Otherwise, it returns an empty string.
+    summary: Returns the string representation of the data source for the PivotTable.  This method currently supports string representations for table and range objects.  Otherwise, it returns an empty string.
     remarks: |-
       [API set: ExcelApi 1.15](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)
 

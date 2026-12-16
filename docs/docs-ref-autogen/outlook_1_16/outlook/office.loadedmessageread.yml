@@ -237,7 +237,7 @@ properties:
 
       The following table lists the default item classes for messages.
 
-      <table> <tr> <th>Item class</th> <th>Description</th> </tr> <tr> <td>IPM.Note</td> <td>New messages and message replies</td> </tr> <tr> <td>IPM.Schedule.Meeting.Request</td> <td>Meeting requests</td> </tr> <tr> <td>IPM.Schedule.Meeting.Canceled</td> <td>Meeting cancellations</td> </tr> <tr> <td>IPM.Schedule.Meeting.Resp.Neg</td> <td>Responses to decline meeting requests</td> </tr> <tr> <td>IPM.Schedule.Meeting.Resp.Pos</td> <td>Responses to accept meeting requests</td> </tr> <tr> <td>IPM.Schedule.Meeting.Resp.Tent</td> <td>Responses to tentatively accept meeting requests</td> </tr> </table>
+      <table>  <tr>  <th>Item class</th>  <th>Description</th>  </tr>  <tr>  <td>IPM.Note</td>  <td>New messages and message replies</td>  </tr>  <tr>  <td>IPM.Schedule.Meeting.Request</td>  <td>Meeting requests</td>  </tr>  <tr>  <td>IPM.Schedule.Meeting.Canceled</td>  <td>Meeting cancellations</td>  </tr>  <tr>  <td>IPM.Schedule.Meeting.Resp.Neg</td>  <td>Responses to decline meeting requests</td>  </tr>  <tr>  <td>IPM.Schedule.Meeting.Resp.Pos</td>  <td>Responses to accept meeting requests</td>  </tr>  <tr>  <td>IPM.Schedule.Meeting.Resp.Tent</td>  <td>Responses to tentatively accept meeting requests</td>  </tr> </table>
 
       You can create custom classes that extend a default item class. For example, `IPM.Note.Contoso`<!-- -->.
 
@@ -518,13 +518,13 @@ methods:
       content: 'displayReplyAllFormAsync(formData: string | ReplyFormData, options: Office.AsyncContextOptions, callback?: (asyncResult: Office.AsyncResult<void>) => void): void;'
       parameters:
         - id: formData
-          description: A string that contains text and HTML and that represents the body of the reply form. The string is limited to 32 KB OR a [ReplyFormData](xref:outlook!Office.ReplyFormData:interface) object that contains body or attachment data and a callback function.
+          description: A string that contains text and HTML and that represents the body of the reply form. The string is limited to 32 KB  OR a [ReplyFormData](xref:outlook!Office.ReplyFormData:interface) object that contains body or attachment data and a callback function.
           type: string | <xref uid="outlook!Office.ReplyFormData:interface" />
         - id: options
-          description: 'An object literal that contains one or more of the following properties:- `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.'
+          description: 'An object literal that contains one or more of the following properties:-  `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.'
           type: <xref uid="office!Office.AsyncContextOptions:interface" />
         - id: callback
-          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter, `asyncResult`<!-- -->, which is an `Office.AsyncResult` object.
+          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter,  `asyncResult`<!-- -->, which is an `Office.AsyncResult` object.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;void&gt;) =&gt; void'
       return:
         type: void
@@ -555,10 +555,10 @@ methods:
       content: 'displayReplyAllFormAsync(formData: string | ReplyFormData, callback?: (asyncResult: Office.AsyncResult<void>) => void): void;'
       parameters:
         - id: formData
-          description: A string that contains text and HTML and that represents the body of the reply form. The string is limited to 32 KB OR a [ReplyFormData](xref:outlook!Office.ReplyFormData:interface) object that contains body or attachment data and a callback function.
+          description: A string that contains text and HTML and that represents the body of the reply form. The string is limited to 32 KB  OR a [ReplyFormData](xref:outlook!Office.ReplyFormData:interface) object that contains body or attachment data and a callback function.
           type: string | <xref uid="outlook!Office.ReplyFormData:interface" />
         - id: callback
-          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter, `asyncResult`<!-- -->, which is an `Office.AsyncResult` object.
+          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter,  `asyncResult`<!-- -->, which is an `Office.AsyncResult` object.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;void&gt;) =&gt; void'
       return:
         type: void
@@ -589,13 +589,13 @@ methods:
       content: 'displayReplyFormAsync(formData: string | ReplyFormData, options: Office.AsyncContextOptions, callback?: (asyncResult: Office.AsyncResult<void>) => void): void;'
       parameters:
         - id: formData
-          description: A string that contains text and HTML and that represents the body of the reply form. The string is limited to 32 KB OR a [ReplyFormData](xref:outlook!Office.ReplyFormData:interface) object that contains body or attachment data and a callback function.
+          description: A string that contains text and HTML and that represents the body of the reply form. The string is limited to 32 KB  OR a [ReplyFormData](xref:outlook!Office.ReplyFormData:interface) object that contains body or attachment data and a callback function.
           type: string | <xref uid="outlook!Office.ReplyFormData:interface" />
         - id: options
-          description: 'An object literal that contains one or more of the following properties:- `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.'
+          description: 'An object literal that contains one or more of the following properties:-  `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.'
           type: <xref uid="office!Office.AsyncContextOptions:interface" />
         - id: callback
-          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter, `asyncResult`<!-- -->, which is an `Office.AsyncResult` object.
+          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter,  `asyncResult`<!-- -->, which is an `Office.AsyncResult` object.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;void&gt;) =&gt; void'
       return:
         type: void
@@ -626,10 +626,10 @@ methods:
       content: 'displayReplyFormAsync(formData: string | ReplyFormData, callback?: (asyncResult: Office.AsyncResult<void>) => void): void;'
       parameters:
         - id: formData
-          description: A string that contains text and HTML and that represents the body of the reply form. The string is limited to 32 KB OR a [ReplyFormData](xref:outlook!Office.ReplyFormData:interface) object that contains body or attachment data and a callback function.
+          description: A string that contains text and HTML and that represents the body of the reply form. The string is limited to 32 KB  OR a [ReplyFormData](xref:outlook!Office.ReplyFormData:interface) object that contains body or attachment data and a callback function.
           type: string | <xref uid="outlook!Office.ReplyFormData:interface" />
         - id: callback
-          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter, `asyncResult`<!-- -->, which is an `Office.AsyncResult` object.
+          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter,  `asyncResult`<!-- -->, which is an `Office.AsyncResult` object.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;void&gt;) =&gt; void'
       return:
         type: void
@@ -655,10 +655,10 @@ methods:
       content: 'getAllInternetHeadersAsync(options: Office.AsyncContextOptions, callback?: (asyncResult: Office.AsyncResult<string>) => void): void;'
       parameters:
         - id: options
-          description: 'An object literal that contains one or more of the following properties:- `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.'
+          description: 'An object literal that contains one or more of the following properties:-  `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.'
           type: <xref uid="office!Office.AsyncContextOptions:interface" />
         - id: callback
-          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter, `asyncResult`<!-- -->, which is an `Office.AsyncResult` object. On success, the internet headers data is provided in the `asyncResult.value` property as a string. Refer to [RFC 2183](https://tools.ietf.org/html/rfc2183) for the formatting information of the returned string value. If the call fails, the `asyncResult.error` property will contain an error code with the reason for the failure.
+          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter,  `asyncResult`<!-- -->, which is an `Office.AsyncResult` object.  On success, the internet headers data is provided in the `asyncResult.value` property as a string.  Refer to [RFC 2183](https://tools.ietf.org/html/rfc2183) for the formatting information of the returned string value.  If the call fails, the `asyncResult.error` property will contain an error code with the reason for the failure.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;string&gt;) =&gt; void'
       return:
         type: void
@@ -684,7 +684,7 @@ methods:
       content: 'getAllInternetHeadersAsync(callback?: (asyncResult: Office.AsyncResult<string>) => void): void;'
       parameters:
         - id: callback
-          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter, `asyncResult`<!-- -->, which is an `Office.AsyncResult` object. On success, the internet headers data is provided in the `asyncResult.value` property as a string. Refer to [RFC 2183](https://tools.ietf.org/html/rfc2183) for the formatting information of the returned string value. If the call fails, the `asyncResult.error` property will contain an error code with the reason for the failure.
+          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter,  `asyncResult`<!-- -->, which is an `Office.AsyncResult` object.  On success, the internet headers data is provided in the `asyncResult.value` property as a string.  Refer to [RFC 2183](https://tools.ietf.org/html/rfc2183) for the formatting information of the returned string value.  If the call fails, the `asyncResult.error` property will contain an error code with the reason for the failure.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;string&gt;) =&gt; void'
       return:
         type: void
@@ -707,10 +707,10 @@ methods:
       content: 'getAsFileAsync(options: Office.AsyncContextOptions, callback: (asyncResult: Office.AsyncResult<string>) => void): void;'
       parameters:
         - id: options
-          description: 'An object literal that contains one or more of the following properties:- `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.'
+          description: 'An object literal that contains one or more of the following properties:-  `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.'
           type: <xref uid="office!Office.AsyncContextOptions:interface" />
         - id: callback
-          description: When the method completes, the function passed in the callback parameter is called with a single parameter, `asyncResult`<!-- -->, which is an `Office.AsyncResult` object. The Base64-encoded EML format of the message is returned in the `asyncResult.value` property. Any errors encountered are returned in the `asyncResult.error` property.
+          description: When the method completes, the function passed in the callback parameter is called with a single parameter, `asyncResult`<!-- -->, which is an  `Office.AsyncResult` object. The Base64-encoded EML format of the message is returned in the `asyncResult.value` property. Any errors encountered are  returned in the `asyncResult.error` property.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;string&gt;) =&gt; void'
       return:
         type: void
@@ -733,7 +733,7 @@ methods:
       content: 'getAsFileAsync(callback: (asyncResult: Office.AsyncResult<string>) => void): void;'
       parameters:
         - id: callback
-          description: When the method completes, the function passed in the callback parameter is called with a single parameter, `asyncResult`<!-- -->, which is an `Office.AsyncResult` object. The Base64-encoded EML format of the message is returned in the `asyncResult.value` property. Any errors encountered are returned in the `asyncResult.error` property.
+          description: When the method completes, the function passed in the callback parameter is called with a single parameter, `asyncResult`<!-- -->, which is an  `Office.AsyncResult` object. The Base64-encoded EML format of the message is returned in the `asyncResult.value` property. Any errors encountered are  returned in the `asyncResult.error` property.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;string&gt;) =&gt; void'
       return:
         type: void
@@ -755,7 +755,7 @@ methods:
 
       **Errors**:
 
-      - `AttachmentTypeNotSupported`<!-- -->: The attachment type isn't supported. Unsupported types include embedded images in Rich Text Format, or item attachment types other than email or calendar items (such as a contact or task item).
+      - `AttachmentTypeNotSupported`<!-- -->: The attachment type isn't supported. Unsupported types include embedded images in Rich Text Format,  or item attachment types other than email or calendar items (such as a contact or task item).
 
       - `InvalidAttachmentId`<!-- -->: The attachment identifier does not exist.
 
@@ -768,10 +768,10 @@ methods:
           description: The identifier of the attachment you want to get.
           type: string
         - id: options
-          description: 'An object literal that contains one or more of the following properties:- `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.'
+          description: 'An object literal that contains one or more of the following properties:-  `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.'
           type: <xref uid="office!Office.AsyncContextOptions:interface" />
         - id: callback
-          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter, `asyncResult`<!-- -->, which is an `Office.AsyncResult` object. If the call fails, the `asyncResult.error` property will contain an error code with the reason for the failure.
+          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter,  `asyncResult`<!-- -->, which is an `Office.AsyncResult` object. If the call fails, the `asyncResult.error` property will contain  an error code with the reason for the failure.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;<xref uid="outlook!Office.AttachmentContent:interface" />&gt;) =&gt; void'
       return:
         type: void
@@ -793,7 +793,7 @@ methods:
 
       **Errors**:
 
-      - `AttachmentTypeNotSupported`<!-- -->: The attachment type isn't supported. Unsupported types include embedded images in Rich Text Format, or item attachment types other than email or calendar items (such as a contact or task item).
+      - `AttachmentTypeNotSupported`<!-- -->: The attachment type isn't supported. Unsupported types include embedded images in Rich Text Format,  or item attachment types other than email or calendar items (such as a contact or task item).
 
       - `InvalidAttachmentId`<!-- -->: The attachment identifier does not exist.
 
@@ -806,7 +806,7 @@ methods:
           description: The identifier of the attachment you want to get.
           type: string
         - id: callback
-          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter, `asyncResult`<!-- -->, which is an `Office.AsyncResult` object. If the call fails, the `asyncResult.error` property will contain an error code with the reason for the failure.
+          description: Optional. When the method completes, the function passed in the `callback` parameter is called with a single parameter,  `asyncResult`<!-- -->, which is an `Office.AsyncResult` object. If the call fails, the `asyncResult.error` property will contain  an error code with the reason for the failure.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;<xref uid="outlook!Office.AttachmentContent:interface" />&gt;) =&gt; void'
       return:
         type: void
@@ -829,10 +829,10 @@ methods:
       content: 'getInitializationContextAsync(options: Office.AsyncContextOptions, callback: (asyncResult: Office.AsyncResult<string>) => void): void;'
       parameters:
         - id: options
-          description: 'An object literal that contains one or more of the following properties:- `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.'
+          description: 'An object literal that contains one or more of the following properties:-  `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.'
           type: <xref uid="office!Office.AsyncContextOptions:interface" />
         - id: callback
-          description: When the method completes, the function passed in the `callback` parameter is called with a single parameter of type `Office.AsyncResult`<!-- -->. On success, the initialization context data is provided as a string (or an empty string if there's no initialization context) in the `asyncResult.value` property.
+          description: When the method completes, the function passed in the `callback` parameter is called with a single parameter  of type `Office.AsyncResult`<!-- -->.  On success, the initialization context data is provided as a string (or an empty string if there's no initialization context)  in the `asyncResult.value` property.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;string&gt;) =&gt; void'
       return:
         type: void
@@ -855,7 +855,7 @@ methods:
       content: 'getInitializationContextAsync(callback: (asyncResult: Office.AsyncResult<string>) => void): void;'
       parameters:
         - id: callback
-          description: When the method completes, the function passed in the `callback` parameter is called with a single parameter of type `Office.AsyncResult`<!-- -->. On success, the initialization context data is provided as a string (or an empty string if there's no initialization context) in the `asyncResult.value` property.
+          description: When the method completes, the function passed in the `callback` parameter is called with a single parameter  of type `Office.AsyncResult`<!-- -->.  On success, the initialization context data is provided as a string (or an empty string if there's no initialization context)  in the `asyncResult.value` property.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;string&gt;) =&gt; void'
       return:
         type: void
@@ -966,10 +966,10 @@ methods:
       content: 'getSharedPropertiesAsync(options: Office.AsyncContextOptions, callback: (asyncResult: Office.AsyncResult<SharedProperties>) => void): void;'
       parameters:
         - id: options
-          description: 'An object literal that contains one or more of the following properties:- `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.'
+          description: 'An object literal that contains one or more of the following properties:-  `asyncContext`<!-- -->: Developers can provide any object they wish to access in the callback function.'
           type: <xref uid="office!Office.AsyncContextOptions:interface" />
         - id: callback
-          description: When the method completes, the function passed in the `callback` parameter is called with a single parameter, `asyncResult`<!-- -->, which is an `Office.AsyncResult` object. The `asyncResult.value` property provides the properties of the shared item.
+          description: When the method completes, the function passed in the `callback` parameter is called with a single parameter, `asyncResult`<!-- -->, which is an  `Office.AsyncResult` object. The `asyncResult.value` property provides the properties of the shared item.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;<xref uid="outlook!Office.SharedProperties:interface" />&gt;) =&gt; void'
       return:
         type: void
@@ -995,7 +995,7 @@ methods:
       content: 'getSharedPropertiesAsync(callback: (asyncResult: Office.AsyncResult<SharedProperties>) => void): void;'
       parameters:
         - id: callback
-          description: When the method completes, the function passed in the `callback` parameter is called with a single parameter, `asyncResult`<!-- -->, which is an `Office.AsyncResult` object. The `asyncResult.value` property provides the properties of the shared item.
+          description: When the method completes, the function passed in the `callback` parameter is called with a single parameter, `asyncResult`<!-- -->, which is an  `Office.AsyncResult` object. The `asyncResult.value` property provides the properties of the shared item.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;<xref uid="outlook!Office.SharedProperties:interface" />&gt;) =&gt; void'
       return:
         type: void
@@ -1027,10 +1027,10 @@ methods:
       content: 'loadCustomPropertiesAsync(callback: (asyncResult: Office.AsyncResult<CustomProperties>) => void, userContext?: any): void;'
       parameters:
         - id: callback
-          description: When the method completes, the function passed in the `callback` parameter is called with a single parameter of type `Office.AsyncResult`<!-- -->.
+          description: When the method completes, the function passed in the `callback` parameter is called with a single parameter of  type `Office.AsyncResult`<!-- -->.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;<xref uid="outlook!Office.CustomProperties:interface" />&gt;) =&gt; void'
         - id: userContext
-          description: Optional. Developers can provide any object they wish to access in the callback function. This object can be accessed by the `asyncResult.asyncContext` property in the callback function.
+          description: Optional. Developers can provide any object they wish to access in the callback function.  This object can be accessed by the `asyncResult.asyncContext` property in the callback function.
           type: any
       return:
         type: void
@@ -1062,7 +1062,7 @@ methods:
           description: An object literal that contains the `asyncContext` property. Assign any object you wish to access in the callback function to the `asyncContext` property.
           type: <xref uid="office!Office.AsyncContextOptions:interface" />
         - id: callback
-          description: Optional. When the method completes, the function passed in the callback parameter is called with a single parameter, `asyncResult`<!-- -->, which is an `Office.AsyncResult` object.
+          description: Optional. When the method completes, the function passed in the callback parameter is called with a single parameter, `asyncResult`<!-- -->,  which is an `Office.AsyncResult` object.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;void&gt;) =&gt; void'
       return:
         type: void
@@ -1091,7 +1091,7 @@ methods:
       content: 'unloadAsync(callback?: (asyncResult: Office.AsyncResult<void>) => void): void;'
       parameters:
         - id: callback
-          description: Optional. When the method completes, the function passed in the callback parameter is called with a single parameter, `asyncResult`<!-- -->, which is an `Office.AsyncResult` object.
+          description: Optional. When the method completes, the function passed in the callback parameter is called with a single parameter, `asyncResult`<!-- -->,  which is an `Office.AsyncResult` object.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;void&gt;) =&gt; void'
       return:
         type: void

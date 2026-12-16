@@ -71,7 +71,7 @@ properties:
     uid: powerpoint!PowerPoint.BulletFormat#style:member
     package: powerpoint!
     fullName: style
-    summary: Specifies the style of the bullets in the paragraph. See [PowerPoint.BulletStyle](xref:powerpoint!PowerPoint.BulletStyle:enum) for details. Returns `null` if the [PowerPoint.TextRange](xref:powerpoint!PowerPoint.TextRange:class) includes text fragments with different bullet formatting properties.
+    summary: Specifies the style of the bullets in the paragraph. See [PowerPoint.BulletStyle](xref:powerpoint!PowerPoint.BulletStyle:enum) for details.  Returns `null` if the [PowerPoint.TextRange](xref:powerpoint!PowerPoint.TextRange:class) includes text fragments with different bullet formatting properties.
     remarks: '[API set: PowerPointApi 1.10](/javascript/api/requirement-sets/powerpoint/powerpoint-api-requirement-sets)'
 
     isPreview: false
@@ -84,7 +84,7 @@ properties:
     uid: powerpoint!PowerPoint.BulletFormat#type:member
     package: powerpoint!
     fullName: type
-    summary: Specifies the type of the bullets in the paragraph. See [PowerPoint.BulletType](xref:powerpoint!PowerPoint.BulletType:enum) for details. Returns `null` if the [PowerPoint.TextRange](xref:powerpoint!PowerPoint.TextRange:class) includes text fragments with different bullet formatting properties.
+    summary: Specifies the type of the bullets in the paragraph. See [PowerPoint.BulletType](xref:powerpoint!PowerPoint.BulletType:enum) for details.  Returns `null` if the [PowerPoint.TextRange](xref:powerpoint!PowerPoint.TextRange:class) includes text fragments with different bullet formatting properties.
     remarks: '[API set: PowerPointApi 1.10](/javascript/api/requirement-sets/powerpoint/powerpoint-api-requirement-sets)'
 
     isPreview: false

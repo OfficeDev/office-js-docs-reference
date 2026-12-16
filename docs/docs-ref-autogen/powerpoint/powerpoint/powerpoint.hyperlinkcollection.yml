@@ -67,7 +67,7 @@ methods:
     uid: powerpoint!PowerPoint.HyperlinkCollection#add:member(1)
     package: powerpoint!
     fullName: add(target, options)
-    summary: Adds a hyperlink to the specified target with the given options. If the target already contains any hyperlinks, they will be deleted. The new hyperlink may appear anywhere in the collection and is not guaranteed to be added at the end.
+    summary: Adds a hyperlink to the specified target with the given options. If the target already contains any hyperlinks, they will be deleted.  The new hyperlink may appear anywhere in the collection and is not guaranteed to be added at the end.
     remarks: '[API set: PowerPointApi 1.10](/javascript/api/requirement-sets/powerpoint/powerpoint-api-requirement-sets)'
 
     isPreview: false
@@ -102,7 +102,7 @@ methods:
     uid: powerpoint!PowerPoint.HyperlinkCollection#getItemAt:member(1)
     package: powerpoint!
     fullName: getItemAt(index)
-    summary: Gets a hyperlink using its zero-based index in the collection. Throws an `InvalidArgument` exception if the index is out of range.
+    summary: Gets a hyperlink using its zero-based index in the collection.  Throws an `InvalidArgument` exception if the index is out of range.
     remarks: '[API set: PowerPointApi 1.6](/javascript/api/requirement-sets/powerpoint/powerpoint-api-requirement-sets)'
 
     isPreview: false

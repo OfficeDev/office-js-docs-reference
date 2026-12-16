@@ -16,27 +16,26 @@ remarks: |-
   ```TypeScript
   // Link to full sample: https://raw.githubusercontent.com/OfficeDev/office-js-snippets/prod/samples/word/50-document/manage-tracked-changes.yaml
 
-  // Gets the next (second) tracked change.
+  // Counts tracked changes by type without changing the document.
   await Word.run(async (context) => {
-    const body: Word.Body = context.document.body;
-    const trackedChanges: Word.TrackedChangeCollection = body.getTrackedChanges();
-    await context.sync();
+      const body: Word.Body = context.document.body;
+      const trackedChanges: Word.TrackedChangeCollection = body.getTrackedChanges();
+      trackedChanges.load("items/type");
+      await context.sync();
 
-    const trackedChange: Word.TrackedChange = trackedChanges.getFirst();
-    await context.sync();
-
-    const nextTrackedChange: Word.TrackedChange = trackedChange.getNext();
-    await context.sync();
-
-    nextTrackedChange.load(["author", "date", "text", "type"]);
-    await context.sync();
-
-    console.log("Next tracked change:", {
-      author: nextTrackedChange.author,
-      date: nextTrackedChange.date,
-      text: nextTrackedChange.text,
-      type: nextTrackedChange.type,
-    });
+      console.log(`Total tracked changes: ${trackedChanges.items.length}`);
+      const changeTypes: Word.TrackedChangeType[] = [
+          Word.TrackedChangeType.added,
+          Word.TrackedChangeType.deleted,
+          Word.TrackedChangeType.formatted,
+          Word.TrackedChangeType.none,
+      ];
+      for (const changeType of changeTypes) {
+          const count = trackedChanges.items.filter(
+              (trackedChange: Word.TrackedChange) => trackedChange.type === changeType
+          ).length;
+          console.log(`${changeType} changes: ${count}`);
+      }
   });
   ```
 

@@ -145,7 +145,7 @@ properties:
     uid: excel!Excel.ChartSeries#doughnutHoleSize:member
     package: excel!
     fullName: doughnutHoleSize
-    summary: Represents the doughnut hole size of a chart series. Only valid on doughnut and doughnut exploded charts. Throws an `InvalidArgument` error on invalid charts.
+    summary: Represents the doughnut hole size of a chart series. Only valid on doughnut and doughnut exploded charts.  Throws an `InvalidArgument` error on invalid charts.
     remarks: '[API set: ExcelApi 1.7](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -239,7 +239,7 @@ properties:
     uid: excel!Excel.ChartSeries#gapWidth:member
     package: excel!
     fullName: gapWidth
-    summary: Represents the gap width of a chart series. Only valid on bar and column charts, as well as specific classes of line and pie charts. Throws an invalid argument exception on invalid charts.
+    summary: Represents the gap width of a chart series. Only valid on bar and column charts, as well as  specific classes of line and pie charts. Throws an invalid argument exception on invalid charts.
     remarks: '[API set: ExcelApi 1.7](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -566,7 +566,7 @@ properties:
     uid: excel!Excel.ChartSeries#markerSize:member
     package: excel!
     fullName: markerSize
-    summary: Specifies the marker size of a chart series. The supported size range is 2 to 72. This method returns an InvalidArgument error if it's set with a size outside of the supported range.
+    summary: Specifies the marker size of a chart series.  The supported size range is 2 to 72. This method returns an InvalidArgument error if it's set with a size outside of the supported range.
     remarks: |-
       [API set: ExcelApi 1.7](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)
 

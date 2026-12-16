@@ -17,7 +17,7 @@ properties:
     uid: excel!Excel.Interfaces.WorksheetProtectionData#allowEditRanges:member
     package: excel!
     fullName: allowEditRanges
-    summary: Specifies the `AllowEditRangeCollection` object found in this worksheet. This is a collection of `AllowEditRange` objects, which work with worksheet protection properties. When worksheet protection is enabled, an `AllowEditRange` object can be used to allow editing of a specific range, while maintaining protection on the rest of the worksheet.
+    summary: Specifies the `AllowEditRangeCollection` object found in this worksheet. This is a collection of `AllowEditRange` objects, which work with worksheet protection properties.  When worksheet protection is enabled, an `AllowEditRange` object can be used to allow editing of a specific range, while maintaining protection on the rest of the worksheet.
     remarks: '[API set: ExcelApiOnline 1.1](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -95,7 +95,7 @@ properties:
     uid: excel!Excel.Interfaces.WorksheetProtectionData#savedOptions:member
     package: excel!
     fullName: savedOptions
-    summary: Specifies the protection options saved in the worksheet. This will return the same `WorksheetProtectionOptions` object regardless of the worksheet protection state.
+    summary: Specifies the protection options saved in the worksheet.  This will return the same `WorksheetProtectionOptions` object regardless of the worksheet protection state.
     remarks: '[API set: ExcelApiOnline 1.1](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false

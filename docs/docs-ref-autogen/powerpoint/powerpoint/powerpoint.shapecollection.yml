@@ -304,7 +304,7 @@ methods:
     uid: powerpoint!PowerPoint.ShapeCollection#addTable:member(1)
     package: powerpoint!
     fullName: addTable(rowCount, columnCount, options)
-    summary: Adds a table to the slide. Returns a `Shape` object that represents the new table. Use the `Shape.table` property to get the `Table` object for the shape.
+    summary: Adds a table to the slide. Returns a `Shape` object that represents the new table.  Use the `Shape.table` property to get the `Table` object for the shape.
     remarks: |-
       [API set: PowerPointApi 1.8](/javascript/api/requirement-sets/powerpoint/powerpoint-api-requirement-sets)
 

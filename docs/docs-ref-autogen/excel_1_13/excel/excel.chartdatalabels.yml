@@ -59,7 +59,7 @@ properties:
     uid: excel!Excel.ChartDataLabels#horizontalAlignment:member
     package: excel!
     fullName: horizontalAlignment
-    summary: Specifies the horizontal alignment for chart data label. See `Excel.ChartTextHorizontalAlignment` for details. This property is valid only when the `TextOrientation` of data label is 0.
+    summary: Specifies the horizontal alignment for chart data label. See `Excel.ChartTextHorizontalAlignment` for details.  This property is valid only when the `TextOrientation` of data label is 0.
     remarks: '[API set: ExcelApi 1.8](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -215,7 +215,7 @@ properties:
     uid: excel!Excel.ChartDataLabels#verticalAlignment:member
     package: excel!
     fullName: verticalAlignment
-    summary: Represents the vertical alignment of chart data label. See `Excel.ChartTextVerticalAlignment` for details. This property is valid only when `TextOrientation` of the data label is -90, 90, or 180.
+    summary: Represents the vertical alignment of chart data label. See `Excel.ChartTextVerticalAlignment` for details.  This property is valid only when `TextOrientation` of the data label is -90, 90, or 180.
     remarks: '[API set: ExcelApi 1.8](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false

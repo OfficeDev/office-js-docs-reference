@@ -204,7 +204,7 @@ methods:
     uid: excel!Excel.WorksheetCollection#getItemOrNullObject:member(1)
     package: excel!
     fullName: getItemOrNullObject(key)
-    summary: Gets a worksheet object using its name or ID. If the worksheet does not exist, then this method returns an object with its `isNullObject` property set to `true`<!-- -->. For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
+    summary: Gets a worksheet object using its name or ID.  If the worksheet does not exist, then this method returns an object with its `isNullObject` property set to `true`<!-- -->.  For further information, see [*OrNullObject methods and properties](https://learn.microsoft.com/office/dev/add-ins/develop/application-specific-api-model#ornullobject-methods-and-properties)<!-- -->.
     remarks: |-
       [API set: ExcelApi 1.4](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)
 
@@ -610,7 +610,7 @@ events:
     uid: excel!Excel.WorksheetCollection#onSingleClicked:member
     package: excel!
     fullName: onSingleClicked
-    summary: 'Occurs when left-clicked/tapped operation happens in the worksheet collection. This event will not be fired when clicking in the following cases: - The user drags the mouse for multi-selection. - The user selects a cell in the mode when cell arguments are selected for formula references.'
+    summary: 'Occurs when left-clicked/tapped operation happens in the worksheet collection. This event will not be fired when clicking in the following cases:  - The user drags the mouse for multi-selection.  - The user selects a cell in the mode when cell arguments are selected for formula references.'
     remarks: '[API set: ExcelApi 1.10](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false

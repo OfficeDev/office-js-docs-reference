@@ -79,7 +79,7 @@ properties:
     uid: word!Word.FillFormat#gradientDegree:member
     package: word!
     fullName: gradientDegree
-    summary: Returns how dark or light a one-color gradient fill is. A value of 0 means that black is mixed in with the shape's foreground color to form the gradient. A value of 1 means that white is mixed in. Values between 0 and 1 mean that a darker or lighter shade of the foreground color is mixed in.
+    summary: Returns how dark or light a one-color gradient fill is.  A value of 0 means that black is mixed in with the shape's foreground color to form the gradient.  A value of 1 means that white is mixed in.  Values between 0 and 1 mean that a darker or lighter shade of the foreground color is mixed in.
     remarks: '\[Api set: WordApiDesktop 1.3\]'
 
     isPreview: false
@@ -499,7 +499,7 @@ methods:
     uid: word!Word.FillFormat#setPresetGradient:member(1)
     package: word!
     fullName: setPresetGradient(style, variant, presetGradientType)
-    summary: Sets the fill to a preset gradient. The gradient style.The gradient variant. Can be a value from 1 to 4.The preset gradient type.
+    summary: Sets the fill to a preset gradient.  The gradient style.The gradient variant. Can be a value from 1 to 4.The preset gradient type.
     remarks: '\[Api set: WordApiDesktop 1.3\]'
 
     isPreview: false
@@ -523,7 +523,7 @@ methods:
     uid: word!Word.FillFormat#setPresetGradient:member(2)
     package: word!
     fullName: setPresetGradient(style, variant, presetGradientType)
-    summary: Sets the fill to a preset gradient. The gradient style.The gradient variant. Can be a value from 1 to 4.The preset gradient type.
+    summary: Sets the fill to a preset gradient.  The gradient style.The gradient variant. Can be a value from 1 to 4.The preset gradient type.
     remarks: '\[Api set: WordApiDesktop 1.3\]'
 
     isPreview: false

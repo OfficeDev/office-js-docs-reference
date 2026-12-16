@@ -360,7 +360,7 @@ properties:
 
       The following table lists the default item classes for messages.
 
-      <table> <tr> <th>Item class</th> <th>Description</th> </tr> <tr> <td>IPM.Note</td> <td>New messages and message replies</td> </tr> <tr> <td>IPM.Schedule.Meeting.Request</td> <td>Meeting requests</td> </tr> <tr> <td>IPM.Schedule.Meeting.Canceled</td> <td>Meeting cancellations</td> </tr> <tr> <td>IPM.Schedule.Meeting.Resp.Neg</td> <td>Responses to decline meeting requests</td> </tr> <tr> <td>IPM.Schedule.Meeting.Resp.Pos</td> <td>Responses to accept meeting requests</td> </tr> <tr> <td>IPM.Schedule.Meeting.Resp.Tent</td> <td>Responses to tentatively accept meeting requests</td> </tr> </table>
+      <table>  <tr>  <th>Item class</th>  <th>Description</th>  </tr>  <tr>  <td>IPM.Note</td>  <td>New messages and message replies</td>  </tr>  <tr>  <td>IPM.Schedule.Meeting.Request</td>  <td>Meeting requests</td>  </tr>  <tr>  <td>IPM.Schedule.Meeting.Canceled</td>  <td>Meeting cancellations</td>  </tr>  <tr>  <td>IPM.Schedule.Meeting.Resp.Neg</td>  <td>Responses to decline meeting requests</td>  </tr>  <tr>  <td>IPM.Schedule.Meeting.Resp.Pos</td>  <td>Responses to accept meeting requests</td>  </tr>  <tr>  <td>IPM.Schedule.Meeting.Resp.Tent</td>  <td>Responses to tentatively accept meeting requests</td>  </tr> </table>
 
       You can create custom classes that extend a default item class. For example, `IPM.Note.Contoso`<!-- -->.
 
@@ -867,7 +867,7 @@ methods:
       content: 'displayReplyAllForm(formData: string | ReplyFormData): void;'
       parameters:
         - id: formData
-          description: A string that contains text and HTML and that represents the body of the reply form. The string is limited to 32 KB OR a [ReplyFormData](xref:outlook!Office.ReplyFormData:interface) object that contains body or attachment data and a callback function.
+          description: A string that contains text and HTML and that represents the body of the reply form. The string is limited to 32 KB  OR a [ReplyFormData](xref:outlook!Office.ReplyFormData:interface) object that contains body or attachment data and a callback function.
           type: string | <xref uid="outlook!Office.ReplyFormData:interface" />
       return:
         type: void
@@ -945,7 +945,7 @@ methods:
       content: 'displayReplyForm(formData: string | ReplyFormData): void;'
       parameters:
         - id: formData
-          description: A string that contains text and HTML and that represents the body of the reply form. The string is limited to 32 KB OR a [ReplyFormData](xref:outlook!Office.ReplyFormData:interface) object that contains body or attachment data and a callback function.
+          description: A string that contains text and HTML and that represents the body of the reply form. The string is limited to 32 KB  OR a [ReplyFormData](xref:outlook!Office.ReplyFormData:interface) object that contains body or attachment data and a callback function.
           type: string | <xref uid="outlook!Office.ReplyFormData:interface" />
       return:
         type: void
@@ -1213,10 +1213,10 @@ methods:
       content: 'loadCustomPropertiesAsync(callback: (asyncResult: Office.AsyncResult<CustomProperties>) => void, userContext?: any): void;'
       parameters:
         - id: callback
-          description: When the method completes, the function passed in the `callback` parameter is called with a single parameter of type `Office.AsyncResult`<!-- -->.
+          description: When the method completes, the function passed in the `callback` parameter is called with a single parameter of  type `Office.AsyncResult`<!-- -->.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;<xref uid="outlook!Office.CustomProperties:interface" />&gt;) =&gt; void'
         - id: userContext
-          description: Optional. Developers can provide any object they wish to access in the callback function. This object can be accessed by the `asyncResult.asyncContext` property in the callback function.
+          description: Optional. Developers can provide any object they wish to access in the callback function.  This object can be accessed by the `asyncResult.asyncContext` property in the callback function.
           type: any
       return:
         type: void

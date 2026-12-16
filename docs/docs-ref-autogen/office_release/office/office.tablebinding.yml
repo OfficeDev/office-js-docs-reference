@@ -391,7 +391,7 @@ methods:
 
       **Supported ranges in cells property**
 
-      <table> <tr> <th><code>cells</code> range settings</th> <th>Description</th> </tr> <tr> <td><code>{<!-- -->row: n<!-- -->}</code></td> <td>Specifies the range that's the zero-based nth row of data in the table.</td> </tr> <tr> <td><code>{<!-- -->column: n<!-- -->}</code></td> <td>Specifies the range that's the zero-based nth column of data in the table.</td> </tr> <tr> <td><code>{<!-- -->row: i, column: j<!-- -->}</code></td> <td>Specifies the single cell that's the ith row and jth column of the table.</td> </tr> <tr> <td><code>Office.Table.All</code></td> <td>Specifies the entire table, including column headers, data, and totals (if any).</td> </tr> <tr> <td><code>Office.Table.Data</code></td> <td>Specifies only the data in the table (no headers and totals).</td> </tr> <tr> <td><code>Office.Table.Headers</code></td> <td>Specifies only the header row.</td> </tr> </table>
+      <table>  <tr>  <th><code>cells</code> range settings</th>  <th>Description</th>  </tr>  <tr>  <td><code>{<!-- -->row: n<!-- -->}</code></td>  <td>Specifies the range that's the zero-based nth row of data in the table.</td>  </tr>  <tr>  <td><code>{<!-- -->column: n<!-- -->}</code></td>  <td>Specifies the range that's the zero-based nth column of data in the table.</td>  </tr>  <tr>  <td><code>{<!-- -->row: i, column: j<!-- -->}</code></td>  <td>Specifies the single cell that's the ith row and jth column of the table.</td>  </tr>  <tr>  <td><code>Office.Table.All</code></td>  <td>Specifies the entire table, including column headers, data, and totals (if any).</td>  </tr>  <tr>  <td><code>Office.Table.Data</code></td>  <td>Specifies only the data in the table (no headers and totals).</td>  </tr>  <tr>  <td><code>Office.Table.Headers</code></td>  <td>Specifies only the header row.</td>  </tr> </table>
 
       The `format:` property specifies values that correspond to a subset of the settings available in the Format Cells dialog box in Excel (Open the context menu (right-click or select and hold) then select **Format Cells**, or **Home** &gt; **Format** &gt; **Format Cells**).
 
@@ -410,7 +410,7 @@ methods:
           description: Provides an option for preserving context data of any type, unchanged, for use in a callback.
           type: <xref uid="office!Office.AsyncContextOptions:interface" />
         - id: callback
-          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->. The `value` property of the result is an array containing one or more JavaScript objects specifying the formatting of their corresponding cells.
+          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->.  The `value` property of the result is an array containing one or more JavaScript objects specifying the formatting of their corresponding cells.
           type: '(result: <xref uid="office!Office.AsyncResult:interface" />&lt; Array&lt;{ cells: any, format: any}&gt;&gt;) =&gt; void'
       return:
         type: void
@@ -429,7 +429,7 @@ methods:
 
       **Supported ranges in cells property**
 
-      <table> <tr> <th><code>cells</code> range settings</th> <th>Description</th> </tr> <tr> <td><code>{<!-- -->row: n<!-- -->}</code></td> <td>Specifies the range that's the zero-based nth row of data in the table.</td> </tr> <tr> <td><code>{<!-- -->column: n<!-- -->}</code></td> <td>Specifies the range that's the zero-based nth column of data in the table.</td> </tr> <tr> <td><code>{<!-- -->row: i, column: j<!-- -->}</code></td> <td>Specifies the single cell that's the ith row and jth column of the table.</td> </tr> <tr> <td><code>Office.Table.All</code></td> <td>Specifies the entire table, including column headers, data, and totals (if any).</td> </tr> <tr> <td><code>Office.Table.Data</code></td> <td>Specifies only the data in the table (no headers and totals).</td> </tr> <tr> <td><code>Office.Table.Headers</code></td> <td>Specifies only the header row.</td> </tr> </table>
+      <table>  <tr>  <th><code>cells</code> range settings</th>  <th>Description</th>  </tr>  <tr>  <td><code>{<!-- -->row: n<!-- -->}</code></td>  <td>Specifies the range that's the zero-based nth row of data in the table.</td>  </tr>  <tr>  <td><code>{<!-- -->column: n<!-- -->}</code></td>  <td>Specifies the range that's the zero-based nth column of data in the table.</td>  </tr>  <tr>  <td><code>{<!-- -->row: i, column: j<!-- -->}</code></td>  <td>Specifies the single cell that's the ith row and jth column of the table.</td>  </tr>  <tr>  <td><code>Office.Table.All</code></td>  <td>Specifies the entire table, including column headers, data, and totals (if any).</td>  </tr>  <tr>  <td><code>Office.Table.Data</code></td>  <td>Specifies only the data in the table (no headers and totals).</td>  </tr>  <tr>  <td><code>Office.Table.Headers</code></td>  <td>Specifies only the header row.</td>  </tr> </table>
 
       The `format:` property specifies values that correspond to a subset of the settings available in the Format Cells dialog box in Excel (Open the context menu (right-click or select and hold) then select **Format Cells**, or **Home** &gt; **Format** &gt; **Format Cells**).
 
@@ -445,7 +445,7 @@ methods:
           description: An array specifying the format properties to get.
           type: any[]
         - id: callback
-          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->. The `value` property of the result is an array containing one or more JavaScript objects specifying the formatting of their corresponding cells.
+          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->.  The `value` property of the result is an array containing one or more JavaScript objects specifying the formatting of their corresponding cells.
           type: '(result: <xref uid="office!Office.AsyncResult:interface" />&lt; Array&lt;{ cells: any, format: any}&gt;&gt;) =&gt; void'
       return:
         type: void
@@ -466,7 +466,7 @@ methods:
 
       **Supported ranges in cells property**
 
-      <table> <tr> <th><code>cells</code> range settings</th> <th>Description</th> </tr> <tr> <td><code>{<!-- -->row: n<!-- -->}</code></td> <td>Specifies the range that's the zero-based nth row of data in the table.</td> </tr> <tr> <td><code>{<!-- -->column: n<!-- -->}</code></td> <td>Specifies the range that's the zero-based nth column of data in the table.</td> </tr> <tr> <td><code>{<!-- -->row: i, column: j<!-- -->}</code></td> <td>Specifies the single cell that's the ith row and jth column of the table.</td> </tr> <tr> <td><code>Office.Table.All</code></td> <td>Specifies the entire table, including column headers, data, and totals (if any).</td> </tr> <tr> <td><code>Office.Table.Data</code></td> <td>Specifies only the data in the table (no headers and totals).</td> </tr> <tr> <td><code>Office.Table.Headers</code></td> <td>Specifies only the header row.</td> </tr> </table>
+      <table>  <tr>  <th><code>cells</code> range settings</th>  <th>Description</th>  </tr>  <tr>  <td><code>{<!-- -->row: n<!-- -->}</code></td>  <td>Specifies the range that's the zero-based nth row of data in the table.</td>  </tr>  <tr>  <td><code>{<!-- -->column: n<!-- -->}</code></td>  <td>Specifies the range that's the zero-based nth column of data in the table.</td>  </tr>  <tr>  <td><code>{<!-- -->row: i, column: j<!-- -->}</code></td>  <td>Specifies the single cell that's the ith row and jth column of the table.</td>  </tr>  <tr>  <td><code>Office.Table.All</code></td>  <td>Specifies the entire table, including column headers, data, and totals (if any).</td>  </tr>  <tr>  <td><code>Office.Table.Data</code></td>  <td>Specifies only the data in the table (no headers and totals).</td>  </tr>  <tr>  <td><code>Office.Table.Headers</code></td>  <td>Specifies only the header row.</td>  </tr> </table>
 
       The `format:` property specifies values that correspond to a subset of the settings available in the Format Cells dialog box in Excel (Open the context menu (right-click or select and hold) then select **Format Cells**, or **Home** &gt; **Format** &gt; **Format Cells**).
 
@@ -567,7 +567,7 @@ methods:
 
       **Supported ranges in cells property**
 
-      <table> <tr> <th><code>cells</code> range settings</th> <th>Description</th> </tr> <tr> <td><code>{<!-- -->row: n<!-- -->}</code></td> <td>Specifies the range that's the zero-based nth row of data in the table.</td> </tr> <tr> <td><code>{<!-- -->column: n<!-- -->}</code></td> <td>Specifies the range that's the zero-based nth column of data in the table.</td> </tr> <tr> <td><code>{<!-- -->row: i, column: j<!-- -->}</code></td> <td>Specifies the single cell that's the ith row and jth column of the table.</td> </tr> <tr> <td><code>Office.Table.All</code></td> <td>Specifies the entire table, including column headers, data, and totals (if any).</td> </tr> <tr> <td><code>Office.Table.Data</code></td> <td>Specifies only the data in the table (no headers and totals).</td> </tr> <tr> <td><code>Office.Table.Headers</code></td> <td>Specifies only the header row.</td> </tr> </table>
+      <table>  <tr>  <th><code>cells</code> range settings</th>  <th>Description</th>  </tr>  <tr>  <td><code>{<!-- -->row: n<!-- -->}</code></td>  <td>Specifies the range that's the zero-based nth row of data in the table.</td>  </tr>  <tr>  <td><code>{<!-- -->column: n<!-- -->}</code></td>  <td>Specifies the range that's the zero-based nth column of data in the table.</td>  </tr>  <tr>  <td><code>{<!-- -->row: i, column: j<!-- -->}</code></td>  <td>Specifies the single cell that's the ith row and jth column of the table.</td>  </tr>  <tr>  <td><code>Office.Table.All</code></td>  <td>Specifies the entire table, including column headers, data, and totals (if any).</td>  </tr>  <tr>  <td><code>Office.Table.Data</code></td>  <td>Specifies only the data in the table (no headers and totals).</td>  </tr>  <tr>  <td><code>Office.Table.Headers</code></td>  <td>Specifies only the header row.</td>  </tr> </table>
 
       The `format:` property specifies values that correspond to a subset of the settings available in the Format Cells dialog box in Excel (Open the context menu (right-click or select and hold) then select **Format Cells**, or **Home** &gt; **Format** &gt; **Format Cells**).
 
@@ -629,7 +629,7 @@ methods:
 
       In the callback function passed to the goToByIdAsync method, you can use the properties of the AsyncResult object to return the following information.
 
-      <table> <tr> <th>Property</th> <th>Use</th> </tr> <tr> <td><code>AsyncResult.value</code></td> <td>Always returns <code>undefined</code> because there's no data or object to retrieve when setting formats.</td> </tr> <tr> <td><code>AsyncResult.status</code></td> <td>Determine the success or failure of the operation.</td> </tr> <tr> <td><code>AsyncResult.error</code></td> <td>Access an Error object that provides error information if the operation failed.</td> </tr> <tr> <td><code>AsyncResult.asyncContext</code></td> <td>Define an item of any type that's returned in the AsyncResult object without being altered.</td> </tr> </table>
+      <table>  <tr>  <th>Property</th>  <th>Use</th>  </tr>  <tr>  <td><code>AsyncResult.value</code></td>  <td>Always returns <code>undefined</code> because there's no data or object to retrieve when setting formats.</td>  </tr>  <tr>  <td><code>AsyncResult.status</code></td>  <td>Determine the success or failure of the operation.</td>  </tr>  <tr>  <td><code>AsyncResult.error</code></td>  <td>Access an Error object that provides error information if the operation failed.</td>  </tr>  <tr>  <td><code>AsyncResult.asyncContext</code></td>  <td>Define an item of any type that's returned in the AsyncResult object without being altered.</td>  </tr> </table>
 
       #### Examples
 
@@ -672,7 +672,7 @@ methods:
 
       In the callback function passed to the goToByIdAsync method, you can use the properties of the AsyncResult object to return the following information.
 
-      <table> <tr> <th>Property</th> <th>Use</th> </tr> <tr> <td><code>AsyncResult.value</code></td> <td>Always returns <code>undefined</code> because there's no data or object to retrieve when setting formats.</td> </tr> <tr> <td><code>AsyncResult.status</code></td> <td>Determine the success or failure of the operation.</td> </tr> <tr> <td><code>AsyncResult.error</code></td> <td>Access an Error object that provides error information if the operation failed.</td> </tr> <tr> <td><code>AsyncResult.asyncContext</code></td> <td>Define an item of any type that's returned in the AsyncResult object without being altered.</td> </tr> </table>
+      <table>  <tr>  <th>Property</th>  <th>Use</th>  </tr>  <tr>  <td><code>AsyncResult.value</code></td>  <td>Always returns <code>undefined</code> because there's no data or object to retrieve when setting formats.</td>  </tr>  <tr>  <td><code>AsyncResult.status</code></td>  <td>Determine the success or failure of the operation.</td>  </tr>  <tr>  <td><code>AsyncResult.error</code></td>  <td>Access an Error object that provides error information if the operation failed.</td>  </tr>  <tr>  <td><code>AsyncResult.asyncContext</code></td>  <td>Define an item of any type that's returned in the AsyncResult object without being altered.</td>  </tr> </table>
 
     isPreview: false
     isDeprecated: false

@@ -6,7 +6,7 @@ fullName: Excel.TableRowCollection
 summary: |-
   Represents a collection of all the rows that are part of the table.
 
-  Note that unlike ranges or columns, which will adjust if new rows or columns are added before them, a `TableRow` object represents the physical location of the table row, but not the data. That is, if the data is sorted or if new rows are added, a table row will continue to point at the index for which it was created.
+  Note that unlike ranges or columns, which will adjust if new rows or columns are added before them,  a `TableRow` object represents the physical location of the table row, but not the data.  That is, if the data is sorted or if new rows are added, a table row will continue  to point at the index for which it was created.
 remarks: |-
   [API set: ExcelApi 1.1](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)
 
@@ -83,7 +83,7 @@ methods:
     summary: |-
       Adds one or more rows to the table. The return object will be the top of the newly added row(s).
 
-      Note that unlike ranges or columns, which will adjust if new rows or columns are added before them, a `TableRow` object represents the physical location of the table row, but not the data. That is, if the data is sorted or if new rows are added, a table row will continue to point at the index for which it was created.
+      Note that unlike ranges or columns, which will adjust if new rows or columns are added before them,  a `TableRow` object represents the physical location of the table row, but not the data.  That is, if the data is sorted or if new rows are added, a table row will continue  to point at the index for which it was created.
     remarks: |-
       [API set: ExcelApi 1.1 for adding a single row; 1.4 allows adding of multiple rows; 1.15 for adding `alwaysInsert` parameter.](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)
 
@@ -133,7 +133,7 @@ methods:
     summary: |-
       Gets a row based on its position in the collection.
 
-      Note that unlike ranges or columns, which will adjust if new rows or columns are added before them, a `TableRow` object represents the physical location of the table row, but not the data. That is, if the data is sorted or if new rows are added, a table row will continue to point at the index for which it was created.
+      Note that unlike ranges or columns, which will adjust if new rows or columns are added before them,  a `TableRow` object represents the physical location of the table row, but not the data.  That is, if the data is sorted or if new rows are added, a table row will continue  to point at the index for which it was created.
     remarks: |-
       [API set: ExcelApi 1.1](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)
 

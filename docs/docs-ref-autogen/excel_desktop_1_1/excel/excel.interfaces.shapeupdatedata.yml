@@ -69,7 +69,7 @@ properties:
     uid: excel!Excel.Interfaces.ShapeUpdateData#height:member
     package: excel!
     fullName: height
-    summary: Specifies the height, in points, of the shape. Throws an `InvalidArgument` exception when set with a negative value or zero as an input.
+    summary: Specifies the height, in points, of the shape.  Throws an `InvalidArgument` exception when set with a negative value or zero as an input.
     remarks: '[API set: ExcelApi 1.9](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -82,7 +82,7 @@ properties:
     uid: excel!Excel.Interfaces.ShapeUpdateData#left:member
     package: excel!
     fullName: left
-    summary: The distance, in points, from the left side of the shape to the left side of the worksheet. Throws an `InvalidArgument` exception when set with a negative value as an input.
+    summary: The distance, in points, from the left side of the shape to the left side of the worksheet.  Throws an `InvalidArgument` exception when set with a negative value as an input.
     remarks: '[API set: ExcelApi 1.9](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -160,7 +160,7 @@ properties:
     uid: excel!Excel.Interfaces.ShapeUpdateData#top:member
     package: excel!
     fullName: top
-    summary: The distance, in points, from the top edge of the shape to the top edge of the worksheet. Throws an `InvalidArgument` exception when set with a negative value as an input.
+    summary: The distance, in points, from the top edge of the shape to the top edge of the worksheet.  Throws an `InvalidArgument` exception when set with a negative value as an input.
     remarks: '[API set: ExcelApi 1.9](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -186,7 +186,7 @@ properties:
     uid: excel!Excel.Interfaces.ShapeUpdateData#width:member
     package: excel!
     fullName: width
-    summary: Specifies the width, in points, of the shape. Throws an `InvalidArgument` exception when set with a negative value or zero as an input.
+    summary: Specifies the width, in points, of the shape.  Throws an `InvalidArgument` exception when set with a negative value or zero as an input.
     remarks: '[API set: ExcelApi 1.9](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false

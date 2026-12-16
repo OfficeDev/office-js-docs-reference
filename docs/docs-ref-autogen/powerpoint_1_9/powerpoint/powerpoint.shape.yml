@@ -107,7 +107,7 @@ properties:
     uid: powerpoint!PowerPoint.Shape#group:member
     package: powerpoint!
     fullName: group
-    summary: Returns the `ShapeGroup` associated with the shape. If the shape type isn't `group`<!-- -->, then this method returns the `GeneralException` error.
+    summary: Returns the `ShapeGroup` associated with the shape.  If the shape type isn't `group`<!-- -->, then this method returns the `GeneralException` error.
     remarks: |-
       [API set: PowerPointApi 1.8](/javascript/api/requirement-sets/powerpoint/powerpoint-api-requirement-sets)
 
@@ -295,7 +295,7 @@ properties:
     uid: powerpoint!PowerPoint.Shape#parentGroup:member
     package: powerpoint!
     fullName: parentGroup
-    summary: Returns the parent group of this shape. If the shape isn't part of a group, then this method returns the `GeneralException` error.
+    summary: Returns the parent group of this shape.  If the shape isn't part of a group, then this method returns the `GeneralException` error.
     remarks: '[API set: PowerPointApi 1.8](/javascript/api/requirement-sets/powerpoint/powerpoint-api-requirement-sets)'
 
     isPreview: false
@@ -308,7 +308,7 @@ properties:
     uid: powerpoint!PowerPoint.Shape#placeholderFormat:member
     package: powerpoint!
     fullName: placeholderFormat
-    summary: Returns the properties that apply specifically to this placeholder. If the shape type isn't `placeholder`<!-- -->, then this method returns the `GeneralException` error.
+    summary: Returns the properties that apply specifically to this placeholder.  If the shape type isn't `placeholder`<!-- -->, then this method returns the `GeneralException` error.
     remarks: |-
       [API set: PowerPointApi 1.8](/javascript/api/requirement-sets/powerpoint/powerpoint-api-requirement-sets)
 
@@ -504,7 +504,7 @@ properties:
     uid: powerpoint!PowerPoint.Shape#zOrderPosition:member
     package: powerpoint!
     fullName: zOrderPosition
-    summary: Returns the z-order position of the shape, with 0 representing the bottom of the order stack. Every shape on a slide has a unique z-order, but each slide also has a unique z-order stack, so two shapes on separate slides could have the same z-order number.
+    summary: Returns the z-order position of the shape, with 0 representing the bottom of the order stack. Every shape on a slide has a unique z-order, but  each slide also has a unique z-order stack, so two shapes on separate slides could have the same z-order number.
     remarks: |-
       [API set: PowerPointApi 1.8](/javascript/api/requirement-sets/powerpoint/powerpoint-api-requirement-sets)
 

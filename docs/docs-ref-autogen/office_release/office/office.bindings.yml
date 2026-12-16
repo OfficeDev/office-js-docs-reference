@@ -127,7 +127,7 @@ methods:
           description: Provides options for configuring the binding that is created.
           type: <xref uid="office!Office.AddBindingFromNamedItemOptions:interface" />
         - id: callback
-          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->. The `value` property of the result is the Binding object that represents the specified named item.
+          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->.  The `value` property of the result is the Binding object that represents the specified named item.
           type: '(result: <xref uid="office!Office.AsyncResult:interface" />&lt;<xref uid="office!Office.Binding:interface" />&gt;) =&gt; void'
       return:
         type: void
@@ -164,7 +164,7 @@ methods:
           description: The [Office.BindingType](xref:office!Office.BindingType:enum) for the data. The method returns null if the selected object cannot be coerced into the specified type.
           type: <xref uid="office!Office.BindingType:enum" />
         - id: callback
-          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->. The `value` property of the result is the Binding object that represents the specified named item.
+          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->.  The `value` property of the result is the Binding object that represents the specified named item.
           type: '(result: <xref uid="office!Office.AsyncResult:interface" />&lt;<xref uid="office!Office.Binding:interface" />&gt;) =&gt; void'
       return:
         type: void
@@ -202,13 +202,13 @@ methods:
       content: 'addFromPromptAsync(bindingType: BindingType, options?: AddBindingFromPromptOptions, callback?: (result: AsyncResult<Binding>) => void): void;'
       parameters:
         - id: bindingType
-          description: Specifies the type of the binding object to create. Required. Returns null if the selected object cannot be coerced into the specified type.
+          description: Specifies the type of the binding object to create. Required.  Returns null if the selected object cannot be coerced into the specified type.
           type: <xref uid="office!Office.BindingType:enum" />
         - id: options
           description: Provides options for configuring the prompt and identifying the binding that is created.
           type: <xref uid="office!Office.AddBindingFromPromptOptions:interface" />
         - id: callback
-          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->. The `value` property of the result is the Binding object that represents the selection specified by the user.
+          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->.  The `value` property of the result is the Binding object that represents the selection specified by the user.
           type: '(result: <xref uid="office!Office.AsyncResult:interface" />&lt;<xref uid="office!Office.Binding:interface" />&gt;) =&gt; void'
       return:
         type: void
@@ -229,10 +229,10 @@ methods:
       content: 'addFromPromptAsync(bindingType: BindingType, callback?: (result: AsyncResult<Binding>) => void): void;'
       parameters:
         - id: bindingType
-          description: Specifies the type of the binding object to create. Required. Returns null if the selected object cannot be coerced into the specified type.
+          description: Specifies the type of the binding object to create. Required.  Returns null if the selected object cannot be coerced into the specified type.
           type: <xref uid="office!Office.BindingType:enum" />
         - id: callback
-          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->. The `value` property of the result is the Binding object that represents the selection specified by the user.
+          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->.  The `value` property of the result is the Binding object that represents the selection specified by the user.
           type: '(result: <xref uid="office!Office.AsyncResult:interface" />&lt;<xref uid="office!Office.Binding:interface" />&gt;) =&gt; void'
       return:
         type: void
@@ -277,13 +277,13 @@ methods:
       content: 'addFromSelectionAsync(bindingType: BindingType, options?: AddBindingFromSelectionOptions, callback?: (result: AsyncResult<Binding>) => void): void;'
       parameters:
         - id: bindingType
-          description: Specifies the type of the binding object to create. Required. Returns null if the selected object cannot be coerced into the specified type.
+          description: Specifies the type of the binding object to create. Required.  Returns null if the selected object cannot be coerced into the specified type.
           type: <xref uid="office!Office.BindingType:enum" />
         - id: options
           description: Provides options for identifying the binding that is created.
           type: <xref uid="office!Office.AddBindingFromSelectionOptions:interface" />
         - id: callback
-          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->. The `value` property of the result is the Binding object that represents the selection specified by the user.
+          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->.  The `value` property of the result is the Binding object that represents the selection specified by the user.
           type: '(result: <xref uid="office!Office.AsyncResult:interface" />&lt;<xref uid="office!Office.Binding:interface" />&gt;) =&gt; void'
       return:
         type: void
@@ -312,10 +312,10 @@ methods:
       content: 'addFromSelectionAsync(bindingType: BindingType, callback?: (result: AsyncResult<Binding>) => void): void;'
       parameters:
         - id: bindingType
-          description: Specifies the type of the binding object to create. Required. Returns null if the selected object cannot be coerced into the specified type.
+          description: Specifies the type of the binding object to create. Required.  Returns null if the selected object cannot be coerced into the specified type.
           type: <xref uid="office!Office.BindingType:enum" />
         - id: callback
-          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->. The `value` property of the result is the Binding object that represents the selection specified by the user.
+          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->.  The `value` property of the result is the Binding object that represents the selection specified by the user.
           type: '(result: <xref uid="office!Office.AsyncResult:interface" />&lt;<xref uid="office!Office.Binding:interface" />&gt;) =&gt; void'
       return:
         type: void
@@ -343,7 +343,7 @@ methods:
           description: Provides an option for preserving context data of any type, unchanged, for use in a callback.
           type: <xref uid="office!Office.AsyncContextOptions:interface" />
         - id: callback
-          description: A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->. The `value` property of the result is an array that contains each binding created for the referenced Bindings object.
+          description: A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->.  The `value` property of the result is an array that contains each binding created for the referenced Bindings object.
           type: '(result: <xref uid="office!Office.AsyncResult:interface" />&lt;<xref uid="office!Office.Binding:interface" />[]&gt;) =&gt; void'
       return:
         type: void
@@ -386,7 +386,7 @@ methods:
       content: 'getAllAsync(callback?: (result: AsyncResult<Binding[]>) => void): void;'
       parameters:
         - id: callback
-          description: A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->. The `value` property of the result is an array that contains each binding created for the referenced Bindings object.
+          description: A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->.  The `value` property of the result is an array that contains each binding created for the referenced Bindings object.
           type: '(result: <xref uid="office!Office.AsyncResult:interface" />&lt;<xref uid="office!Office.Binding:interface" />[]&gt;) =&gt; void'
       return:
         type: void
@@ -419,7 +419,7 @@ methods:
           description: Provides an option for preserving context data of any type, unchanged, for use in a callback.
           type: <xref uid="office!Office.AsyncContextOptions:interface" />
         - id: callback
-          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->. The `value` property of the result is the Binding object specified by the ID in the call.
+          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->.  The `value` property of the result is the Binding object specified by the ID in the call.
           type: '(result: <xref uid="office!Office.AsyncResult:interface" />&lt;<xref uid="office!Office.Binding:interface" />&gt;) =&gt; void'
       return:
         type: void
@@ -463,7 +463,7 @@ methods:
           description: Specifies the unique name of the binding object. Required.
           type: string
         - id: callback
-          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->. The `value` property of the result is the Binding object specified by the ID in the call.
+          description: Optional. A function that is invoked when the callback returns, whose only parameter is of type [Office.AsyncResult](xref:office!Office.AsyncResult:interface)<!-- -->.  The `value` property of the result is the Binding object specified by the ID in the call.
           type: '(result: <xref uid="office!Office.AsyncResult:interface" />&lt;<xref uid="office!Office.Binding:interface" />&gt;) =&gt; void'
       return:
         type: void

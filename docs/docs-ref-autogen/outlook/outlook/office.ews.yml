@@ -70,10 +70,10 @@ methods:
       content: 'getTokenStatusAsync(options: Office.AsyncContextOptions & { isRest?: boolean }, callback: (asyncResult: Office.AsyncResult<MailboxEnums.TokenStatus>) => void): void;'
       parameters:
         - id: options
-          description: 'An object literal that contains one or more of the following properties. `asyncContext`<!-- -->: Any data you want to access in the callback function. `isRest`<!-- -->: Identifies whether the token needed is for EWS or Outlook REST APIs. By default, the `isRest` property is set to `false`<!-- -->.'
+          description: 'An object literal that contains one or more of the following properties. `asyncContext`<!-- -->: Any data you want to access in the callback function.  `isRest`<!-- -->: Identifies whether the token needed is for EWS or Outlook REST APIs. By default, the `isRest` property is set to `false`<!-- -->.'
           type: '<xref uid="office!Office.AsyncContextOptions:interface" /> & { isRest?: boolean }'
         - id: callback
-          description: When the method completes, the function passed in the `callback` parameter is called with a single parameter of type Office.AsyncResult. The `asyncResult.value` property returns the token status, which can be `Office.MailboxEnums.TokenStatus.Enabled`<!-- -->, `Office.MailboxEnums.TokenStatus.Disabled`<!-- -->, or `Office.MailboxEnums.TokenStatus.Removed`<!-- -->. A `Office.MailboxEnums.TokenStatus.Removed` status indicates that the mailbox is hosted in an Exchange Online environment where legacy Exchange tokens are turned off and are no longer supported.
+          description: When the method completes, the function passed in the `callback` parameter is called with a single parameter of type Office.AsyncResult.  The `asyncResult.value` property returns the token status, which can be `Office.MailboxEnums.TokenStatus.Enabled`<!-- -->, `Office.MailboxEnums.TokenStatus.Disabled`<!-- -->, or  `Office.MailboxEnums.TokenStatus.Removed`<!-- -->. A `Office.MailboxEnums.TokenStatus.Removed` status indicates that the mailbox is hosted in an Exchange Online environment  where legacy Exchange tokens are turned off and are no longer supported.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;<xref uid="outlook!Office.MailboxEnums.TokenStatus:enum" />&gt;) =&gt; void'
       return:
         type: void
@@ -102,7 +102,7 @@ methods:
       content: 'getTokenStatusAsync(callback: (asyncResult: Office.AsyncResult<MailboxEnums.TokenStatus>) => void): void;'
       parameters:
         - id: callback
-          description: When the method completes, the function passed in the `callback` parameter is called with a single parameter of type Office.AsyncResult. The `asyncResult.value` property returns the token status, which can be `Office.MailboxEnums.TokenStatus.Enabled`<!-- -->, `Office.MailboxEnums.TokenStatus.Disabled`<!-- -->, or `Office.MailboxEnums.TokenStatus.Removed`<!-- -->. A `Office.MailboxEnums.TokenStatus.Removed` status indicates that the mailbox is hosted in an Exchange Online environment where legacy Exchange tokens are turned off and are no longer supported.
+          description: When the method completes, the function passed in the `callback` parameter is called with a single parameter of type Office.AsyncResult.  The `asyncResult.value` property returns the token status, which can be `Office.MailboxEnums.TokenStatus.Enabled`<!-- -->, `Office.MailboxEnums.TokenStatus.Disabled`<!-- -->, or  `Office.MailboxEnums.TokenStatus.Removed`<!-- -->. A `Office.MailboxEnums.TokenStatus.Removed` status indicates that the mailbox is hosted in an Exchange Online environment  where legacy Exchange tokens are turned off and are no longer supported.
           type: '(asyncResult: <xref uid="office!Office.AsyncResult:interface" />&lt;<xref uid="outlook!Office.MailboxEnums.TokenStatus:enum" />&gt;) =&gt; void'
       return:
         type: void

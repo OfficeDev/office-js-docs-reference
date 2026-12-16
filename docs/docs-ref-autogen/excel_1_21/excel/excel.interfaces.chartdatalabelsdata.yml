@@ -53,7 +53,7 @@ properties:
     uid: excel!Excel.Interfaces.ChartDataLabelsData#geometricShapeType:member
     package: excel!
     fullName: geometricShapeType
-    summary: Specifies the geometric shape type of the data labels. See `Excel.GeometricShapeType` for more details. Value is `null` if the data labels are not geometric shapes.
+    summary: Specifies the geometric shape type of the data labels. See `Excel.GeometricShapeType` for more details.  Value is `null` if the data labels are not geometric shapes.
     remarks: '\[Api set: ExcelApi 1.19\]'
 
     isPreview: false
@@ -66,7 +66,7 @@ properties:
     uid: excel!Excel.Interfaces.ChartDataLabelsData#horizontalAlignment:member
     package: excel!
     fullName: horizontalAlignment
-    summary: Specifies the horizontal alignment for chart data label. See `Excel.ChartTextHorizontalAlignment` for details. This property is valid only when the `TextOrientation` of data label is 0.
+    summary: Specifies the horizontal alignment for chart data label. See `Excel.ChartTextHorizontalAlignment` for details.  This property is valid only when the `TextOrientation` of data label is 0.
     remarks: '\[Api set: ExcelApi 1.8\]'
 
     isPreview: false
@@ -144,7 +144,7 @@ properties:
     uid: excel!Excel.Interfaces.ChartDataLabelsData#showAsStickyCallout:member
     package: excel!
     fullName: showAsStickyCallout
-    summary: 'Specifies if the data labels are shown as a callout with the tail anchor attached to the data point. If `true`<!-- -->, the callout is one of the following values: "AccentCallout1", "AccentCallout2", "BorderCallout1", "BorderCallout2", "WedgeRectCallout", "WedgeRRectCallout" or "WedgeEllipseCallout". See [GeometricShapeType](xref:excel!Excel.GeometricShapeType:enum) for more details.'
+    summary: 'Specifies if the data labels are shown as a callout with the tail anchor attached to the data point.  If `true`<!-- -->, the callout is one of the following values: "AccentCallout1", "AccentCallout2", "BorderCallout1", "BorderCallout2", "WedgeRectCallout", "WedgeRRectCallout" or "WedgeEllipseCallout".  See [GeometricShapeType](xref:excel!Excel.GeometricShapeType:enum) for more details.'
     remarks: '\[Api set: ExcelApi 1.19\]'
 
     isPreview: false
@@ -261,7 +261,7 @@ properties:
     uid: excel!Excel.Interfaces.ChartDataLabelsData#verticalAlignment:member
     package: excel!
     fullName: verticalAlignment
-    summary: Represents the vertical alignment of chart data label. See `Excel.ChartTextVerticalAlignment` for details. This property is valid only when `TextOrientation` of the data label is -90, 90, or 180.
+    summary: Represents the vertical alignment of chart data label. See `Excel.ChartTextVerticalAlignment` for details.  This property is valid only when `TextOrientation` of the data label is -90, 90, or 180.
     remarks: '\[Api set: ExcelApi 1.8\]'
 
     isPreview: false

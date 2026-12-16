@@ -173,7 +173,7 @@ properties:
     uid: excel!Excel.Interfaces.RangeData#hasSpill:member
     package: excel!
     fullName: hasSpill
-    summary: Represents if all cells have a spill border. Returns `true` if all cells have a spill border, or `false` if all cells do not have a spill border. Returns `null` if there are cells both with and without spill borders within the range.
+    summary: Represents if all cells have a spill border.  Returns `true` if all cells have a spill border, or `false` if all cells do not have a spill border.  Returns `null` if there are cells both with and without spill borders within the range.
     remarks: '[API set: ExcelApi 1.12](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -303,7 +303,7 @@ properties:
     uid: excel!Excel.Interfaces.RangeData#numberFormatLocal:member
     package: excel!
     fullName: numberFormatLocal
-    summary: Represents Excel's number format code for the given range, based on the language settings of the user. Excel does not perform any language or format coercion when getting or setting the `numberFormatLocal` property. Any returned text uses the locally-formatted strings based on the language specified in the system settings.
+    summary: Represents Excel's number format code for the given range, based on the language settings of the user.  Excel does not perform any language or format coercion when getting or setting the `numberFormatLocal` property.  Any returned text uses the locally-formatted strings based on the language specified in the system settings.
     remarks: '[API set: ExcelApi 1.7](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -355,7 +355,7 @@ properties:
     uid: excel!Excel.Interfaces.RangeData#savedAsArray:member
     package: excel!
     fullName: savedAsArray
-    summary: Represents if all the cells would be saved as an array formula. Returns `true` if all cells would be saved as an array formula, or `false` if all cells would not be saved as an array formula. Returns `null` if some cells would be saved as an array formula and some would not be.
+    summary: Represents if all the cells would be saved as an array formula.  Returns `true` if all cells would be saved as an array formula, or `false` if all cells would not be saved as an array formula.  Returns `null` if some cells would be saved as an array formula and some would not be.
     remarks: '[API set: ExcelApi 1.12](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -368,7 +368,7 @@ properties:
     uid: excel!Excel.Interfaces.RangeData#style:member
     package: excel!
     fullName: style
-    summary: Represents the style of the current range. If the styles of the cells are inconsistent, `null` will be returned. For custom styles, the style name will be returned. For built-in styles, a string representing a value in the `BuiltInStyle` enum will be returned.
+    summary: Represents the style of the current range.  If the styles of the cells are inconsistent, `null` will be returned.  For custom styles, the style name will be returned. For built-in styles, a string representing a value in the `BuiltInStyle` enum will be returned.
     remarks: '[API set: ExcelApi 1.7](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
@@ -407,7 +407,7 @@ properties:
     uid: excel!Excel.Interfaces.RangeData#values:member
     package: excel!
     fullName: values
-    summary: Represents the raw values of the specified range. The data returned could be a string, number, or Boolean. Cells that contain an error will return the error string. If the returned value starts with a plus ("+"), minus ("-"), or equal sign ("="), Excel interprets this value as a formula. Locale-shaped strings (such as the date "19-8-2025" in nl-NL or fr-FR, format DD-MM-YYYY) are stored as text instead of as dates. To ensure dates are stored as dates, use a locale-aware API like `formulasLocal` or use a locale-neutral format like ISO (YYYY-MM-DD) or a numeric date serial.
+    summary: Represents the raw values of the specified range. The data returned could be a string, number, or Boolean. Cells that contain an error will return the error string.  If the returned value starts with a plus ("+"), minus ("-"), or equal sign ("="), Excel interprets this value as a formula.  Locale-shaped strings (such as the date "19-8-2025" in nl-NL or fr-FR, format DD-MM-YYYY) are stored as text instead of as dates. To ensure dates are stored as dates, use a locale-aware API like `formulasLocal` or use a locale-neutral format like ISO (YYYY-MM-DD) or a numeric date serial.
     remarks: '[API set: ExcelApi 1.1](/javascript/api/requirement-sets/excel/excel-api-requirement-sets)'
 
     isPreview: false
