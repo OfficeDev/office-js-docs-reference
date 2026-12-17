@@ -35,6 +35,14 @@ Office.onReady:function(1):
         }
         console.log(`Office.js is now ready in ${info.host} on ${info.platform}`);
     });
+Office.onReady:function(2):
+  - |-
+    // Opt into initialization-failure rejection for this call only.
+    Office.onReady({ allowReject: true }, (info) => {
+        console.log(`Host: ${info.host}, Platform: ${info.platform}`);
+    }).catch((error) => {
+        console.error("Office.js initialization failed:", error);
+    });
 Office.select:function(1):
   - |-
     // The following code example uses the select function to retrieve a binding with the id "cities" from
@@ -4575,26 +4583,18 @@ Office.OfficeTheme:interface:
     }
 Office.OnReadyOptions:interface:
   - |-
-    // Enable rejection behavior for the onReady promise.
-    Office.onReadyOptions?.setRejectionEnabled();
-
-    // Now the onReady promise can be rejected if failures are encountered during its setup.
-    Office.onReady((info) => {
+    // Opt into initialization-failure rejection for this call only.
+    Office.onReady({ allowReject: true }, (info) => {
         console.log(`Host: ${info.host}, Platform: ${info.platform}`);
     }).catch((error) => {
         console.error("Office.js initialization failed:", error);
     });
-Office.OnReadyOptions#setRejectionEnabled:member:
+Office.OnReadyOptions#allowReject:member:
   - |-
-    // Enable rejection behavior for the onReady promise.
-    Office.onReadyOptions?.setRejectionEnabled();
-
-    // Now the onReady promise can be rejected if failures are encountered during its setup.
-    Office.onReady((info) => {
-        console.log(`Host: ${info.host}, Platform: ${info.platform}`);
-    }).catch((error) => {
-        console.error("Office.js initialization failed:", error);
-    });
+    // The callback is optional. Only this call opts into rejection.
+    Office.onReady({ allowReject: true })
+        .then((info) => console.log(`Office.js ready on ${info.platform}`))
+        .catch((error) => console.error("Office.js initialization failed:", error));
 Office.PlatformType:enum:
   - |-
     const contextInfo = Office.context.diagnostics;
