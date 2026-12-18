@@ -3772,7 +3772,7 @@ Office.Document#setSelectedDataAsync:member(1):
         });
     }
 
-    // In Word, PowerPoint, or Excel, if you want to write an scalable vector graphic (SVG) to the selection, you can specify the 
+    // In Word, PowerPoint, or Excel, if you want to write a scalable vector graphic (SVG) to the selection, you can specify the 
     // coercionType parameter as `XmlSvg` as shown in the following example. Note that imageLeft and imageTop are ignored by Word.
     function insertSvgAtSelection(base64EncodedImageStr) {
         Office.context.document.setSelectedDataAsync(getImageAsBase64String(), {
